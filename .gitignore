@@ -11,3 +11,22 @@ participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
+# Python virtual environment
+.venv/
+*.pyc
+
+# macOS
+.DS_Store
+
+# AI model weights
+*.pt
+*.pth
+*.onnx
+
+# External datasets
+data/vehide/raw/
+data/vehide/images/
+data/vehide/annotations/
+
+# Jupyter
+.ipynb_checkpoints/
