@@ -1,0 +1,2892 @@
+[
+    {
+        "filename": "doc-repair_estimate-001-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.001642
+    },
+    {
+        "filename": "doc-repair_estimate-002-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000166
+    },
+    {
+        "filename": "doc-repair_estimate-003-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000165
+    },
+    {
+        "filename": "doc-repair_estimate-004-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000166
+    },
+    {
+        "filename": "doc-repair_estimate-005-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000165
+    },
+    {
+        "filename": "doc-repair_estimate-006-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000163
+    },
+    {
+        "filename": "doc-repair_estimate-007-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00043
+    },
+    {
+        "filename": "doc-repair_estimate-008-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000163
+    },
+    {
+        "filename": "doc-repair_estimate-009-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000162
+    },
+    {
+        "filename": "doc-repair_estimate-010-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000163
+    },
+    {
+        "filename": "doc-accident_statement-001-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00017
+    },
+    {
+        "filename": "doc-accident_statement-002-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000172
+    },
+    {
+        "filename": "doc-accident_statement-003-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00017
+    },
+    {
+        "filename": "doc-accident_statement-004-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000172
+    },
+    {
+        "filename": "doc-accident_statement-005-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000172
+    },
+    {
+        "filename": "doc-accident_statement-006-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000169
+    },
+    {
+        "filename": "doc-accident_statement-007-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000176
+    },
+    {
+        "filename": "doc-accident_statement-008-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000176
+    },
+    {
+        "filename": "doc-accident_statement-009-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000177
+    },
+    {
+        "filename": "doc-accident_statement-010-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00018
+    },
+    {
+        "filename": "doc-accident_report-001-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000166
+    },
+    {
+        "filename": "doc-accident_report-002-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000167
+    },
+    {
+        "filename": "doc-accident_report-003-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000341
+    },
+    {
+        "filename": "doc-accident_report-004-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000174
+    },
+    {
+        "filename": "doc-accident_report-005-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000176
+    },
+    {
+        "filename": "doc-accident_report-006-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000168
+    },
+    {
+        "filename": "doc-accident_report-007-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000169
+    },
+    {
+        "filename": "doc-accident_report-008-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000176
+    },
+    {
+        "filename": "doc-accident_report-009-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000165
+    },
+    {
+        "filename": "doc-accident_report-010-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000166
+    },
+    {
+        "filename": "doc-insurance_policy-001-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000177
+    },
+    {
+        "filename": "doc-insurance_policy-002-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000186
+    },
+    {
+        "filename": "doc-insurance_policy-003-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000177
+    },
+    {
+        "filename": "doc-insurance_policy-004-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000176
+    },
+    {
+        "filename": "doc-insurance_policy-005-normal.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000176
+    },
+    {
+        "filename": "doc-repair_estimate-001-incomplete.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000157
+    },
+    {
+        "filename": "doc-repair_estimate-002-incomplete.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000157
+    },
+    {
+        "filename": "doc-repair_estimate-003-incomplete.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000155
+    },
+    {
+        "filename": "doc-repair_estimate-004-incomplete.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000162
+    },
+    {
+        "filename": "doc-repair_estimate-005-incomplete.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000303
+    },
+    {
+        "filename": "doc-repair_estimate-001-contradictory.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000353
+    },
+    {
+        "filename": "doc-repair_estimate-002-contradictory.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000846
+    },
+    {
+        "filename": "doc-repair_estimate-003-contradictory.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000193
+    },
+    {
+        "filename": "doc-repair_estimate-004-contradictory.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000343
+    },
+    {
+        "filename": "doc-repair_estimate-005-contradictory.pdf",
+        "format": "digital",
+        "scan_quality": "digital",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000351
+    },
+    {
+        "filename": "doc-repair_estimate-001-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000286
+    },
+    {
+        "filename": "doc-repair_estimate-002-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000281
+    },
+    {
+        "filename": "doc-repair_estimate-003-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000275
+    },
+    {
+        "filename": "doc-repair_estimate-004-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000249
+    },
+    {
+        "filename": "doc-repair_estimate-005-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000262
+    },
+    {
+        "filename": "doc-repair_estimate-006-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000283
+    },
+    {
+        "filename": "doc-repair_estimate-007-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00025
+    },
+    {
+        "filename": "doc-repair_estimate-008-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00025
+    },
+    {
+        "filename": "doc-repair_estimate-009-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00033
+    },
+    {
+        "filename": "doc-repair_estimate-010-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00034
+    },
+    {
+        "filename": "doc-accident_statement-001-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000409
+    },
+    {
+        "filename": "doc-accident_statement-002-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000379
+    },
+    {
+        "filename": "doc-accident_statement-003-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000906
+    },
+    {
+        "filename": "doc-accident_statement-004-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000459
+    },
+    {
+        "filename": "doc-accident_statement-005-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000392
+    },
+    {
+        "filename": "doc-accident_statement-006-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000337
+    },
+    {
+        "filename": "doc-accident_statement-007-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000279
+    },
+    {
+        "filename": "doc-accident_statement-008-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000448
+    },
+    {
+        "filename": "doc-accident_statement-009-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000387
+    },
+    {
+        "filename": "doc-accident_statement-010-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "accident_statement",
+        "predicted_type": "accident_statement",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident statement\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000278
+    },
+    {
+        "filename": "doc-accident_report-001-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000329
+    },
+    {
+        "filename": "doc-accident_report-002-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000249
+    },
+    {
+        "filename": "doc-accident_report-003-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000258
+    },
+    {
+        "filename": "doc-accident_report-004-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00027
+    },
+    {
+        "filename": "doc-accident_report-005-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.0003
+    },
+    {
+        "filename": "doc-accident_report-006-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000261
+    },
+    {
+        "filename": "doc-accident_report-007-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.0003
+    },
+    {
+        "filename": "doc-accident_report-008-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000269
+    },
+    {
+        "filename": "doc-accident_report-009-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000255
+    },
+    {
+        "filename": "doc-accident_report-010-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "accident_report",
+        "predicted_type": "accident_report",
+        "correct": true,
+        "confidence": 0.75,
+        "matched_rules": [
+            {
+                "pattern": "\\baccident report\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\bincident date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bincident type\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bdescription\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000253
+    },
+    {
+        "filename": "doc-insurance_policy-001-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000276
+    },
+    {
+        "filename": "doc-insurance_policy-002-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000328
+    },
+    {
+        "filename": "doc-insurance_policy-003-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000417
+    },
+    {
+        "filename": "doc-insurance_policy-004-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.001214
+    },
+    {
+        "filename": "doc-insurance_policy-005-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "insurance_policy",
+        "predicted_type": "insurance_policy",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bmotor insurance policy\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\binsurance policy\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\beffective from\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\beffective to\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bdeductible\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bcoverage\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bproduct\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000338
+    },
+    {
+        "filename": "doc-repair_estimate-001-incomplete-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000238
+    },
+    {
+        "filename": "doc-repair_estimate-002-incomplete-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000225
+    },
+    {
+        "filename": "doc-repair_estimate-003-incomplete-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000355
+    },
+    {
+        "filename": "doc-repair_estimate-004-incomplete-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000289
+    },
+    {
+        "filename": "doc-repair_estimate-005-incomplete-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000544
+    },
+    {
+        "filename": "doc-repair_estimate-001-contradictory-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000329
+    },
+    {
+        "filename": "doc-repair_estimate-002-contradictory-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000288
+    },
+    {
+        "filename": "doc-repair_estimate-003-contradictory-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000279
+    },
+    {
+        "filename": "doc-repair_estimate-004-contradictory-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000307
+    },
+    {
+        "filename": "doc-repair_estimate-005-contradictory-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "expected_type": "repair_estimate",
+        "predicted_type": "repair_estimate",
+        "correct": true,
+        "confidence": 1.0,
+        "matched_rules": [
+            {
+                "pattern": "\\bvehicle repair estimate\\b",
+                "weight": 10
+            },
+            {
+                "pattern": "\\brepair estimate\\b",
+                "weight": 5
+            },
+            {
+                "pattern": "\\btotal amount\\b",
+                "weight": 3
+            },
+            {
+                "pattern": "\\bissue date\\b",
+                "weight": 2
+            },
+            {
+                "pattern": "\\bcurrency\\b",
+                "weight": 1
+            },
+            {
+                "pattern": "\\bdeclared amount\\b",
+                "weight": 1
+            }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000291
+    }
+]

@@ -1,0 +1,381 @@
+{
+    "method": "Rule-Based NLP and Regex",
+    "overall": {
+        "documents": 90,
+        "total_fields": 690,
+        "correct_fields": 666,
+        "incorrect_fields": 24,
+        "field_extraction_accuracy": 0.965217,
+        "exact_document_matches": 79,
+        "exact_document_match_rate": 0.877778,
+        "human_review_documents": 28,
+        "human_review_rate": 0.311111,
+        "documents_with_invalid_fields": 11,
+        "missing_field_detection": {
+            "true_positives": 10,
+            "false_positives": 2,
+            "false_negatives": 0,
+            "precision": 0.833333,
+            "recall": 1.0,
+            "f1_score": 0.909091
+        },
+        "contradiction_detection": {
+            "true_positives": 10,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+        },
+        "mean_processing_time_seconds": 0.000661
+    },
+    "by_format": {
+        "digital": {
+            "documents": 45,
+            "total_fields": 345,
+            "correct_fields": 345,
+            "incorrect_fields": 0,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_matches": 45,
+            "exact_document_match_rate": 1.0,
+            "human_review_documents": 10,
+            "human_review_rate": 0.222222,
+            "documents_with_invalid_fields": 0,
+            "missing_field_detection": {
+                "true_positives": 5,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "contradiction_detection": {
+                "true_positives": 5,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "mean_processing_time_seconds": 0.000862
+        },
+        "scanned": {
+            "documents": 45,
+            "total_fields": 345,
+            "correct_fields": 321,
+            "incorrect_fields": 24,
+            "field_extraction_accuracy": 0.930435,
+            "exact_document_matches": 34,
+            "exact_document_match_rate": 0.755556,
+            "human_review_documents": 18,
+            "human_review_rate": 0.4,
+            "documents_with_invalid_fields": 11,
+            "missing_field_detection": {
+                "true_positives": 5,
+                "false_positives": 2,
+                "false_negatives": 0,
+                "precision": 0.714286,
+                "recall": 1.0,
+                "f1_score": 0.833333
+            },
+            "contradiction_detection": {
+                "true_positives": 5,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "mean_processing_time_seconds": 0.000461
+        }
+    },
+    "by_quality": {
+        "digital": {
+            "documents": 45,
+            "total_fields": 345,
+            "correct_fields": 345,
+            "incorrect_fields": 0,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_matches": 45,
+            "exact_document_match_rate": 1.0,
+            "human_review_documents": 10,
+            "human_review_rate": 0.222222,
+            "documents_with_invalid_fields": 0,
+            "missing_field_detection": {
+                "true_positives": 5,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "contradiction_detection": {
+                "true_positives": 5,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "mean_processing_time_seconds": 0.000862
+        },
+        "high": {
+            "documents": 15,
+            "total_fields": 117,
+            "correct_fields": 117,
+            "incorrect_fields": 0,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_matches": 15,
+            "exact_document_match_rate": 1.0,
+            "human_review_documents": 2,
+            "human_review_rate": 0.133333,
+            "documents_with_invalid_fields": 0,
+            "missing_field_detection": {
+                "true_positives": 1,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "contradiction_detection": {
+                "true_positives": 1,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "mean_processing_time_seconds": 0.000507
+        },
+        "medium": {
+            "documents": 15,
+            "total_fields": 113,
+            "correct_fields": 113,
+            "incorrect_fields": 0,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_matches": 15,
+            "exact_document_match_rate": 1.0,
+            "human_review_documents": 4,
+            "human_review_rate": 0.266667,
+            "documents_with_invalid_fields": 0,
+            "missing_field_detection": {
+                "true_positives": 1,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "contradiction_detection": {
+                "true_positives": 3,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "mean_processing_time_seconds": 0.000294
+        },
+        "low": {
+            "documents": 15,
+            "total_fields": 115,
+            "correct_fields": 91,
+            "incorrect_fields": 24,
+            "field_extraction_accuracy": 0.791304,
+            "exact_document_matches": 4,
+            "exact_document_match_rate": 0.266667,
+            "human_review_documents": 12,
+            "human_review_rate": 0.8,
+            "documents_with_invalid_fields": 11,
+            "missing_field_detection": {
+                "true_positives": 3,
+                "false_positives": 2,
+                "false_negatives": 0,
+                "precision": 0.6,
+                "recall": 1.0,
+                "f1_score": 0.75
+            },
+            "contradiction_detection": {
+                "true_positives": 1,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "mean_processing_time_seconds": 0.000582
+        }
+    },
+    "by_variant": {
+        "normal": {
+            "documents": 70,
+            "total_fields": 530,
+            "correct_fields": 513,
+            "incorrect_fields": 17,
+            "field_extraction_accuracy": 0.967925,
+            "exact_document_matches": 62,
+            "exact_document_match_rate": 0.885714,
+            "human_review_documents": 8,
+            "human_review_rate": 0.114286,
+            "documents_with_invalid_fields": 8,
+            "missing_field_detection": {
+                "true_positives": 0,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": null,
+                "recall": null,
+                "f1_score": null
+            },
+            "contradiction_detection": {
+                "true_positives": 0,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": null,
+                "recall": null,
+                "f1_score": null
+            },
+            "mean_processing_time_seconds": 0.000746
+        },
+        "incomplete": {
+            "documents": 10,
+            "total_fields": 80,
+            "correct_fields": 73,
+            "incorrect_fields": 7,
+            "field_extraction_accuracy": 0.9125,
+            "exact_document_matches": 7,
+            "exact_document_match_rate": 0.7,
+            "human_review_documents": 10,
+            "human_review_rate": 1.0,
+            "documents_with_invalid_fields": 3,
+            "missing_field_detection": {
+                "true_positives": 10,
+                "false_positives": 2,
+                "false_negatives": 0,
+                "precision": 0.833333,
+                "recall": 1.0,
+                "f1_score": 0.909091
+            },
+            "contradiction_detection": {
+                "true_positives": 0,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": null,
+                "recall": null,
+                "f1_score": null
+            },
+            "mean_processing_time_seconds": 0.000287
+        },
+        "contradictory": {
+            "documents": 10,
+            "total_fields": 80,
+            "correct_fields": 80,
+            "incorrect_fields": 0,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_matches": 10,
+            "exact_document_match_rate": 1.0,
+            "human_review_documents": 10,
+            "human_review_rate": 1.0,
+            "documents_with_invalid_fields": 0,
+            "missing_field_detection": {
+                "true_positives": 0,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": null,
+                "recall": null,
+                "f1_score": null
+            },
+            "contradiction_detection": {
+                "true_positives": 10,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "mean_processing_time_seconds": 0.000441
+        }
+    },
+    "by_field": {
+        "document_id": {
+            "total": 90,
+            "correct": 82,
+            "accuracy": 0.911111
+        },
+        "document_type": {
+            "total": 90,
+            "correct": 90,
+            "accuracy": 1.0
+        },
+        "claim_id": {
+            "total": 90,
+            "correct": 84,
+            "accuracy": 0.933333
+        },
+        "policy_id": {
+            "total": 90,
+            "correct": 84,
+            "accuracy": 0.933333
+        },
+        "issue_date": {
+            "total": 40,
+            "correct": 40,
+            "accuracy": 1.0
+        },
+        "total_amount": {
+            "total": 40,
+            "correct": 40,
+            "accuracy": 1.0
+        },
+        "currency": {
+            "total": 40,
+            "correct": 40,
+            "accuracy": 1.0
+        },
+        "declared_amount": {
+            "total": 40,
+            "correct": 40,
+            "accuracy": 1.0
+        },
+        "incident_date": {
+            "total": 40,
+            "correct": 40,
+            "accuracy": 1.0
+        },
+        "incident_type": {
+            "total": 40,
+            "correct": 39,
+            "accuracy": 0.975
+        },
+        "description": {
+            "total": 40,
+            "correct": 39,
+            "accuracy": 0.975
+        },
+        "product": {
+            "total": 10,
+            "correct": 8,
+            "accuracy": 0.8
+        },
+        "effective_from": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "effective_to": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "deductible_eur": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        },
+        "coverage": {
+            "total": 10,
+            "correct": 10,
+            "accuracy": 1.0
+        }
+    }
+}

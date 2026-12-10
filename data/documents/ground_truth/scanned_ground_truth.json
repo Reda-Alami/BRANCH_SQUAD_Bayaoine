@@ -1,0 +1,1294 @@
+[
+    {
+        "filename": "doc-repair_estimate-001-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-001-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-001-NORMAL",
+            "issue_date": "2026-11-19",
+            "total_amount": 1850,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-001-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-002-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-002-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-002-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-002-NORMAL",
+            "issue_date": "2026-11-19",
+            "total_amount": 1850,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-002-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-003-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-003-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-003-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-003-NORMAL",
+            "issue_date": "2026-11-27",
+            "total_amount": 9800,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-003-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-004-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-004-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-004-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-004-NORMAL",
+            "issue_date": "2026-11-22",
+            "total_amount": 4200,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-004-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-005-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-005-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-005-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-005-NORMAL",
+            "issue_date": "2026-11-22",
+            "total_amount": 4200,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-005-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-006-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-006-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-006-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-006-NORMAL",
+            "issue_date": "2026-11-22",
+            "total_amount": 4200,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-006-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-007-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-007-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-007-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-007-NORMAL",
+            "issue_date": "2026-11-19",
+            "total_amount": 1850,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-007-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-008-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-008-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-008-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-008-NORMAL",
+            "issue_date": "2026-11-19",
+            "total_amount": 1850,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-008-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-009-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-004",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-009-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-009-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-009-NORMAL",
+            "issue_date": "2026-11-30",
+            "total_amount": 3100,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-009-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-010-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-010-NORMAL",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-010-NORMAL",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-010-NORMAL",
+            "issue_date": "2026-11-19",
+            "total_amount": 1850,
+            "currency": "EUR"
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-010-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-accident_statement-001-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-001-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-001-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-001-NORMAL",
+            "incident_date": "2026-11-17",
+            "incident_type": "collision",
+            "description": "Lateral impact while parking."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-001-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-accident_statement-002-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-002-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-002-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-002-NORMAL",
+            "incident_date": "2026-11-17",
+            "incident_type": "collision",
+            "description": "Lateral impact while parking."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-002-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-accident_statement-003-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-003-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-003-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-003-NORMAL",
+            "incident_date": "2026-11-20",
+            "incident_type": "collision",
+            "description": "Front impact at low speed."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-003-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-accident_statement-004-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-004-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-004-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-004-NORMAL",
+            "incident_date": "2026-11-20",
+            "incident_type": "collision",
+            "description": "Front impact at low speed."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-004-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-accident_statement-005-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-005-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-005-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-005-NORMAL",
+            "incident_date": "2026-11-17",
+            "incident_type": "collision",
+            "description": "Lateral impact while parking."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-005-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-accident_statement-006-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-006-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-006-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-006-NORMAL",
+            "incident_date": "2026-11-20",
+            "incident_type": "collision",
+            "description": "Front impact at low speed."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-006-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-accident_statement-007-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-004",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-007-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-007-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-007-NORMAL",
+            "incident_date": "2026-11-28",
+            "incident_type": "mechanical_failure",
+            "description": "Engine failure without a collision."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-007-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-accident_statement-008-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-008-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-008-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-008-NORMAL",
+            "incident_date": "2026-11-20",
+            "incident_type": "collision",
+            "description": "Front impact at low speed."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-008-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-accident_statement-009-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-004",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-009-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-009-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-009-NORMAL",
+            "incident_date": "2026-11-28",
+            "incident_type": "mechanical_failure",
+            "description": "Engine failure without a collision."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-009-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-accident_statement-010-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_STATEMENT-010-NORMAL",
+            "document_type": "accident_statement",
+            "claim_id": "CLM-DOC-ACCIDENT_STATEMENT-010-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_STATEMENT-010-NORMAL",
+            "incident_date": "2026-11-25",
+            "incident_type": "collision",
+            "description": "Major damage reported after an alleged overnight incident."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_statement-010-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-accident_report-001-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-001-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-001-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-001-NORMAL",
+            "incident_date": "2026-11-17",
+            "incident_type": "collision",
+            "description": "Lateral impact while parking."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-001-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-accident_report-002-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-002-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-002-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-002-NORMAL",
+            "incident_date": "2026-11-20",
+            "incident_type": "collision",
+            "description": "Front impact at low speed."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-002-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-accident_report-003-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-004",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-003-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-003-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-003-NORMAL",
+            "incident_date": "2026-11-28",
+            "incident_type": "mechanical_failure",
+            "description": "Engine failure without a collision."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-003-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-accident_report-004-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-004-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-004-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-004-NORMAL",
+            "incident_date": "2026-11-25",
+            "incident_type": "collision",
+            "description": "Major damage reported after an alleged overnight incident."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-004-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-accident_report-005-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-005-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-005-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-005-NORMAL",
+            "incident_date": "2026-11-25",
+            "incident_type": "collision",
+            "description": "Major damage reported after an alleged overnight incident."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-005-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-accident_report-006-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-006-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-006-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-006-NORMAL",
+            "incident_date": "2026-11-20",
+            "incident_type": "collision",
+            "description": "Front impact at low speed."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-006-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-accident_report-007-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-007-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-007-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-007-NORMAL",
+            "incident_date": "2026-11-20",
+            "incident_type": "collision",
+            "description": "Front impact at low speed."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-007-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-accident_report-008-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-008-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-008-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-008-NORMAL",
+            "incident_date": "2026-11-25",
+            "incident_type": "collision",
+            "description": "Major damage reported after an alleged overnight incident."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-008-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-accident_report-009-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-009-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-009-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-009-NORMAL",
+            "incident_date": "2026-11-17",
+            "incident_type": "collision",
+            "description": "Lateral impact while parking."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-009-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-accident_report-010-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-ACCIDENT_REPORT-010-NORMAL",
+            "document_type": "accident_report",
+            "claim_id": "CLM-DOC-ACCIDENT_REPORT-010-NORMAL",
+            "policy_id": "POL-DOC-ACCIDENT_REPORT-010-NORMAL",
+            "incident_date": "2026-11-17",
+            "incident_type": "collision",
+            "description": "Lateral impact while parking."
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-accident_report-010-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-insurance_policy-001-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-004",
+        "expected_fields": {
+            "document_id": "DOC-INSURANCE_POLICY-001-NORMAL",
+            "document_type": "insurance_policy",
+            "claim_id": "CLM-DOC-INSURANCE_POLICY-001-NORMAL",
+            "policy_id": "POL-DOC-INSURANCE_POLICY-001-NORMAL",
+            "product": "auto-basic",
+            "effective_from": "2026-01-01",
+            "effective_to": "2026-12-31",
+            "deductible_eur": 0,
+            "coverage": [
+                "third_party_liability"
+            ]
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-insurance_policy-001-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-insurance_policy-002-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-INSURANCE_POLICY-002-NORMAL",
+            "document_type": "insurance_policy",
+            "claim_id": "CLM-DOC-INSURANCE_POLICY-002-NORMAL",
+            "policy_id": "POL-DOC-INSURANCE_POLICY-002-NORMAL",
+            "product": "auto-premium",
+            "effective_from": "2026-01-01",
+            "effective_to": "2026-12-31",
+            "deductible_eur": 300,
+            "coverage": [
+                "collision_damage",
+                "theft",
+                "glass"
+            ]
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-insurance_policy-002-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-insurance_policy-003-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-INSURANCE_POLICY-003-NORMAL",
+            "document_type": "insurance_policy",
+            "claim_id": "CLM-DOC-INSURANCE_POLICY-003-NORMAL",
+            "policy_id": "POL-DOC-INSURANCE_POLICY-003-NORMAL",
+            "product": "auto-standard",
+            "effective_from": "2026-06-01",
+            "effective_to": "2026-12-31",
+            "deductible_eur": 750,
+            "coverage": [
+                "collision_damage"
+            ]
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-insurance_policy-003-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-insurance_policy-004-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-INSURANCE_POLICY-004-NORMAL",
+            "document_type": "insurance_policy",
+            "claim_id": "CLM-DOC-INSURANCE_POLICY-004-NORMAL",
+            "policy_id": "POL-DOC-INSURANCE_POLICY-004-NORMAL",
+            "product": "auto-standard",
+            "effective_from": "2026-06-01",
+            "effective_to": "2026-12-31",
+            "deductible_eur": 750,
+            "coverage": [
+                "collision_damage"
+            ]
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-insurance_policy-004-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-insurance_policy-005-normal-scanned.pdf",
+        "synthetic": true,
+        "variant": "normal",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-INSURANCE_POLICY-005-NORMAL",
+            "document_type": "insurance_policy",
+            "claim_id": "CLM-DOC-INSURANCE_POLICY-005-NORMAL",
+            "policy_id": "POL-DOC-INSURANCE_POLICY-005-NORMAL",
+            "product": "auto-standard",
+            "effective_from": "2026-06-01",
+            "effective_to": "2026-12-31",
+            "deductible_eur": 750,
+            "coverage": [
+                "collision_damage"
+            ]
+        },
+        "missing_fields": [],
+        "contradictions": [],
+        "source_document": "doc-insurance_policy-005-normal.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-001-incomplete-scanned.pdf",
+        "synthetic": true,
+        "variant": "incomplete",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-001-INCOMPLETE",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-001-INCOMPLETE",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-001-INCOMPLETE",
+            "issue_date": "2026-11-19",
+            "total_amount": null,
+            "currency": "EUR"
+        },
+        "missing_fields": [
+            "total_amount"
+        ],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-001-incomplete.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-002-incomplete-scanned.pdf",
+        "synthetic": true,
+        "variant": "incomplete",
+        "source_claim_template": "CLM-SYN-004",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-002-INCOMPLETE",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-002-INCOMPLETE",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-002-INCOMPLETE",
+            "issue_date": "2026-11-30",
+            "total_amount": null,
+            "currency": "EUR"
+        },
+        "missing_fields": [
+            "total_amount"
+        ],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-002-incomplete.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-003-incomplete-scanned.pdf",
+        "synthetic": true,
+        "variant": "incomplete",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-003-INCOMPLETE",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-003-INCOMPLETE",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-003-INCOMPLETE",
+            "issue_date": "2026-11-19",
+            "total_amount": null,
+            "currency": "EUR"
+        },
+        "missing_fields": [
+            "total_amount"
+        ],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-003-incomplete.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-004-incomplete-scanned.pdf",
+        "synthetic": true,
+        "variant": "incomplete",
+        "source_claim_template": "CLM-SYN-004",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-004-INCOMPLETE",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-004-INCOMPLETE",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-004-INCOMPLETE",
+            "issue_date": "2026-11-30",
+            "total_amount": null,
+            "currency": "EUR"
+        },
+        "missing_fields": [
+            "total_amount"
+        ],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-004-incomplete.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-005-incomplete-scanned.pdf",
+        "synthetic": true,
+        "variant": "incomplete",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-005-INCOMPLETE",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-005-INCOMPLETE",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-005-INCOMPLETE",
+            "issue_date": "2026-11-19",
+            "total_amount": null,
+            "currency": "EUR"
+        },
+        "missing_fields": [
+            "total_amount"
+        ],
+        "contradictions": [],
+        "source_document": "doc-repair_estimate-005-incomplete.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-001-contradictory-scanned.pdf",
+        "synthetic": true,
+        "variant": "contradictory",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-001-CONTRADICTORY",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-001-CONTRADICTORY",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-001-CONTRADICTORY",
+            "issue_date": "2026-11-27",
+            "total_amount": 9800,
+            "currency": "EUR",
+            "declared_amount": 4900.0
+        },
+        "missing_fields": [],
+        "contradictions": [
+            {
+                "type": "amount_mismatch",
+                "fields": [
+                    "total_amount",
+                    "declared_amount"
+                ]
+            }
+        ],
+        "source_document": "doc-repair_estimate-001-contradictory.pdf",
+        "format": "scanned",
+        "scan_quality": "high",
+        "scan_parameters": {
+            "dpi": 200,
+            "rotation": 0,
+            "blur": 0,
+            "contrast": 1.0,
+            "jpeg_quality": 95
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-002-contradictory-scanned.pdf",
+        "synthetic": true,
+        "variant": "contradictory",
+        "source_claim_template": "CLM-SYN-003",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-002-CONTRADICTORY",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-002-CONTRADICTORY",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-002-CONTRADICTORY",
+            "issue_date": "2026-11-27",
+            "total_amount": 9800,
+            "currency": "EUR",
+            "declared_amount": 4900.0
+        },
+        "missing_fields": [],
+        "contradictions": [
+            {
+                "type": "amount_mismatch",
+                "fields": [
+                    "total_amount",
+                    "declared_amount"
+                ]
+            }
+        ],
+        "source_document": "doc-repair_estimate-002-contradictory.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "scan_parameters": {
+            "dpi": 100,
+            "rotation": 2,
+            "blur": 0.8,
+            "contrast": 0.7,
+            "jpeg_quality": 50
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-003-contradictory-scanned.pdf",
+        "synthetic": true,
+        "variant": "contradictory",
+        "source_claim_template": "CLM-SYN-002",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-003-CONTRADICTORY",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-003-CONTRADICTORY",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-003-CONTRADICTORY",
+            "issue_date": "2026-11-22",
+            "total_amount": 4200,
+            "currency": "EUR",
+            "declared_amount": 2100.0
+        },
+        "missing_fields": [],
+        "contradictions": [
+            {
+                "type": "amount_mismatch",
+                "fields": [
+                    "total_amount",
+                    "declared_amount"
+                ]
+            }
+        ],
+        "source_document": "doc-repair_estimate-003-contradictory.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-004-contradictory-scanned.pdf",
+        "synthetic": true,
+        "variant": "contradictory",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-004-CONTRADICTORY",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-004-CONTRADICTORY",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-004-CONTRADICTORY",
+            "issue_date": "2026-11-19",
+            "total_amount": 1850,
+            "currency": "EUR",
+            "declared_amount": 925.0
+        },
+        "missing_fields": [],
+        "contradictions": [
+            {
+                "type": "amount_mismatch",
+                "fields": [
+                    "total_amount",
+                    "declared_amount"
+                ]
+            }
+        ],
+        "source_document": "doc-repair_estimate-004-contradictory.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    },
+    {
+        "filename": "doc-repair_estimate-005-contradictory-scanned.pdf",
+        "synthetic": true,
+        "variant": "contradictory",
+        "source_claim_template": "CLM-SYN-001",
+        "expected_fields": {
+            "document_id": "DOC-REPAIR_ESTIMATE-005-CONTRADICTORY",
+            "document_type": "repair_estimate",
+            "claim_id": "CLM-DOC-REPAIR_ESTIMATE-005-CONTRADICTORY",
+            "policy_id": "POL-DOC-REPAIR_ESTIMATE-005-CONTRADICTORY",
+            "issue_date": "2026-11-19",
+            "total_amount": 1850,
+            "currency": "EUR",
+            "declared_amount": 925.0
+        },
+        "missing_fields": [],
+        "contradictions": [
+            {
+                "type": "amount_mismatch",
+                "fields": [
+                    "total_amount",
+                    "declared_amount"
+                ]
+            }
+        ],
+        "source_document": "doc-repair_estimate-005-contradictory.pdf",
+        "format": "scanned",
+        "scan_quality": "medium",
+        "scan_parameters": {
+            "dpi": 150,
+            "rotation": 1,
+            "blur": 0.4,
+            "contrast": 0.9,
+            "jpeg_quality": 75
+        }
+    }
+]

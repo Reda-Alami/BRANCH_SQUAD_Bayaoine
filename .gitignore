@@ -1,39 +1,54 @@
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# Python
 __pycache__/
 .pytest_cache/
+*.pyc
+
+# Python virtual environments
+.venv/
+.venv-document/
+.venv-integration/
+
+# Frontend
 .next/
 node_modules/
-data/raw/
+dist/
+
+# macOS
+.DS_Store
+
+# Logs
 *.log
+
+# Sensitive participant files
 participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
-# Python virtual environment
-.venv/
-*.pyc
 
-# macOS
-.DS_Store
+# Raw data
+data/raw/
+
+# External vision datasets
+data/vehide/raw/
+data/vehide/images/
+data/vehide/annotations/
 
 # AI model weights
 *.pt
 *.pth
 *.onnx
 
-# External datasets
-data/vehide/raw/
-data/vehide/images/
-data/vehide/annotations/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Temporary Python environments
-.venv-document/
+# Official trained VeriClaim model
+!models/vision/yolo11s_seg_v1_best.pt
 
 # Local vision tests
 data/vision-test/
 results/vision/local-inference/
+
+# Jupyter
+.ipynb_checkpoints/

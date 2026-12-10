@@ -1,0 +1,1035 @@
+[
+    {
+        "filename": "doc-repair_estimate-005-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "repair_estimate",
+        "status": "needs_human_review",
+        "total_fields": 8,
+        "correct_fields": 7,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-REPAIR_ESTIMATE-005-NORMAL",
+                "predicted": "DOC-REPAIR_ESTIMATE-005-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "document_type",
+                "expected": "repair_estimate",
+                "predicted": "repair_estimate",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-REPAIR_ESTIMATE-005-NORMAL",
+                "predicted": "CLM-DOC-REPAIR_ESTIMATE-005-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-REPAIR_ESTIMATE-005-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "issue_date",
+                "expected": "2026-11-22",
+                "predicted": "2026-11-22",
+                "correct": true
+            },
+            {
+                "field": "total_amount",
+                "expected": 4200,
+                "predicted": 4200.0,
+                "correct": true
+            },
+            {
+                "field": "currency",
+                "expected": "EUR",
+                "predicted": "EUR",
+                "correct": true
+            },
+            {
+                "field": "declared_amount",
+                "expected": null,
+                "predicted": null,
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "policy_id",
+                "raw_value": "POL-DOC-REPAIR ESTIMATE-005-NORMAL",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000251
+    },
+    {
+        "filename": "doc-repair_estimate-008-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "repair_estimate",
+        "status": "needs_human_review",
+        "total_fields": 8,
+        "correct_fields": 7,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-REPAIR_ESTIMATE-008-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "document_type",
+                "expected": "repair_estimate",
+                "predicted": "repair_estimate",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-REPAIR_ESTIMATE-008-NORMAL",
+                "predicted": "CLM-DOC-REPAIR_ESTIMATE-008-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-REPAIR_ESTIMATE-008-NORMAL",
+                "predicted": "POL-DOC-REPAIR_ESTIMATE-008-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "issue_date",
+                "expected": "2026-11-19",
+                "predicted": "2026-11-19",
+                "correct": true
+            },
+            {
+                "field": "total_amount",
+                "expected": 1850,
+                "predicted": 1850.0,
+                "correct": true
+            },
+            {
+                "field": "currency",
+                "expected": "EUR",
+                "predicted": "EUR",
+                "correct": true
+            },
+            {
+                "field": "declared_amount",
+                "expected": null,
+                "predicted": null,
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "document_id",
+                "raw_value": "DOC-REPAIR. ESTIMATE-008-NORMAL",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000234
+    },
+    {
+        "filename": "doc-accident_statement-005-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "accident_statement",
+        "status": "needs_human_review",
+        "total_fields": 7,
+        "correct_fields": 5,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-ACCIDENT_STATEMENT-005-NORMAL",
+                "predicted": "DOC-ACCIDENT_STATEMENT-005-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "document_type",
+                "expected": "accident_statement",
+                "predicted": "accident_statement",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-ACCIDENT_STATEMENT-005-NORMAL",
+                "predicted": "CLM-DOC-ACCIDENT_STATEMENT-005-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-ACCIDENT_STATEMENT-005-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "incident_date",
+                "expected": "2026-11-17",
+                "predicted": "2026-11-17",
+                "correct": true
+            },
+            {
+                "field": "incident_type",
+                "expected": "collision",
+                "predicted": "collision",
+                "correct": true
+            },
+            {
+                "field": "description",
+                "expected": "Lateral impact while parking.",
+                "predicted": "Lateral impact while parking",
+                "correct": false
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "policy_id",
+                "raw_value": "POL-DOC-ACCIDENT _STATEMENT-005-NORMAL",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000245
+    },
+    {
+        "filename": "doc-accident_statement-007-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "accident_statement",
+        "status": "needs_human_review",
+        "total_fields": 7,
+        "correct_fields": 5,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-ACCIDENT_STATEMENT-007-NORMAL",
+                "predicted": "DOC-ACCIDENT_STATEMENT-007-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "document_type",
+                "expected": "accident_statement",
+                "predicted": "accident_statement",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-ACCIDENT_STATEMENT-007-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-ACCIDENT_STATEMENT-007-NORMAL",
+                "predicted": "POL-DOC-ACCIDENT_STATEMENT-007-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "incident_date",
+                "expected": "2026-11-28",
+                "predicted": "2026-11-28",
+                "correct": true
+            },
+            {
+                "field": "incident_type",
+                "expected": "mechanical_failure",
+                "predicted": "mechanical_faiiure",
+                "correct": false
+            },
+            {
+                "field": "description",
+                "expected": "Engine failure without a collision.",
+                "predicted": "Engine failure without a collision.",
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "claim_id",
+                "raw_value": "CLM-DOC-ACCIDENT_ STATEMENT-007-NORMAL",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000176
+    },
+    {
+        "filename": "doc-accident_statement-008-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "accident_statement",
+        "status": "needs_human_review",
+        "total_fields": 7,
+        "correct_fields": 5,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-ACCIDENT_STATEMENT-008-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "document_type",
+                "expected": "accident_statement",
+                "predicted": "accident_statement",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-ACCIDENT_STATEMENT-008-NORMAL",
+                "predicted": "CLM-DOC-ACCIDENT_STATEMENT-008-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-ACCIDENT_STATEMENT-008-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "incident_date",
+                "expected": "2026-11-20",
+                "predicted": "2026-11-20",
+                "correct": true
+            },
+            {
+                "field": "incident_type",
+                "expected": "collision",
+                "predicted": "collision",
+                "correct": true
+            },
+            {
+                "field": "description",
+                "expected": "Front impact at low speed.",
+                "predicted": "Front impact at low speed.",
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "document_id",
+                "raw_value": "DOC-ACCIDENT STATEMENT-008-NORMAL",
+                "reason": "Invalid ID format"
+            },
+            {
+                "field": "policy_id",
+                "raw_value": "POL-DOC-ACCIDENT STATEMENT-008-NORMAL",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000141
+    },
+    {
+        "filename": "doc-accident_statement-010-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "accident_statement",
+        "status": "needs_human_review",
+        "total_fields": 7,
+        "correct_fields": 6,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-ACCIDENT_STATEMENT-010-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "document_type",
+                "expected": "accident_statement",
+                "predicted": "accident_statement",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-ACCIDENT_STATEMENT-010-NORMAL",
+                "predicted": "CLM-DOC-ACCIDENT_STATEMENT-010-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-ACCIDENT_STATEMENT-010-NORMAL",
+                "predicted": "POL-DOC-ACCIDENT_STATEMENT-010-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "incident_date",
+                "expected": "2026-11-25",
+                "predicted": "2026-11-25",
+                "correct": true
+            },
+            {
+                "field": "incident_type",
+                "expected": "collision",
+                "predicted": "collision",
+                "correct": true
+            },
+            {
+                "field": "description",
+                "expected": "Major damage reported after an alleged overnight incident.",
+                "predicted": "Major damage reported after an alleged overnight incident.",
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "document_id",
+                "raw_value": "DOC-ACCIDENT STATEMENT-010-NORMAL",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000245
+    },
+    {
+        "filename": "doc-accident_report-003-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "accident_report",
+        "status": "success",
+        "total_fields": 7,
+        "correct_fields": 6,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-ACCIDENT_REPORT-003-NORMAL",
+                "predicted": "DOC-ACCIDENT_REPORT-003-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "document_type",
+                "expected": "accident_report",
+                "predicted": "accident_report",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-ACCIDENT_REPORT-003-NORMAL",
+                "predicted": "CLM-DOC-ACCIDENT_REPORT-003-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-ACCIDENT_REPORT-003-NORMAL",
+                "predicted": "POL-DOC-ACCIDENT_REPORT-003-NORMAL",
+                "correct": true
+            },
+            {
+                "field": "incident_date",
+                "expected": "2026-11-28",
+                "predicted": "2026-11-28",
+                "correct": true
+            },
+            {
+                "field": "incident_type",
+                "expected": "mechanical_failure",
+                "predicted": "mechanical failure",
+                "correct": false
+            },
+            {
+                "field": "description",
+                "expected": "Engine failure without a collision.",
+                "predicted": "Engine failure without a collision.",
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [],
+        "processing_time_seconds": 0.000209
+    },
+    {
+        "filename": "doc-insurance_policy-002-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "insurance_policy",
+        "status": "needs_human_review",
+        "total_fields": 9,
+        "correct_fields": 5,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-INSURANCE_POLICY-002-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "document_type",
+                "expected": "insurance_policy",
+                "predicted": "insurance_policy",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-INSURANCE_POLICY-002-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-INSURANCE_POLICY-002-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "product",
+                "expected": "auto-premium",
+                "predicted": "aulo-premium",
+                "correct": false
+            },
+            {
+                "field": "effective_from",
+                "expected": "2026-01-01",
+                "predicted": "2026-01-01",
+                "correct": true
+            },
+            {
+                "field": "effective_to",
+                "expected": "2026-12-31",
+                "predicted": "2026-12-31",
+                "correct": true
+            },
+            {
+                "field": "deductible_eur",
+                "expected": 300,
+                "predicted": 300.0,
+                "correct": true
+            },
+            {
+                "field": "coverage",
+                "expected": [
+                    "collision_damage",
+                    "theft",
+                    "glass"
+                ],
+                "predicted": [
+                    "collision_damage",
+                    "theft",
+                    "glass"
+                ],
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "document_id",
+                "raw_value": "DOC-INSURANCE POLICY-002-NORMAL",
+                "reason": "Invalid ID format"
+            },
+            {
+                "field": "claim_id",
+                "raw_value": "CLM-DOC-INSURANCE POLICY-002-NORMAL",
+                "reason": "Invalid ID format"
+            },
+            {
+                "field": "policy_id",
+                "raw_value": "POL-DOC-INSURANCE POLICY-002-NORMAL",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000262
+    },
+    {
+        "filename": "doc-insurance_policy-004-normal-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "normal",
+        "document_type": "insurance_policy",
+        "status": "needs_human_review",
+        "total_fields": 9,
+        "correct_fields": 5,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-INSURANCE_POLICY-004-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "document_type",
+                "expected": "insurance_policy",
+                "predicted": "insurance_policy",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-INSURANCE_POLICY-004-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-INSURANCE_POLICY-004-NORMAL",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "product",
+                "expected": "auto-standard",
+                "predicted": "aulo-standard",
+                "correct": false
+            },
+            {
+                "field": "effective_from",
+                "expected": "2026-06-01",
+                "predicted": "2026-06-01",
+                "correct": true
+            },
+            {
+                "field": "effective_to",
+                "expected": "2026-12-31",
+                "predicted": "2026-12-31",
+                "correct": true
+            },
+            {
+                "field": "deductible_eur",
+                "expected": 750,
+                "predicted": 750.0,
+                "correct": true
+            },
+            {
+                "field": "coverage",
+                "expected": [
+                    "collision_damage"
+                ],
+                "predicted": [
+                    "collision_damage"
+                ],
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "document_id",
+                "raw_value": "DOC-INSURANCE POLICY-004-NORMAL",
+                "reason": "Invalid ID format"
+            },
+            {
+                "field": "claim_id",
+                "raw_value": "CLM-DOC-INSURANCE _POLICY-004-NORMAL",
+                "reason": "Invalid ID format"
+            },
+            {
+                "field": "policy_id",
+                "raw_value": "POL-DOC-INSURANCE POLICY-004-NORMAL",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000292
+    },
+    {
+        "filename": "doc-repair_estimate-001-incomplete-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "incomplete",
+        "document_type": "repair_estimate",
+        "status": "needs_human_review",
+        "total_fields": 8,
+        "correct_fields": 5,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-REPAIR_ESTIMATE-001-INCOMPLETE",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "document_type",
+                "expected": "repair_estimate",
+                "predicted": "repair_estimate",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-REPAIR_ESTIMATE-001-INCOMPLETE",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-REPAIR_ESTIMATE-001-INCOMPLETE",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "issue_date",
+                "expected": "2026-11-19",
+                "predicted": "2026-11-19",
+                "correct": true
+            },
+            {
+                "field": "total_amount",
+                "expected": null,
+                "predicted": null,
+                "correct": true
+            },
+            {
+                "field": "currency",
+                "expected": "EUR",
+                "predicted": "EUR",
+                "correct": true
+            },
+            {
+                "field": "declared_amount",
+                "expected": null,
+                "predicted": null,
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [
+                "total_amount"
+            ],
+            "predicted": [
+                "total_amount"
+            ],
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "document_id",
+                "raw_value": "DOC-REPAIR_E STIMATE-001-INCOMPLETE",
+                "reason": "Invalid ID format"
+            },
+            {
+                "field": "claim_id",
+                "raw_value": "CLM-DOC-REPAIR _ESTIMATE-001-INCOMPLETE",
+                "reason": "Invalid ID format"
+            },
+            {
+                "field": "policy_id",
+                "raw_value": "POL-DOC-REPAIR _ESTIMATE-001 -INCOMPLETE",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000232
+    },
+    {
+        "filename": "doc-repair_estimate-004-incomplete-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "incomplete",
+        "document_type": "repair_estimate",
+        "status": "needs_human_review",
+        "total_fields": 8,
+        "correct_fields": 6,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-REPAIR_ESTIMATE-004-INCOMPLETE",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "document_type",
+                "expected": "repair_estimate",
+                "predicted": "repair_estimate",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-REPAIR_ESTIMATE-004-INCOMPLETE",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-REPAIR_ESTIMATE-004-INCOMPLETE",
+                "predicted": "POL-DOC-REPAIR_ESTIMATE-004-INCOMPLETE",
+                "correct": true
+            },
+            {
+                "field": "issue_date",
+                "expected": "2026-11-30",
+                "predicted": "2026-11-30",
+                "correct": true
+            },
+            {
+                "field": "total_amount",
+                "expected": null,
+                "predicted": null,
+                "correct": true
+            },
+            {
+                "field": "currency",
+                "expected": "EUR",
+                "predicted": "EUR",
+                "correct": true
+            },
+            {
+                "field": "declared_amount",
+                "expected": null,
+                "predicted": null,
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [
+                "total_amount"
+            ],
+            "predicted": [
+                "claim_id",
+                "total_amount"
+            ],
+            "tp": 1,
+            "fp": 1,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "document_id",
+                "raw_value": "DOC-REPAIR_ESTIMATE-004-INCOMPLETE Ciaim ID CLM-DOC-REPAIR_ESTIMATE-004-INCOMPLETE",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000213
+    },
+    {
+        "filename": "doc-repair_estimate-005-incomplete-scanned.pdf",
+        "format": "scanned",
+        "scan_quality": "low",
+        "variant": "incomplete",
+        "document_type": "repair_estimate",
+        "status": "needs_human_review",
+        "total_fields": 8,
+        "correct_fields": 6,
+        "exact_match": false,
+        "field_results": [
+            {
+                "field": "document_id",
+                "expected": "DOC-REPAIR_ESTIMATE-005-INCOMPLETE",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "document_type",
+                "expected": "repair_estimate",
+                "predicted": "repair_estimate",
+                "correct": true
+            },
+            {
+                "field": "claim_id",
+                "expected": "CLM-DOC-REPAIR_ESTIMATE-005-INCOMPLETE",
+                "predicted": null,
+                "correct": false
+            },
+            {
+                "field": "policy_id",
+                "expected": "POL-DOC-REPAIR_ESTIMATE-005-INCOMPLETE",
+                "predicted": "POL-DOC-REPAIR_ESTIMATE-005-INCOMPLETE",
+                "correct": true
+            },
+            {
+                "field": "issue_date",
+                "expected": "2026-11-19",
+                "predicted": "2026-11-19",
+                "correct": true
+            },
+            {
+                "field": "total_amount",
+                "expected": null,
+                "predicted": null,
+                "correct": true
+            },
+            {
+                "field": "currency",
+                "expected": "EUR",
+                "predicted": "EUR",
+                "correct": true
+            },
+            {
+                "field": "declared_amount",
+                "expected": null,
+                "predicted": null,
+                "correct": true
+            }
+        ],
+        "missing_fields": {
+            "expected": [
+                "total_amount"
+            ],
+            "predicted": [
+                "claim_id",
+                "total_amount"
+            ],
+            "tp": 1,
+            "fp": 1,
+            "fn": 0
+        },
+        "contradictions": {
+            "expected": [],
+            "predicted": [],
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+        },
+        "invalid_fields": [
+            {
+                "field": "document_id",
+                "raw_value": "DOC-REPAIR_ESTIMATE-005-INCOMPLETE Ciaim ID CLM-DOC-REPAIR ESTIMATE-005-INCOMPLETE",
+                "reason": "Invalid ID format"
+            }
+        ],
+        "processing_time_seconds": 0.000205
+    }
+]

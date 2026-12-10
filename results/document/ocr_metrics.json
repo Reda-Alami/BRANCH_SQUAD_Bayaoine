@@ -1,0 +1,61 @@
+{
+    "engine": "Tesseract 5.5.5",
+    "language": "eng",
+    "dpi": 300,
+    "psm": 6,
+    "confidence_threshold": 0.6,
+    "overall": {
+        "documents": 45,
+        "successful_documents": 45,
+        "human_review_documents": 0,
+        "cer_micro": 0.100974,
+        "wer_micro": 0.166159,
+        "mean_document_cer": 0.100949,
+        "mean_document_wer": 0.16711,
+        "mean_confidence": 0.932787,
+        "mean_processing_time_seconds": 1.273161,
+        "median_processing_time_seconds": 1.087931,
+        "total_processing_time_seconds": 57.292242
+    },
+    "by_quality": {
+        "high": {
+            "documents": 15,
+            "successful_documents": 15,
+            "human_review_documents": 0,
+            "cer_micro": 0.0,
+            "wer_micro": 0.0,
+            "mean_document_cer": 0.0,
+            "mean_document_wer": 0.0,
+            "mean_confidence": 0.94718,
+            "mean_processing_time_seconds": 1.629835,
+            "median_processing_time_seconds": 1.318168,
+            "total_processing_time_seconds": 24.447526
+        },
+        "medium": {
+            "documents": 15,
+            "successful_documents": 15,
+            "human_review_documents": 0,
+            "cer_micro": 0.146327,
+            "wer_micro": 0.194595,
+            "mean_document_cer": 0.146927,
+            "mean_document_wer": 0.195663,
+            "mean_confidence": 0.94458,
+            "mean_processing_time_seconds": 1.179075,
+            "median_processing_time_seconds": 1.087931,
+            "total_processing_time_seconds": 17.686132
+        },
+        "low": {
+            "documents": 15,
+            "successful_documents": 15,
+            "human_review_documents": 0,
+            "cer_micro": 0.154885,
+            "wer_micro": 0.303867,
+            "mean_document_cer": 0.15592,
+            "mean_document_wer": 0.305666,
+            "mean_confidence": 0.9066,
+            "mean_processing_time_seconds": 1.010572,
+            "median_processing_time_seconds": 0.928121,
+            "total_processing_time_seconds": 15.158584
+        }
+    }
+}

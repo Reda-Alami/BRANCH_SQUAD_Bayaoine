@@ -1,0 +1,13 @@
+path: /content/vehide_yolo_v1
+train: images/train
+val: images/val
+test: images/test
+nc: 7
+names:
+  0: broken_light
+  1: missing_part
+  2: dent
+  3: tear
+  4: puncture
+  5: paint_scratch
+  6: broken_glass

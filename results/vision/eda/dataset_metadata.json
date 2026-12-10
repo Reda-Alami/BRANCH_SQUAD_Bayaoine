@@ -1,0 +1,55 @@
+{
+    "dataset_name": "VehiDE",
+    "dataset_version": "v1",
+    "task": "instance_segmentation",
+    "original_images": 13945,
+    "original_instances": 36081,
+    "final_images": 13226,
+    "final_instances": 33338,
+    "num_classes": 7,
+    "seed": 42,
+    "splits": {
+        "train": {
+            "images": 9354,
+            "labels": 9354,
+            "instances": 23407,
+            "errors": 0
+        },
+        "val": {
+            "images": 1656,
+            "labels": 1656,
+            "instances": 4312,
+            "errors": 0
+        },
+        "test": {
+            "images": 2216,
+            "labels": 2216,
+            "instances": 5619,
+            "errors": 0
+        }
+    },
+    "class_mapping": {
+        "0": "broken_light",
+        "1": "missing_part",
+        "2": "dent",
+        "3": "tear",
+        "4": "puncture",
+        "5": "paint_scratch",
+        "6": "broken_glass"
+    },
+    "preprocessing": {
+        "polygon_clipping": true,
+        "maximum_overflow_ratio": 0.01,
+        "exact_duplicate_detection": "SHA-256",
+        "near_duplicate_detection": "pHash",
+        "hamming_threshold": 5,
+        "group_based_split": true,
+        "invalid_polygons_remaining": 0,
+        "detected_cross_split_leakage": 0
+    },
+    "archive": {
+        "filename": "VehiDE_YOLO_v1.zip",
+        "sha256": "cdd0a9796ff177c2e3739d0c7a97ba223a52e1320c53526ff0262443f37f8cf5",
+        "size_bytes": 2206579405
+    }
+}
