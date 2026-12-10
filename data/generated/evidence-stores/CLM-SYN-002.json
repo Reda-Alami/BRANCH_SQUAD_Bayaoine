@@ -1,0 +1,49 @@
+{
+    "claim_id": "CLM-SYN-002",
+    "domain": "auto",
+    "evidences": [
+        {
+            "evidence_id": "ev-form-incident-date",
+            "source_type": "form",
+            "source_ref": "data/synthetic-dataset/claims.json#CLM-SYN-002/incident/date",
+            "claim": "Declared incident date: 2026-11-20",
+            "confidence": 1.0,
+            "attributes": {
+                "incident_date": "2026-11-20",
+                "is_synthetic": true
+            }
+        },
+        {
+            "evidence_id": "ev-form-incident-type",
+            "source_type": "form",
+            "source_ref": "data/synthetic-dataset/claims.json#CLM-SYN-002/incident/type",
+            "claim": "Declared incident type: collision",
+            "confidence": 1.0,
+            "attributes": {
+                "incident_type": "collision",
+                "is_synthetic": true
+            }
+        },
+        {
+            "evidence_id": "ev-form-declared-amount",
+            "source_type": "form",
+            "source_ref": "data/synthetic-dataset/claims.json#CLM-SYN-002/estimated_amount_eur",
+            "claim": "Declared repair amount: 4200 EUR",
+            "confidence": 1.0,
+            "attributes": {
+                "amount_eur": 4200,
+                "is_synthetic": true
+            }
+        }
+    ],
+    "fraud": {
+        "score": 0.0,
+        "signals": []
+    },
+    "consistency": {
+        "status": "ambiguous",
+        "issues": [
+            "Assessment pending"
+        ]
+    }
+}

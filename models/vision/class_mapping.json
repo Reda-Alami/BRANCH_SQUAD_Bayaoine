@@ -1,0 +1,31 @@
+{
+    "version": "1.0",
+    "num_classes": 7,
+    "original_to_english": {
+        "be_den": "broken_light",
+        "mat_bo_phan": "missing_part",
+        "mop_lom": "dent",
+        "rach": "tear",
+        "thung": "puncture",
+        "tray_son": "paint_scratch",
+        "vo_kinh": "broken_glass"
+    },
+    "original_to_id": {
+        "be_den": 0,
+        "mat_bo_phan": 1,
+        "mop_lom": 2,
+        "rach": 3,
+        "thung": 4,
+        "tray_son": 5,
+        "vo_kinh": 6
+    },
+    "id_to_class": {
+        "0": "broken_light",
+        "1": "missing_part",
+        "2": "dent",
+        "3": "tear",
+        "4": "puncture",
+        "5": "paint_scratch",
+        "6": "broken_glass"
+    }
+}
