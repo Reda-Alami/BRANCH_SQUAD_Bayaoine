@@ -1,0 +1,8 @@
+,train,val,test,Total
+broken_light,1835,330,435,2600
+missing_part,1944,319,429,2692
+dent,3751,654,922,5327
+tear,3438,680,909,5027
+puncture,1544,314,386,2244
+paint_scratch,9408,1759,2157,13324
+broken_glass,1487,256,381,2124

@@ -1,0 +1,13 @@
+,Training,Validation
+clipped_polygons,1176,259
+error_invalid_geometry,507,93
+error_major_overflow,72,24
+error_unsupported_geometry,0,1
+error_zero_area,1,0
+excluded_duplicate_images,31,0
+original_images,11621,2324
+original_instances,30046,6035
+quarantined_geometry_images,504,106
+retained_images,11086,2218
+retained_instances,27878,5624
+unchanged_polygons,26702,5365
