@@ -54,6 +54,24 @@ class Neo4jClient:
             result = session.run(cypher, parameters or {})
             return [record.data() for record in result]
 
+    def execute_write(self, callback, *args, **kwargs):
+        """Execute a managed atomic write transaction."""
+
+        if self.driver is None:
+            raise RuntimeError(
+                "Neo4j connection is not initialized"
+            )
+
+        with self.driver.session(
+            database=self.database
+        ) as session:
+
+            return session.execute_write(
+                callback,
+                *args,
+                **kwargs
+            )
+
     def close(self):
         """Close the database connection."""
 
