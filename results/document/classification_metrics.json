@@ -1,0 +1,77 @@
+{
+    "method": "Rule-Based NLP",
+    "overall": {
+        "documents": 90,
+        "correct_predictions": 90,
+        "accuracy": 1.0,
+        "human_review": 0,
+        "mean_confidence": 0.888889,
+        "mean_processing_time_seconds": 0.000294
+    },
+    "by_format": {
+        "digital": {
+            "documents": 45,
+            "correct_predictions": 45,
+            "accuracy": 1.0,
+            "human_review": 0,
+            "mean_confidence": 0.888889,
+            "mean_processing_time_seconds": 0.000242
+        },
+        "scanned": {
+            "documents": 45,
+            "correct_predictions": 45,
+            "accuracy": 1.0,
+            "human_review": 0,
+            "mean_confidence": 0.888889,
+            "mean_processing_time_seconds": 0.000345
+        }
+    },
+    "by_quality": {
+        "digital": {
+            "documents": 45,
+            "correct_predictions": 45,
+            "accuracy": 1.0,
+            "human_review": 0,
+            "mean_confidence": 0.888889,
+            "mean_processing_time_seconds": 0.000242
+        },
+        "high": {
+            "documents": 15,
+            "correct_predictions": 15,
+            "accuracy": 1.0,
+            "human_review": 0,
+            "mean_confidence": 0.916667,
+            "mean_processing_time_seconds": 0.000339
+        },
+        "medium": {
+            "documents": 15,
+            "correct_predictions": 15,
+            "accuracy": 1.0,
+            "human_review": 0,
+            "mean_confidence": 0.866667,
+            "mean_processing_time_seconds": 0.000281
+        },
+        "low": {
+            "documents": 15,
+            "correct_predictions": 15,
+            "accuracy": 1.0,
+            "human_review": 0,
+            "mean_confidence": 0.883333,
+            "mean_processing_time_seconds": 0.000416
+        }
+    },
+    "confusion_matrix": {
+        "repair_estimate": {
+            "repair_estimate": 40
+        },
+        "accident_statement": {
+            "accident_statement": 20
+        },
+        "accident_report": {
+            "accident_report": 20
+        },
+        "insurance_policy": {
+            "insurance_policy": 10
+        }
+    }
+}

@@ -1,0 +1,183 @@
+{
+    "pipeline": "VeriClaim Document Agent",
+    "overall": {
+        "documents": 90,
+        "total_fields": 690,
+        "correct_fields": 666,
+        "field_extraction_accuracy": 0.965217,
+        "exact_document_match_rate": 0.877778,
+        "classification_accuracy": 1.0,
+        "status_distribution": {
+            "success": 62,
+            "needs_human_review": 28
+        },
+        "human_review_rate": 0.311111,
+        "expected_anomaly_documents": 20,
+        "expected_anomalies_referred": 20,
+        "undetected_erroneous_documents": 0,
+        "undetected_erroneous_filenames": [],
+        "total_evidences": 584,
+        "documents_with_evidences": 81,
+        "schema_valid_evidence_documents": 81,
+        "documents_with_schema_errors": 0,
+        "documents_with_duplicate_evidence_ids": 0,
+        "unsafe_document_associations": 0,
+        "mean_processing_time_seconds": 0.616664,
+        "median_processing_time_seconds": 0.47767
+    },
+    "by_format": {
+        "digital": {
+            "documents": 45,
+            "total_fields": 345,
+            "correct_fields": 345,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_match_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "status_distribution": {
+                "success": 35,
+                "needs_human_review": 10
+            },
+            "human_review_rate": 0.222222,
+            "expected_anomaly_documents": 10,
+            "expected_anomalies_referred": 10,
+            "undetected_erroneous_documents": 0,
+            "undetected_erroneous_filenames": [],
+            "total_evidences": 325,
+            "documents_with_evidences": 45,
+            "schema_valid_evidence_documents": 45,
+            "documents_with_schema_errors": 0,
+            "documents_with_duplicate_evidence_ids": 0,
+            "unsafe_document_associations": 0,
+            "mean_processing_time_seconds": 0.013806,
+            "median_processing_time_seconds": 0.011066
+        },
+        "scanned": {
+            "documents": 45,
+            "total_fields": 345,
+            "correct_fields": 321,
+            "field_extraction_accuracy": 0.930435,
+            "exact_document_match_rate": 0.755556,
+            "classification_accuracy": 1.0,
+            "status_distribution": {
+                "success": 27,
+                "needs_human_review": 18
+            },
+            "human_review_rate": 0.4,
+            "expected_anomaly_documents": 10,
+            "expected_anomalies_referred": 10,
+            "undetected_erroneous_documents": 0,
+            "undetected_erroneous_filenames": [],
+            "total_evidences": 259,
+            "documents_with_evidences": 36,
+            "schema_valid_evidence_documents": 36,
+            "documents_with_schema_errors": 0,
+            "documents_with_duplicate_evidence_ids": 0,
+            "unsafe_document_associations": 0,
+            "mean_processing_time_seconds": 1.219522,
+            "median_processing_time_seconds": 1.17363
+        }
+    },
+    "by_quality": {
+        "digital": {
+            "documents": 45,
+            "total_fields": 345,
+            "correct_fields": 345,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_match_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "status_distribution": {
+                "success": 35,
+                "needs_human_review": 10
+            },
+            "human_review_rate": 0.222222,
+            "expected_anomaly_documents": 10,
+            "expected_anomalies_referred": 10,
+            "undetected_erroneous_documents": 0,
+            "undetected_erroneous_filenames": [],
+            "total_evidences": 325,
+            "documents_with_evidences": 45,
+            "schema_valid_evidence_documents": 45,
+            "documents_with_schema_errors": 0,
+            "documents_with_duplicate_evidence_ids": 0,
+            "unsafe_document_associations": 0,
+            "mean_processing_time_seconds": 0.013806,
+            "median_processing_time_seconds": 0.011066
+        },
+        "high": {
+            "documents": 15,
+            "total_fields": 117,
+            "correct_fields": 117,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_match_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "status_distribution": {
+                "success": 13,
+                "needs_human_review": 2
+            },
+            "human_review_rate": 0.133333,
+            "expected_anomaly_documents": 2,
+            "expected_anomalies_referred": 2,
+            "undetected_erroneous_documents": 0,
+            "undetected_erroneous_filenames": [],
+            "total_evidences": 109,
+            "documents_with_evidences": 15,
+            "schema_valid_evidence_documents": 15,
+            "documents_with_schema_errors": 0,
+            "documents_with_duplicate_evidence_ids": 0,
+            "unsafe_document_associations": 0,
+            "mean_processing_time_seconds": 1.300951,
+            "median_processing_time_seconds": 1.200831
+        },
+        "medium": {
+            "documents": 15,
+            "total_fields": 113,
+            "correct_fields": 113,
+            "field_extraction_accuracy": 1.0,
+            "exact_document_match_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "status_distribution": {
+                "success": 11,
+                "needs_human_review": 4
+            },
+            "human_review_rate": 0.266667,
+            "expected_anomaly_documents": 4,
+            "expected_anomalies_referred": 4,
+            "undetected_erroneous_documents": 0,
+            "undetected_erroneous_filenames": [],
+            "total_evidences": 109,
+            "documents_with_evidences": 15,
+            "schema_valid_evidence_documents": 15,
+            "documents_with_schema_errors": 0,
+            "documents_with_duplicate_evidence_ids": 0,
+            "unsafe_document_associations": 0,
+            "mean_processing_time_seconds": 1.212509,
+            "median_processing_time_seconds": 1.141827
+        },
+        "low": {
+            "documents": 15,
+            "total_fields": 115,
+            "correct_fields": 91,
+            "field_extraction_accuracy": 0.791304,
+            "exact_document_match_rate": 0.266667,
+            "classification_accuracy": 1.0,
+            "status_distribution": {
+                "needs_human_review": 12,
+                "success": 3
+            },
+            "human_review_rate": 0.8,
+            "expected_anomaly_documents": 4,
+            "expected_anomalies_referred": 4,
+            "undetected_erroneous_documents": 0,
+            "undetected_erroneous_filenames": [],
+            "total_evidences": 41,
+            "documents_with_evidences": 6,
+            "schema_valid_evidence_documents": 6,
+            "documents_with_schema_errors": 0,
+            "documents_with_duplicate_evidence_ids": 0,
+            "unsafe_document_associations": 0,
+            "mean_processing_time_seconds": 1.145105,
+            "median_processing_time_seconds": 0.92046
+        }
+    },
+    "total_evaluation_time_seconds": 55.881421
+}
