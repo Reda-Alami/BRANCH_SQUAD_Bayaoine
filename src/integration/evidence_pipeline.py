@@ -4,58 +4,11 @@ from copy import deepcopy
 from pathlib import Path
 
 from agents.document_agent import DocumentAgent
+from agents.form_agent import FormAgent
 from agents.evidence_builder import EvidenceBuilder
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data/synthetic-dataset"
-
-
-class FormAgent:
-
-    def process(self, claim):
-        incident = claim["incident"]
-        source = (
-            "data/synthetic-dataset/claims.json"
-            f"#{claim['claim_id']}"
-        )
-
-        def evidence(eid, field, value, text, ref):
-            return {
-                "evidence_id": eid,
-                "source_type": "form",
-                "source_ref": source + ref,
-                "claim": text,
-                "confidence": 1.0,
-                "attributes": {
-                    field: value,
-                    "is_synthetic": True,
-                    "confidence_kind": "declared_value"
-                }
-            }
-
-        return [
-            evidence(
-                "ev-form-incident-date",
-                "incident_date",
-                incident["date"],
-                f"Declared incident date: {incident['date']}",
-                "/incident/date"
-            ),
-            evidence(
-                "ev-form-incident-type",
-                "incident_type",
-                incident["type"],
-                f"Declared incident type: {incident['type']}",
-                "/incident/type"
-            ),
-            evidence(
-                "ev-form-declared-amount",
-                "amount_eur",
-                claim["estimated_amount_eur"],
-                f"Declared amount: {claim['estimated_amount_eur']} EUR",
-                "/estimated_amount_eur"
-            )
-        ]
 
 
 class DocumentAdapter:
@@ -216,15 +169,110 @@ class EvidencePipeline:
         self.validator = EvidenceBuilder()
         self.vision = None
 
-    def process(self, claim):
-        evidences = self.form.process(claim)
-        document_results = []
-        issues = []
-        aliases = []
-        inconsistent = False
+    def process(
+        self,
+        claim,
+        source_ref=None,
+        is_synthetic=True,
+        return_form_result=False
+    ):
+        if source_ref is None:
+            manifest = DATA / "claims.json"
+            payload = json.loads(manifest.read_text())
 
-        for attachment in claim.get("attachments", []):
-            path = (DATA / attachment).resolve()
+            if isinstance(payload, list):
+                claims = payload
+                prefix = "#"
+            else:
+                claims = payload["claims"]
+                prefix = "#/claims"
+
+            matches = [
+                i for i, item in enumerate(claims)
+                if item == claim
+            ]
+
+            if len(matches) != 1:
+                raise ValueError(
+                    "Explicit claim source_ref required"
+                )
+
+            source_ref = (
+                "data/synthetic-dataset/claims.json"
+                f"{prefix}/{matches[0]}"
+            )
+
+        form_result = self.form.process(
+            claim_data=claim,
+            source_ref=source_ref,
+            is_synthetic=is_synthetic
+        )
+
+        if not form_result["identity_valid"]:
+            raise ValueError("invalid_claim_identity")
+
+        if form_result["errors"]:
+            raise ValueError(
+                f"form_processing_failed: {form_result['errors']}"
+            )
+
+        normalized = form_result["normalized_claim"]
+
+        validated_claim = {
+            "claim_id": normalized["claim_id"],
+            "policy_id": normalized["policy_id"],
+            "domain": normalized["domain"],
+            "incident": {},
+            "attachments": normalized.get("attachments", [])
+        }
+
+        for field, target in {
+            "incident_date": "date",
+            "incident_type": "type",
+            "incident_description": "description",
+            "incident_location": "location"
+        }.items():
+            if field in normalized:
+                validated_claim["incident"][target] = normalized[field]
+
+        if "estimated_amount_eur" in normalized:
+            validated_claim["estimated_amount_eur"] = (
+                normalized["estimated_amount_eur"]
+            )
+
+        evidences = deepcopy(form_result["evidences"])
+        document_results = []
+        issues = list(form_result["consistency"]["issues"])
+        aliases = []
+
+        inconsistent = (
+            form_result["consistency"]["status"]
+            == "inconsistent"
+        )
+
+        if form_result["status"] != "success":
+            issues.append("form_requires_human_review")
+
+        source_path = source_ref.partition("#")[0]
+        source_file = (ROOT / source_path).resolve()
+
+        if not source_file.is_relative_to((ROOT / "data").resolve()):
+            raise ValueError("invalid_claim_source")
+
+        if not source_file.is_file():
+            raise ValueError("missing_claim_source")
+
+        attachment_base = source_file.parent
+        seen_paths = set()
+
+        for attachment in normalized.get("attachments", []):
+            path = (attachment_base / attachment["path"]).resolve()
+
+            if path in seen_paths:
+                issues.append("duplicate_resolved_attachment")
+                continue
+
+            seen_paths.add(path)
 
             if not path.is_relative_to((ROOT / "data").resolve()):
                 issues.append("invalid_attachment_path")
@@ -234,12 +282,16 @@ class EvidencePipeline:
                 issues.append(f"missing_attachment:{path.name}")
                 continue
 
+            if path.stat().st_size > 15 * 1024 * 1024:
+                issues.append(f"attachment_too_large:{path.name}")
+                continue
+
             suffix = path.suffix.lower()
 
             if suffix in {".pdf", ".txt"}:
 
                 original, derived, result = (
-                    self.document.process(claim, path)
+                    self.document.process(validated_claim, path)
                 )
 
                 evidences.extend(original)
@@ -293,8 +345,8 @@ class EvidencePipeline:
             issues.append("missing_usable_repair_estimate")
 
         store = {
-            "claim_id": claim["claim_id"],
-            "domain": "auto",
+            "claim_id": normalized["claim_id"],
+            "domain": normalized["domain"],
             "evidences": evidences,
             "fraud": {
                 "score": 0.0,
@@ -311,5 +363,8 @@ class EvidencePipeline:
         }
 
         self.validator.validate_store(store)
+
+        if return_form_result:
+            return store, document_results, form_result, validated_claim
 
         return store, document_results

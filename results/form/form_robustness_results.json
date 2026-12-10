@@ -30,7 +30,7 @@
                 "invalid_input:expected_json_object"
             ],
             "failures": [],
-            "processing_time_seconds": 6.668000423815101e-06
+            "processing_time_seconds": 1.7080019460991025e-06
         },
         {
             "test_id": 2,
@@ -58,7 +58,7 @@
                 "invalid_input:expected_json_object"
             ],
             "failures": [],
-            "processing_time_seconds": 7.185000868048519e-06
+            "processing_time_seconds": 1.167005393654108e-06
         },
         {
             "test_id": 3,
@@ -86,7 +86,7 @@
                 "invalid_input:expected_json_object"
             ],
             "failures": [],
-            "processing_time_seconds": 4.187000740785152e-06
+            "processing_time_seconds": 1.0420044418424368e-06
         },
         {
             "test_id": 4,
@@ -116,7 +116,7 @@
                 "invalid_claim_identity"
             ],
             "failures": [],
-            "processing_time_seconds": 0.0005417120046331547
+            "processing_time_seconds": 0.00017004199617076665
         },
         {
             "test_id": 5,
@@ -146,7 +146,7 @@
                 "invalid_claim_identity"
             ],
             "failures": [],
-            "processing_time_seconds": 0.0005214850025367923
+            "processing_time_seconds": 0.00014029198791831732
         },
         {
             "test_id": 6,
@@ -176,7 +176,7 @@
                 "invalid_claim_identity"
             ],
             "failures": [],
-            "processing_time_seconds": 0.0002619580045575276
+            "processing_time_seconds": 8.604199683759362e-05
         },
         {
             "test_id": 7,
@@ -206,7 +206,7 @@
                 "invalid_claim_identity"
             ],
             "failures": [],
-            "processing_time_seconds": 0.00025757899857126176
+            "processing_time_seconds": 8.420798985753208e-05
         },
         {
             "test_id": 8,
@@ -236,7 +236,7 @@
                 "invalid_claim_identity"
             ],
             "failures": [],
-            "processing_time_seconds": 0.00025975299649871886
+            "processing_time_seconds": 8.520900155417621e-05
         },
         {
             "test_id": 9,
@@ -270,7 +270,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0007819989987183362
+            "processing_time_seconds": 0.00023187500482890755
         },
         {
             "test_id": 10,
@@ -304,7 +304,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006921280000824481
+            "processing_time_seconds": 0.00021258299238979816
         },
         {
             "test_id": 11,
@@ -338,7 +338,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006619539999519475
+            "processing_time_seconds": 0.0002053749922197312
         },
         {
             "test_id": 12,
@@ -378,7 +378,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0008638790022814646
+            "processing_time_seconds": 0.0002715839946176857
         },
         {
             "test_id": 13,
@@ -412,7 +412,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006688449939247221
+            "processing_time_seconds": 0.00021483300952240825
         },
         {
             "test_id": 14,
@@ -446,7 +446,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0007952520027174614
+            "processing_time_seconds": 0.00021612498676404357
         },
         {
             "test_id": 15,
@@ -480,7 +480,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006989640023675747
+            "processing_time_seconds": 0.0002131670044036582
         },
         {
             "test_id": 16,
@@ -514,7 +514,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006722219986841083
+            "processing_time_seconds": 0.00020500000391621143
         },
         {
             "test_id": 17,
@@ -565,7 +565,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0007039050033199601
+            "processing_time_seconds": 0.00021262500376906246
         },
         {
             "test_id": 18,
@@ -599,7 +599,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006543089984916151
+            "processing_time_seconds": 0.00020149999181739986
         },
         {
             "test_id": 19,
@@ -636,7 +636,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006226499972399324
+            "processing_time_seconds": 0.00020200001017656177
         },
         {
             "test_id": 20,
@@ -670,7 +670,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006264080002438277
+            "processing_time_seconds": 0.00027075000980403274
         },
         {
             "test_id": 21,
@@ -714,7 +714,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0006773200002498925
+            "processing_time_seconds": 0.00023608400078956038
         },
         {
             "test_id": 22,
@@ -758,7 +758,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0007498490012949333
+            "processing_time_seconds": 0.0002252080012112856
         },
         {
             "test_id": 23,
@@ -802,7 +802,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0007872370042605326
+            "processing_time_seconds": 0.00022095801250543445
         },
         {
             "test_id": 24,
@@ -851,7 +851,7 @@
                 "invalid_claim_identity"
             ],
             "failures": [],
-            "processing_time_seconds": 0.001735164005367551
+            "processing_time_seconds": 9.537499863654375e-05
         },
         {
             "test_id": 25,
@@ -904,7 +904,7 @@
             },
             "errors": [],
             "failures": [],
-            "processing_time_seconds": 0.0007894459995441139
+            "processing_time_seconds": 0.00021645899687428027
         }
     ]
 }

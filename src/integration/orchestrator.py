@@ -37,7 +37,13 @@ class VeriClaimOrchestrator:
                     "Unexpected Neo4j database"
                 )
 
-        store, documents = self.pipeline.process(claim)
+        store, documents, form_result, validated_claim = (
+            self.pipeline.process(
+                claim,
+                is_synthetic=self.demo_mode,
+                return_form_result=True
+            )
+        )
 
         build_graph(store)
 
@@ -58,9 +64,11 @@ class VeriClaimOrchestrator:
             ),
             "evidence_store": store,
             "document_results": documents,
+            "form_result": form_result,
+            "normalized_claim": form_result["normalized_claim"],
             "fraud_assessment": assessment.model_dump(
                 mode="json"
             )
         }
 
-        return self.decision_engine.process(claim, result)
+        return self.decision_engine.process(validated_claim, result)

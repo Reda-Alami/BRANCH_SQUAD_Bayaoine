@@ -61,6 +61,25 @@ class ContractReasoner:
             "reasons": []
         }
 
+        # Register actual clauses as structured evidence.
+        for clause_id, content in self.clauses.items():
+
+            store["evidences"].append({
+                "evidence_id": (
+                    f"ev-contract-{clause_id.lower()}"
+                ),
+                "source_type": "contract",
+                "source_ref": (
+                    "data/synthetic-dataset/contracts/"
+                    f"auto-policy-synthetic.md#{clause_id}"
+                ),
+                "claim": content,
+                "confidence": 1.0,
+                "attributes": {
+                    "clause_id": clause_id
+                }
+            })
+
         if len(policies) != 1:
             result["reasons"].append(
                 "Insurance policy unavailable or ambiguous."
@@ -145,7 +164,7 @@ class ContractReasoner:
 
             elif (
                 "ev-pdf-estimate-amount" not in evidence
-                or not claim["incident"].get("description")
+                or "ev-form-incident-description" not in evidence
             ):
 
                 result["clause_ids"].append("C-03")
@@ -178,9 +197,10 @@ class ContractReasoner:
 
                 result["clause_ids"].append("C-05")
 
-                result["evidence_ids"].append(
-                    "ev-pdf-estimate-amount"
-                )
+                result["evidence_ids"].extend([
+                    "ev-pdf-estimate-amount",
+                    "ev-form-incident-description"
+                ])
 
                 result["reasons"].append(
                     "Collision coverage and policy dates match. "
@@ -193,25 +213,6 @@ class ContractReasoner:
             result["reasons"].append(
                 "Unsupported incident type."
             )
-
-        # Register actual clauses as structured evidence.
-        for clause_id, content in self.clauses.items():
-
-            store["evidences"].append({
-                "evidence_id": (
-                    f"ev-contract-{clause_id.lower()}"
-                ),
-                "source_type": "contract",
-                "source_ref": (
-                    "data/synthetic-dataset/contracts/"
-                    f"auto-policy-synthetic.md#{clause_id}"
-                ),
-                "claim": content,
-                "confidence": 1.0,
-                "attributes": {
-                    "clause_id": clause_id
-                }
-            })
 
         return result
 

@@ -1,0 +1,643 @@
+{
+  "claim_id": "CLM-SYN-002",
+  "execution_mode": "synthetic_demo",
+  "evidence_store": {
+    "claim_id": "CLM-SYN-002",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/incident/date",
+        "claim": "Declared incident date: 2026-11-20",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_date": "2026-11-20",
+          "field": "incident_date",
+          "value": "2026-11-20",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/date"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/incident/type",
+        "claim": "Declared incident type: collision",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_type": "collision",
+          "field": "incident_type",
+          "value": "collision",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/type"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/estimated_amount_eur",
+        "claim": "Declared repair amount in EUR: 4200",
+        "confidence": 1.0,
+        "attributes": {
+          "amount_eur": 4200,
+          "field": "estimated_amount_eur",
+          "value": 4200,
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/estimated_amount_eur"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-policy-id",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/policy_id",
+        "claim": "Declared insurance policy identifier: POL-SYN-AUTO-002",
+        "confidence": 1.0,
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-002",
+          "field": "policy_id",
+          "value": "POL-SYN-AUTO-002",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/policy_id"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-description",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/incident/description",
+        "claim": "Declared incident description: Front impact at low speed.",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_description": "Front impact at low speed.",
+          "field": "incident_description",
+          "value": "Front impact at low speed.",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/description"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-reported-by",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/reported_by",
+        "claim": "Declared reporting party: policyholder",
+        "confidence": 1.0,
+        "attributes": {
+          "reported_by": "policyholder",
+          "field": "reported_by",
+          "value": "policyholder",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/reported_by"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-01",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-01",
+        "claim": "Collision damage\n\nCollision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-01"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-02",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-02",
+        "claim": "Mechanical failure\n\nMechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-02"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-03",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-03",
+        "claim": "Evidence requirement\n\nThe claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-03"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-04",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-04",
+        "claim": "Fraud review\n\nMaterial contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-04"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-05",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-05",
+        "claim": "Deductible\n\nWhen a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-05"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-policy",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/policies.json#POL-SYN-AUTO-002",
+        "claim": "Applicable insurance policy conditions.",
+        "confidence": 1.0,
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-002",
+          "product": "auto-premium",
+          "effective_from": "2026-01-01",
+          "effective_to": "2026-12-31",
+          "coverage": [
+            "collision_damage",
+            "theft",
+            "glass"
+          ],
+          "deductible_eur": 500
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.0,
+      "signals": []
+    },
+    "consistency": {
+      "status": "ambiguous",
+      "issues": [
+        "missing_usable_repair_estimate",
+        "synthetic_svg_not_analyzed_by_yolo"
+      ]
+    },
+    "contract_reasoning": {
+      "coverage_candidate": "undetermined",
+      "clause_ids": [
+        "C-01",
+        "C-03"
+      ],
+      "evidence_ids": [
+        "ev-form-incident-date",
+        "ev-form-incident-type",
+        "ev-contract-policy"
+      ],
+      "eligible_amount_eur": null,
+      "deductible_eur": null,
+      "proposed_payment_eur": null,
+      "reasons": [
+        "Insufficient supporting evidence."
+      ]
+    },
+    "audit": {
+      "status": "ambiguous",
+      "issues": [
+        "missing_usable_repair_estimate",
+        "synthetic_svg_not_analyzed_by_yolo"
+      ],
+      "material_contradictions": false,
+      "triggered_rules": [],
+      "unknown_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R04"
+      ],
+      "assessment_coverage": 0.0,
+      "evidence_ids": []
+    }
+  },
+  "document_results": [],
+  "form_result": {
+    "agent": "form_agent",
+    "claim_id": "CLM-SYN-002",
+    "domain": "auto",
+    "status": "success",
+    "identity_valid": true,
+    "normalized_claim": {
+      "claim_id": "CLM-SYN-002",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "incident_date": "2026-11-20",
+      "incident_type": "collision",
+      "incident_description": "Front impact at low speed.",
+      "estimated_amount_eur": 4200,
+      "reported_by": "policyholder",
+      "attachments": [
+        {
+          "type": "image",
+          "path": "../sample-claim/damage-front-bumper.svg",
+          "source_ref": "/attachments/0",
+          "mock": true
+        }
+      ]
+    },
+    "provenance": {
+      "claim_id": [
+        "/claim_id"
+      ],
+      "policy_id": [
+        "/policy_id"
+      ],
+      "incident_date": [
+        "/incident/date"
+      ],
+      "incident_type": [
+        "/incident/type"
+      ],
+      "incident_description": [
+        "/incident/description"
+      ],
+      "estimated_amount_eur": [
+        "/estimated_amount_eur"
+      ],
+      "reported_by": [
+        "/reported_by"
+      ],
+      "attachments": [
+        "/attachments"
+      ]
+    },
+    "domain_inferred": true,
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/incident/date",
+        "claim": "Declared incident date: 2026-11-20",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_date": "2026-11-20",
+          "field": "incident_date",
+          "value": "2026-11-20",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/date"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/incident/type",
+        "claim": "Declared incident type: collision",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_type": "collision",
+          "field": "incident_type",
+          "value": "collision",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/type"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/estimated_amount_eur",
+        "claim": "Declared repair amount in EUR: 4200",
+        "confidence": 1.0,
+        "attributes": {
+          "amount_eur": 4200,
+          "field": "estimated_amount_eur",
+          "value": 4200,
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/estimated_amount_eur"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-policy-id",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/policy_id",
+        "claim": "Declared insurance policy identifier: POL-SYN-AUTO-002",
+        "confidence": 1.0,
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-002",
+          "field": "policy_id",
+          "value": "POL-SYN-AUTO-002",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/policy_id"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-description",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/incident/description",
+        "claim": "Declared incident description: Front impact at low speed.",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_description": "Front impact at low speed.",
+          "field": "incident_description",
+          "value": "Front impact at low speed.",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/description"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-reported-by",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/reported_by",
+        "claim": "Declared reporting party: policyholder",
+        "confidence": 1.0,
+        "attributes": {
+          "reported_by": "policyholder",
+          "field": "reported_by",
+          "value": "policyholder",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/reported_by"
+          ],
+          "form_review_required": false
+        }
+      }
+    ],
+    "validation": {
+      "missing_fields": [],
+      "invalid_fields": {},
+      "warnings": [],
+      "contradictions": [],
+      "normalization_issues": []
+    },
+    "consistency": {
+      "status": "consistent",
+      "issues": []
+    },
+    "errors": [],
+    "processing_time_seconds": 0.0003819169942289591
+  },
+  "normalized_claim": {
+    "claim_id": "CLM-SYN-002",
+    "policy_id": "POL-SYN-AUTO-002",
+    "domain": "auto",
+    "incident_date": "2026-11-20",
+    "incident_type": "collision",
+    "incident_description": "Front impact at low speed.",
+    "estimated_amount_eur": 4200,
+    "reported_by": "policyholder",
+    "attachments": [
+      {
+        "type": "image",
+        "path": "../sample-claim/damage-front-bumper.svg",
+        "source_ref": "/attachments/0",
+        "mock": true
+      }
+    ]
+  },
+  "fraud_assessment": {
+    "claim_id": "CLM-SYN-002",
+    "scoring_version": "rule-based-v1.0-draft",
+    "raw_score": 0.0,
+    "score": 0.0,
+    "assessment_coverage": 0.0,
+    "rule_results": [
+      {
+        "claim_id": "CLM-SYN-002",
+        "rule_id": "R01",
+        "rule_name": "Temporal inconsistency",
+        "status": "unknown",
+        "weight": 0.3,
+        "raw_contribution": 0.0,
+        "contribution": 0.0,
+        "explanation": "Insufficient temporal evidence.",
+        "evidence_ids": [],
+        "source_refs": [],
+        "document_ids": [],
+        "graph_paths": [],
+        "details": {
+          "claim_id": "CLM-SYN-002",
+          "rule_id": "R01",
+          "rule_name": "Temporal inconsistency",
+          "status": "unknown",
+          "explanation": "Insufficient temporal evidence.",
+          "evidence_ids": [],
+          "source_refs": [],
+          "document_ids": [],
+          "evidence_provenance": [],
+          "provenance_verified": false,
+          "is_mock": false
+        },
+        "is_mock": false
+      },
+      {
+        "claim_id": "CLM-SYN-002",
+        "rule_id": "R02",
+        "rule_name": "Financial inconsistency",
+        "status": "unknown",
+        "weight": 0.25,
+        "raw_contribution": 0.0,
+        "contribution": 0.0,
+        "explanation": "Insufficient financial evidence.",
+        "evidence_ids": [],
+        "source_refs": [],
+        "document_ids": [],
+        "graph_paths": [],
+        "details": {
+          "claim_id": "CLM-SYN-002",
+          "rule_id": "R02",
+          "rule_name": "Financial inconsistency",
+          "status": "unknown",
+          "explanation": "Insufficient financial evidence.",
+          "evidence_ids": [],
+          "source_refs": [],
+          "document_ids": [],
+          "evidence_provenance": [],
+          "provenance_verified": false,
+          "is_mock": false
+        },
+        "is_mock": false
+      },
+      {
+        "claim_id": "CLM-SYN-002",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "weight": 0.25,
+        "raw_contribution": 0.0,
+        "contribution": 0.0,
+        "explanation": "Missing or ambiguous structured damage declaration.",
+        "evidence_ids": [],
+        "source_refs": [],
+        "document_ids": [],
+        "graph_paths": [],
+        "details": {
+          "claim_id": "CLM-SYN-002",
+          "rule_id": "R03",
+          "rule_name": "Visual inconsistency",
+          "status": "unknown",
+          "explanation": "Missing or ambiguous structured damage declaration.",
+          "evidence_ids": [],
+          "source_refs": [],
+          "document_ids": [],
+          "evidence_provenance": [],
+          "provenance_verified": false,
+          "is_mock": false
+        },
+        "is_mock": false
+      },
+      {
+        "claim_id": "CLM-SYN-002",
+        "rule_id": "R04",
+        "rule_name": "Document contradiction",
+        "status": "unknown",
+        "weight": 0.2,
+        "raw_contribution": 0.0,
+        "contribution": 0.0,
+        "explanation": "Insufficient reliable document evidence.",
+        "evidence_ids": [],
+        "source_refs": [],
+        "document_ids": [],
+        "graph_paths": [],
+        "details": {
+          "claim_id": "CLM-SYN-002",
+          "rule_id": "R04",
+          "rule_name": "Document contradiction",
+          "status": "unknown",
+          "explanation": "Insufficient reliable document evidence.",
+          "evidence_ids": [],
+          "source_refs": [],
+          "document_ids": [],
+          "evidence_provenance": [],
+          "provenance_verified": false,
+          "is_mock": false
+        },
+        "is_mock": false
+      }
+    ],
+    "triggered_rules": [],
+    "unknown_rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04"
+    ],
+    "signals": [],
+    "evidence_ids": [],
+    "source_refs": [],
+    "adjustments": [],
+    "review_recommended": true,
+    "review_reasons": [
+      "Incomplete assessment. Unknown rules: R01, R02, R03, R04"
+    ],
+    "is_mock": false
+  },
+  "decision": {
+    "claim_id": "CLM-SYN-002",
+    "coverage_decision": "undetermined",
+    "coverage_candidate": "undetermined",
+    "route": "human_review",
+    "fraud_score": 0.0,
+    "fraud_risk": "unknown",
+    "assessment_coverage": 0.0,
+    "clause_ids": [
+      "C-01",
+      "C-03"
+    ],
+    "evidence_ids": [
+      "ev-contract-c-01",
+      "ev-contract-c-03",
+      "ev-contract-policy",
+      "ev-form-incident-date",
+      "ev-form-incident-type"
+    ],
+    "citations": [
+      {
+        "evidence_id": "ev-contract-c-01",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-01"
+      },
+      {
+        "evidence_id": "ev-contract-c-03",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-03"
+      },
+      {
+        "evidence_id": "ev-contract-policy",
+        "source_ref": "data/synthetic-dataset/policies.json#POL-SYN-AUTO-002"
+      },
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/incident/date"
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_ref": "data/synthetic-dataset/claims.json#/1/incident/type"
+      }
+    ],
+    "eligible_amount_eur": null,
+    "deductible_eur": null,
+    "proposed_payment_eur": null,
+    "approved_payment_eur": null,
+    "explanation": "Insufficient supporting evidence. Unresolved uncertainty requires human review.",
+    "review_required": true
+  },
+  "evaluation": {
+    "coverage": true,
+    "routing": true,
+    "fraud_risk": true,
+    "required_clauses": true
+  },
+  "processing_time_seconds": 0.0503
+}
