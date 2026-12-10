@@ -1,0 +1,650 @@
+import json
+import logging
+import tempfile
+import threading
+import time
+import base64
+
+from pathlib import Path
+from collections import Counter
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI, HTTPException, UploadFile, File, Form
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.concurrency import run_in_threadpool
+
+from agents.document_agent import DocumentAgent
+from src.integration.orchestrator import VeriClaimOrchestrator
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data/synthetic-dataset"
+RESULTS = ROOT / "results/integration/final"
+MODEL = ROOT / "models/vision/yolo11s_seg_v1_best.pt"
+
+RESULTS.mkdir(parents=True, exist_ok=True)
+
+logger = logging.getLogger("vericlaim")
+
+MAX_UPLOAD_SIZE = 15 * 1024 * 1024
+
+analysis_lock = threading.RLock()
+vision_lock = threading.Lock()
+
+vision_model = None
+
+
+def load_claims():
+    return json.loads(
+        (DATA / "claims.json").read_text()
+    )
+
+
+def get_claim(claim_id):
+    for claim in load_claims():
+        if claim["claim_id"] == claim_id:
+            return claim
+
+    raise HTTPException(
+        status_code=404,
+        detail="Claim not found"
+    )
+
+
+def load_result(claim_id):
+    get_claim(claim_id)
+
+    path = RESULTS / f"{claim_id}.json"
+
+    if not path.is_file():
+        return None
+
+    return json.loads(path.read_text())
+
+
+def save_result(claim_id, result):
+    path = RESULTS / f"{claim_id}.json"
+    temporary = path.with_suffix(".tmp")
+
+    temporary.write_text(
+        json.dumps(
+            result,
+            indent=2,
+            ensure_ascii=False
+        )
+    )
+
+    temporary.replace(path)
+
+
+@asynccontextmanager
+async def lifespan(app):
+
+    app.state.orchestrator = VeriClaimOrchestrator(
+        demo_mode=True
+    )
+
+    print("[OK] VeriClaim orchestrator initialized")
+
+    yield
+
+
+app = FastAPI(
+    title="VeriClaim AI",
+    description=(
+        "Explainable multi-agent insurance "
+        "claim analysis platform"
+    ),
+    version="1.0.0",
+    lifespan=lifespan
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173"
+    ],
+    allow_credentials=False,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"]
+)
+
+
+@app.get("/")
+def root():
+    return {
+        "application": "VeriClaim AI",
+        "version": "1.0.0",
+        "documentation": "/docs",
+        "mode": "synthetic_demo"
+    }
+
+
+@app.get("/api/health")
+def health():
+
+    graph_status = "unavailable"
+
+    try:
+        from src.graph.neo4j_client import Neo4jClient
+
+        with Neo4jClient() as client:
+
+            rows = client.query(
+                "CALL db.info() YIELD name RETURN name"
+            )
+
+            if (
+                rows
+                and rows[0]["name"]
+                == "vericlaim-integration"
+            ):
+                graph_status = "connected"
+
+    except Exception:
+        logger.exception("Neo4j health check failed")
+
+    return {
+        "status": (
+            "healthy"
+            if graph_status == "connected"
+            and MODEL.is_file()
+            else "degraded"
+        ),
+        "mode": "synthetic_demo",
+        "services": {
+            "api": "running",
+            "neo4j": graph_status,
+            "vision_model": (
+                "available"
+                if MODEL.is_file()
+                else "missing"
+            ),
+            "document_agent": "configured",
+            "decision_engine": "initialized"
+        }
+    }
+
+
+@app.get("/api/claims")
+def list_claims():
+
+    items = []
+
+    for claim in load_claims():
+
+        result = load_result(claim["claim_id"])
+        decision = result.get("decision", {}) if result else {}
+
+        items.append({
+            "claim_id": claim["claim_id"],
+            "policy_id": claim["policy_id"],
+            "incident": claim["incident"],
+            "estimated_amount_eur": claim["estimated_amount_eur"],
+            "status": "analyzed" if result else "pending",
+            "decision": decision
+        })
+
+    return items
+
+
+@app.get("/api/dashboard")
+def dashboard():
+
+    claims = list_claims()
+
+    routes = Counter()
+    decisions = Counter()
+
+    evidence_count = 0
+    fraud_alerts = 0
+    analyzed = 0
+    latencies = []
+    coverages = []
+
+    for claim in claims:
+
+        result = load_result(claim["claim_id"])
+
+        if not result:
+            continue
+
+        analyzed += 1
+
+        decision = result["decision"]
+
+        routes[decision["route"]] += 1
+
+        decisions[
+            decision["coverage_decision"]
+        ] += 1
+
+        evidence_count += len(
+            result["evidence_store"]["evidences"]
+        )
+
+        if result["fraud_assessment"]["triggered_rules"]:
+            fraud_alerts += 1
+
+        coverages.append(
+            decision["assessment_coverage"]
+        )
+
+        if "processing_time_seconds" in result:
+            latencies.append(
+                result["processing_time_seconds"]
+            )
+
+    return {
+        "total_claims": len(claims),
+        "analyzed_claims": analyzed,
+        "pending_claims": len(claims) - analyzed,
+        "fraud_alerts": fraud_alerts,
+        "total_evidences": evidence_count,
+        "routes": dict(routes),
+        "decisions": dict(decisions),
+        "average_latency_seconds": (
+            round(sum(latencies) / len(latencies), 4)
+            if latencies else None
+        ),
+        "average_assessment_coverage": (
+            round(sum(coverages) / len(coverages), 4)
+            if coverages else None
+        ),
+        "claims": claims
+    }
+
+
+@app.get("/api/claims/{claim_id}")
+def claim_details(claim_id: str):
+
+    claim = get_claim(claim_id)
+
+    return {
+        "claim": claim,
+        "analysis": load_result(claim_id)
+    }
+
+
+def execute_claim(claim):
+
+    with analysis_lock:
+
+        start = time.perf_counter()
+
+        result = app.state.orchestrator.process(claim)
+
+        result["processing_time_seconds"] = round(
+            time.perf_counter() - start, 4
+        )
+
+        save_result(claim["claim_id"], result)
+
+        return result
+
+
+@app.post("/api/claims/{claim_id}/analyze")
+def analyze_claim(claim_id: str):
+
+    claim = get_claim(claim_id)
+
+    try:
+        return execute_claim(claim)
+
+    except Exception:
+        logger.exception("Claim analysis failed")
+
+        raise HTTPException(
+            status_code=500,
+            detail="Claim analysis failed"
+        )
+
+
+@app.post("/api/analyze-all")
+def analyze_all():
+
+    results = []
+    failures = []
+
+    for claim in load_claims():
+
+        try:
+            result = execute_claim(claim)
+
+            results.append({
+                "claim_id": claim["claim_id"],
+                "decision": result["decision"]
+            })
+
+        except Exception:
+            logger.exception("Batch analysis failed")
+
+            failures.append({
+                "claim_id": claim["claim_id"],
+                "error": "Analysis failed"
+            })
+
+    return {
+        "success": len(results),
+        "failures": len(failures),
+        "results": results,
+        "errors": failures
+    }
+
+
+@app.get("/api/claims/{claim_id}/graph")
+def claim_graph(claim_id: str):
+
+    get_claim(claim_id)
+
+    from src.graph.neo4j_client import Neo4jClient
+
+    query = """
+    MATCH (c:Claim {claim_id: $claim_id})
+    MATCH (c)-[r]->(n)
+    WHERE type(r) IN [
+        'SUPPORTED_BY',
+        'REPORTS',
+        'UNDER_POLICY'
+    ]
+    RETURN
+        elementId(c) AS source_id,
+        labels(c) AS source_labels,
+        properties(c) AS source_properties,
+        type(r) AS relationship,
+        elementId(n) AS target_id,
+        labels(n) AS target_labels,
+        properties(n) AS target_properties
+
+    UNION
+
+    MATCH (c:Claim {claim_id: $claim_id})
+          -[:SUPPORTED_BY]->(e:Evidence)
+          -[r]->(n)
+    WHERE n.claim_id = c.claim_id
+      AND type(r) IN ['SOURCE', 'DESCRIBES', 'DETECTS']
+    RETURN
+        elementId(e) AS source_id,
+        labels(e) AS source_labels,
+        properties(e) AS source_properties,
+        type(r) AS relationship,
+        elementId(n) AS target_id,
+        labels(n) AS target_labels,
+        properties(n) AS target_properties
+    """
+
+    try:
+
+        with Neo4jClient() as client:
+
+            db = client.query(
+                "CALL db.info() YIELD name RETURN name"
+            )
+
+            if db[0]["name"] != "vericlaim-integration":
+                raise RuntimeError("Unexpected database")
+
+            rows = client.query(
+                query,
+                {"claim_id": claim_id}
+            )
+
+    except Exception:
+        logger.exception("Graph query failed")
+
+        raise HTTPException(
+            status_code=503,
+            detail="Knowledge Graph unavailable"
+        )
+
+    nodes = {}
+    edges = {}
+
+    for row in rows:
+
+        for side in ["source", "target"]:
+
+            node_id = row[f"{side}_id"]
+            labels = row[f"{side}_labels"]
+
+            properties = json.loads(
+                json.dumps(
+                    row[f"{side}_properties"],
+                    default=str
+                )
+            )
+
+            name = next(
+                (
+                    properties[key]
+                    for key in [
+                        "evidence_id",
+                        "damage_type",
+                        "document_id",
+                        "incident_id",
+                        "policy_id",
+                        "claim_id"
+                    ]
+                    if key in properties
+                ),
+                labels[0]
+            )
+
+            nodes[node_id] = {
+                "id": node_id,
+                "label": str(name),
+                "type": labels[0],
+                "properties": properties
+            }
+
+        edge_id = (
+            row["source_id"]
+            + ":" + row["relationship"]
+            + ":" + row["target_id"]
+        )
+
+        edges[edge_id] = {
+            "id": edge_id,
+            "source": row["source_id"],
+            "target": row["target_id"],
+            "label": row["relationship"]
+        }
+
+    return {
+        "claim_id": claim_id,
+        "nodes": list(nodes.values()),
+        "edges": list(edges.values())
+    }
+
+
+async def read_upload(file, extensions):
+
+    suffix = Path(file.filename or "").suffix.lower()
+
+    if suffix not in extensions:
+        raise HTTPException(
+            status_code=400,
+            detail="Unsupported file format"
+        )
+
+    content = await file.read(MAX_UPLOAD_SIZE + 1)
+
+    if not content:
+        raise HTTPException(
+            status_code=400,
+            detail="Empty file"
+        )
+
+    if len(content) > MAX_UPLOAD_SIZE:
+        raise HTTPException(
+            status_code=413,
+            detail="File exceeds 15 MB"
+        )
+
+    return content, suffix
+
+
+def execute_vision(content, suffix):
+
+    global vision_model
+
+    import io
+    import cv2
+    from PIL import Image
+    from ultralytics import YOLO
+
+    try:
+        with Image.open(io.BytesIO(content)) as image:
+
+            if image.width * image.height > 25_000_000:
+                raise ValueError("Image dimensions too large")
+
+            image.verify()
+
+    except Exception:
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid or unsupported image"
+        )
+
+    with vision_lock:
+
+        if vision_model is None:
+            vision_model = YOLO(str(MODEL))
+
+        with tempfile.TemporaryDirectory() as directory:
+
+            path = Path(directory) / f"vehicle{suffix}"
+            path.write_bytes(content)
+
+            start = time.perf_counter()
+
+            result = vision_model.predict(
+                source=str(path),
+                conf=0.25,
+                device="cpu",
+                save=False,
+                verbose=False
+            )[0]
+
+            detections = []
+
+            for index, box in enumerate(result.boxes):
+
+                class_id = int(box.cls.item())
+
+                detection = {
+                    "detection_id": index,
+                    "class_id": class_id,
+                    "damage_type": result.names[class_id],
+                    "confidence": float(box.conf.item()),
+                    "bounding_box": box.xyxy[0].tolist()
+                }
+
+                if result.masks is not None:
+
+                    detection["mask_area_ratio"] = float(
+                        result.masks.data[index]
+                        .float().mean().item()
+                    )
+
+                detections.append(detection)
+
+            annotated = result.plot()
+
+            success, encoded = cv2.imencode(
+                ".jpg", annotated
+            )
+
+            if not success:
+                raise RuntimeError("Image encoding failed")
+
+            return {
+                "model": "YOLO11s-seg",
+                "mode": "real_inference",
+                "detection_count": len(detections),
+                "detections": detections,
+                "processing_time_seconds": round(
+                    time.perf_counter() - start, 4
+                ),
+                "annotated_image": (
+                    "data:image/jpeg;base64,"
+                    + base64.b64encode(
+                        encoded.tobytes()
+                    ).decode("ascii")
+                ),
+                "is_mock": False
+            }
+
+
+@app.post("/api/vision/analyze")
+async def analyze_vision(file: UploadFile = File(...)):
+
+    content, suffix = await read_upload(
+        file, {".jpg", ".jpeg", ".png", ".webp"}
+    )
+
+    try:
+
+        return await run_in_threadpool(
+            execute_vision,
+            content,
+            suffix
+        )
+
+    except HTTPException:
+        raise
+
+    except Exception:
+        logger.exception("Vision inference failed")
+
+        raise HTTPException(
+            status_code=500,
+            detail="Vision inference failed"
+        )
+
+
+def execute_document(content, suffix, claim_id, policy_id):
+
+    with tempfile.TemporaryDirectory() as directory:
+
+        path = Path(directory) / f"document{suffix}"
+        path.write_bytes(content)
+
+        agent = DocumentAgent()
+
+        return agent.process(
+            file_path=str(path),
+            expected_claim_id=claim_id,
+            expected_policy_id=policy_id
+        )
+
+
+@app.post("/api/documents/analyze")
+async def analyze_document(
+    file: UploadFile = File(...),
+    claim_id: str = Form(...),
+    policy_id: str = Form(...)
+):
+
+    content, suffix = await read_upload(
+        file, {".pdf"}
+    )
+
+    try:
+
+        return await run_in_threadpool(
+            execute_document,
+            content,
+            suffix,
+            claim_id,
+            policy_id
+        )
+
+    except Exception:
+        logger.exception("Document analysis failed")
+
+        raise HTTPException(
+            status_code=500,
+            detail="Document analysis failed"
+        )
