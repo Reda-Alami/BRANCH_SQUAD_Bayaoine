@@ -14,6 +14,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.concurrency import run_in_threadpool
 
 from agents.document_agent import DocumentAgent
+from agents.form_agent import FormAgent
 from src.integration.orchestrator import VeriClaimOrchestrator
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -161,6 +162,7 @@ def health():
                 else "missing"
             ),
             "document_agent": "configured",
+            "form_agent": "configured",
             "decision_engine": "initialized"
         }
     }
@@ -647,4 +649,67 @@ async def analyze_document(
         raise HTTPException(
             status_code=500,
             detail="Document analysis failed"
+        )
+
+
+# =========================================================
+# FORM INTELLIGENCE
+# =========================================================
+
+@app.post("/api/forms/analyze")
+async def analyze_form(
+    file: UploadFile = File(...),
+    is_synthetic: bool = Form(False)
+):
+    content, _ = await read_upload(file, {".json"})
+
+    def reject_constant(value):
+        raise ValueError("Invalid JSON constant")
+
+    def unique_object(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError("Duplicate JSON key")
+            result[key] = value
+        return result
+
+    try:
+        claim_data = json.loads(
+            content.decode("utf-8-sig"),
+            parse_constant=reject_constant,
+            object_pairs_hook=unique_object
+        )
+    except (UnicodeError, ValueError, RecursionError):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid JSON document"
+        )
+
+    if not isinstance(claim_data, dict):
+        raise HTTPException(
+            status_code=400,
+            detail="Expected a single claim JSON object"
+        )
+
+    source_ref = Path(
+        file.filename or "claim.json"
+    ).name
+
+    try:
+        agent = FormAgent()
+
+        return await run_in_threadpool(
+            agent.process,
+            claim_data=claim_data,
+            source_ref=source_ref,
+            is_synthetic=is_synthetic
+        )
+
+    except Exception:
+        logger.exception("Form analysis failed")
+
+        raise HTTPException(
+            status_code=500,
+            detail="Form analysis failed"
         )

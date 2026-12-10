@@ -16,6 +16,19 @@ async function request(path, options = {}) {
 }
 
 export const api = {
+
+  form: (file, isSynthetic = false) => {
+    const data = new FormData();
+
+    data.append("file", file);
+    data.append("is_synthetic", String(isSynthetic));
+
+    return request("/api/forms/analyze", {
+      method: "POST",
+      body: data,
+    });
+  },
+
   health: () => request("/api/health"),
 
   dashboard: () => request("/api/dashboard"),

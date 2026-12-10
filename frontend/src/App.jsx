@@ -4,7 +4,7 @@ import {
   FileSearch, Network, BrainCircuit, Activity,
   RefreshCw, UploadCloud, AlertTriangle, CheckCircle2,
   ChevronRight, Search, Play, Clock, Database,
-  Download, Cpu, Menu, X
+  Download, Cpu, Menu, X, ClipboardList
 } from "lucide-react";
 
 import {
@@ -16,6 +16,7 @@ import {
 import ForceGraph2D from "react-force-graph-2d";
 import { api } from "./services/api";
 import "./App.css";
+import FormIntelligence from "./components/FormIntelligence";
 
 const money = (value) =>
   value == null ? "—" :
@@ -34,6 +35,7 @@ const COLORS = ["#38bdf8", "#f59e0b", "#ef4444", "#34d399"];
 const navigation = [
   ["dashboard", "Overview", LayoutDashboard],
   ["claims", "Claims Management", Files],
+  ["forms", "Form Intelligence", ClipboardList],
   ["vision", "Vision AI Lab", ScanLine],
   ["documents", "Document Intelligence", FileSearch],
   ["graph", "Knowledge Graph", Network],
@@ -1244,6 +1246,7 @@ export default function App() {
           />
         )}
 
+        {page==="forms" && <FormIntelligence/>}
         {page==="vision" && <Vision/>}
 
         {page==="documents" && <Documents/>}
