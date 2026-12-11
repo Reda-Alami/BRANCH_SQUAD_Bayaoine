@@ -7,6 +7,10 @@ from agents.document_agent import DocumentAgent
 from agents.form_agent import FormAgent
 from agents.evidence_builder import EvidenceBuilder
 
+from src.integration.document_fact_adapter import DocumentFactAdapter
+from src.integration.structured_damage_adapter import StructuredDamageAdapter
+from src.integration.vision_evidence_adapter import VisionEvidenceAdapter
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data/synthetic-dataset"
 
@@ -16,7 +20,7 @@ class DocumentAdapter:
     def __init__(self):
         self.agent = DocumentAgent()
 
-    def process(self, claim, path):
+    def process(self, claim, path, is_synthetic=False):
         path = Path(path).resolve()
 
         result = self.agent.process(
@@ -45,7 +49,7 @@ class DocumentAdapter:
                 "attachment_link_verified", False
             )
 
-            attrs["is_synthetic"] = True
+            attrs["is_synthetic"] = is_synthetic
 
         aliases = []
 
@@ -169,6 +173,10 @@ class EvidencePipeline:
         self.validator = EvidenceBuilder()
         self.vision = None
 
+        self.document_fact_adapter = DocumentFactAdapter()
+        self.structured_damage_adapter = StructuredDamageAdapter()
+        self.vision_evidence_adapter = VisionEvidenceAdapter()
+
     def process(
         self,
         claim,
@@ -245,6 +253,17 @@ class EvidencePipeline:
         issues = list(form_result["consistency"]["issues"])
         aliases = []
 
+        declarations, declaration_issues = (
+            self.structured_damage_adapter.process(
+                claim=claim,
+                source_ref=source_ref,
+                is_synthetic=is_synthetic
+            )
+        )
+
+        evidences.extend(declarations)
+        issues.extend(declaration_issues)
+
         inconsistent = (
             form_result["consistency"]["status"]
             == "inconsistent"
@@ -316,13 +335,28 @@ class EvidencePipeline:
             if suffix in {".pdf", ".txt"}:
 
                 original, derived, result = (
-                    self.document.process(validated_claim, path)
+                    self.document.process(
+                        validated_claim,
+                        path,
+                        is_synthetic=is_synthetic
+                    )
                 )
 
                 for evidence in original + derived:
                     evidence.setdefault("attributes", {})[
                         "is_synthetic"
                     ] = is_synthetic
+
+                original, fact_issues = (
+                    self.document_fact_adapter.enrich(
+                        evidences=original,
+                        document_result=result,
+                        claim=validated_claim,
+                        is_synthetic=is_synthetic
+                    )
+                )
+
+                issues.extend(fact_issues)
 
                 evidences.extend(original)
                 aliases.extend(derived)
@@ -337,17 +371,63 @@ class EvidencePipeline:
 
             elif suffix in {".jpg", ".jpeg", ".png", ".webp"}:
 
-                if self.vision is None:
-                    self.vision = VisionAgent()
+                try:
 
-                detections = self.vision.process(path)
+                    if self.vision is None:
+                        self.vision = VisionAgent()
 
-                for evidence in detections:
-                    evidence.setdefault("attributes", {})[
-                        "is_synthetic"
-                    ] = is_synthetic
+                    before_hash = hashlib.sha256(
+                        path.read_bytes()
+                    ).hexdigest()
 
-                evidences.extend(detections)
+                    if before_hash != digest:
+                        issues.append(
+                            f"vision_source_changed:{path.name}"
+                        )
+                        continue
+
+                    detections = self.vision.process(path)
+
+                    after_hash = hashlib.sha256(
+                        path.read_bytes()
+                    ).hexdigest()
+
+                    if before_hash != after_hash:
+                        issues.append(
+                            f"vision_source_changed:{path.name}"
+                        )
+                        continue
+
+                    for evidence in detections:
+                        attrs = evidence.setdefault(
+                            "attributes", {}
+                        )
+
+                        attrs["image_sha256"] = before_hash
+
+                    detections, vision_issues = (
+                        self.vision_evidence_adapter.enrich(
+                            evidences=detections,
+                            claim_id=validated_claim["claim_id"],
+                            trusted_context=None,
+                            is_synthetic=is_synthetic
+                        )
+                    )
+
+                    evidences.extend(detections)
+                    issues.extend(vision_issues)
+
+                    if not detections:
+                        issues.append(
+                            f"no_usable_visual_detection:{path.name}"
+                        )
+
+                except Exception as error:
+
+                    issues.append(
+                        f"vision_processing_failed:{path.name}:"
+                        f"{type(error).__name__}"
+                    )
 
             elif suffix == ".svg":
                 issues.append(
