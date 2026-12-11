@@ -1,0 +1,159 @@
+{
+    "claim_id": "CLM-DOC-REPAIR_ESTIMATE-001-NORMAL",
+    "document_type": "repair_estimate",
+    "source_ref": "doc-repair_estimate-001-normal.pdf#page=1",
+    "document_sha256": "f67c314cf5c0d9f4e0f0a7763815a6386151553582e743613c94258ee7dc27a8",
+    "ownership_verified": true,
+    "status": "success",
+    "evidences": [
+        {
+            "evidence_id": "ev-doc-a91f1a4e6bc7c0ae8b9b-document-type",
+            "source_type": "pdf",
+            "source_ref": "doc-repair_estimate-001-normal.pdf#page=1",
+            "claim": "The document states the document type as repair_estimate.",
+            "confidence": 0.99,
+            "attributes": {
+                "document_type": "repair_estimate",
+                "field": "document_type",
+                "value": "repair_estimate",
+                "raw_value": null,
+                "document_sha256": "f67c314cf5c0d9f4e0f0a7763815a6386151553582e743613c94258ee7dc27a8",
+                "document_id": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "page_number": 1,
+                "extraction_method": "digital_pdf",
+                "validation_status": "valid",
+                "document_review_required": false,
+                "confidence_kind": "heuristic"
+            }
+        },
+        {
+            "evidence_id": "ev-doc-ee17d591d9897771411a-document-id",
+            "source_type": "pdf",
+            "source_ref": "doc-repair_estimate-001-normal.pdf#page=1",
+            "claim": "The document states the document identifier as DOC-REPAIR_ESTIMATE-001-NORMAL.",
+            "confidence": 0.99,
+            "attributes": {
+                "document_type": "repair_estimate",
+                "field": "document_id",
+                "value": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "document_id": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "raw_value": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "document_sha256": "f67c314cf5c0d9f4e0f0a7763815a6386151553582e743613c94258ee7dc27a8",
+                "page_number": 1,
+                "extraction_method": "digital_pdf",
+                "validation_status": "valid",
+                "document_review_required": false,
+                "confidence_kind": "heuristic"
+            }
+        },
+        {
+            "evidence_id": "ev-doc-8574165be13444425f09-claim-id",
+            "source_type": "pdf",
+            "source_ref": "doc-repair_estimate-001-normal.pdf#page=1",
+            "claim": "The document states the claim identifier as CLM-DOC-REPAIR_ESTIMATE-001-NORMAL.",
+            "confidence": 0.99,
+            "attributes": {
+                "document_type": "repair_estimate",
+                "field": "claim_id",
+                "value": "CLM-DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "claim_id": "CLM-DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "raw_value": "CLM-DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "document_sha256": "f67c314cf5c0d9f4e0f0a7763815a6386151553582e743613c94258ee7dc27a8",
+                "document_id": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "page_number": 1,
+                "extraction_method": "digital_pdf",
+                "validation_status": "valid",
+                "document_review_required": false,
+                "confidence_kind": "heuristic"
+            }
+        },
+        {
+            "evidence_id": "ev-doc-ec3b927e7ebd0f9b8e03-policy-id",
+            "source_type": "pdf",
+            "source_ref": "doc-repair_estimate-001-normal.pdf#page=1",
+            "claim": "The document states the policy identifier as POL-DOC-REPAIR_ESTIMATE-001-NORMAL.",
+            "confidence": 0.99,
+            "attributes": {
+                "document_type": "repair_estimate",
+                "field": "policy_id",
+                "value": "POL-DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "policy_id": "POL-DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "raw_value": "POL-DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "document_sha256": "f67c314cf5c0d9f4e0f0a7763815a6386151553582e743613c94258ee7dc27a8",
+                "document_id": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "page_number": 1,
+                "extraction_method": "digital_pdf",
+                "validation_status": "valid",
+                "document_review_required": false,
+                "confidence_kind": "heuristic"
+            }
+        },
+        {
+            "evidence_id": "ev-doc-26e6faee07130d70ac6b-issue-date",
+            "source_type": "pdf",
+            "source_ref": "doc-repair_estimate-001-normal.pdf#page=1",
+            "claim": "The document states the issue date as 2026-11-19.",
+            "confidence": 0.99,
+            "attributes": {
+                "document_type": "repair_estimate",
+                "field": "issue_date",
+                "value": "2026-11-19",
+                "issue_date": "2026-11-19",
+                "raw_value": "2026-11-19",
+                "document_sha256": "f67c314cf5c0d9f4e0f0a7763815a6386151553582e743613c94258ee7dc27a8",
+                "document_id": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "page_number": 1,
+                "extraction_method": "digital_pdf",
+                "validation_status": "valid",
+                "document_review_required": false,
+                "confidence_kind": "heuristic"
+            }
+        },
+        {
+            "evidence_id": "ev-doc-ea3bcbead2af6a99adab-total-amount",
+            "source_type": "pdf",
+            "source_ref": "doc-repair_estimate-001-normal.pdf#page=1",
+            "claim": "The document states the total repair amount in EUR as 1850.0.",
+            "confidence": 0.99,
+            "attributes": {
+                "document_type": "repair_estimate",
+                "field": "total_amount",
+                "value": 1850.0,
+                "amount_eur": 1850.0,
+                "raw_value": "1850.00 EUR",
+                "document_sha256": "f67c314cf5c0d9f4e0f0a7763815a6386151553582e743613c94258ee7dc27a8",
+                "document_id": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "page_number": 1,
+                "extraction_method": "digital_pdf",
+                "validation_status": "valid",
+                "document_review_required": false,
+                "confidence_kind": "heuristic"
+            }
+        },
+        {
+            "evidence_id": "ev-doc-d4aecbc3f07cc98e888b-currency",
+            "source_type": "pdf",
+            "source_ref": "doc-repair_estimate-001-normal.pdf#page=1",
+            "claim": "The document states the currency as EUR.",
+            "confidence": 0.99,
+            "attributes": {
+                "document_type": "repair_estimate",
+                "field": "currency",
+                "value": "EUR",
+                "currency": "EUR",
+                "raw_value": "EUR",
+                "document_sha256": "f67c314cf5c0d9f4e0f0a7763815a6386151553582e743613c94258ee7dc27a8",
+                "document_id": "DOC-REPAIR_ESTIMATE-001-NORMAL",
+                "page_number": 1,
+                "extraction_method": "digital_pdf",
+                "validation_status": "valid",
+                "document_review_required": false,
+                "confidence_kind": "heuristic"
+            }
+        }
+    ],
+    "consistency": {
+        "status": "consistent",
+        "issues": []
+    }
+}

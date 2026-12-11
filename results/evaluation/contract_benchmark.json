@@ -1,0 +1,1546 @@
+{
+  "summary": {
+    "experiment": "contract_reasoner",
+    "total_claims": 60,
+    "successful_claims": 60,
+    "failed_claims": 0,
+    "coverage_candidate_distribution": {
+      "covered": 43,
+      "undetermined": 7,
+      "not_covered": 10
+    },
+    "payment_formula_cases": 43,
+    "valid_payment_formulas": 43,
+    "latency": {
+      "samples": 60,
+      "unit": "milliseconds",
+      "mean": 0.09795653333333333,
+      "median": 0.09745000000000001,
+      "min": 0.06477,
+      "max": 0.182445,
+      "p95": 0.13630024999999996,
+      "p99": 0.17077538999999994
+    },
+    "ground_truth_accessed": false,
+    "neo4j_accessed": false
+  },
+  "records": [
+    {
+      "claim_id": "CLM-EVAL-0001",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.182445,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2350.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 1600.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0002",
+      "coverage_candidate": "undetermined",
+      "payment_formula_valid": null,
+      "latency_ms": 0.102666,
+      "contract_reasoning": {
+        "coverage_candidate": "undetermined",
+        "clause_ids": [
+          "C-01",
+          "C-03"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Insufficient supporting evidence."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0003",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.087202,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 7300.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 7000.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0004",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.110036,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0005",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.065978,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0006",
+      "coverage_candidate": "undetermined",
+      "payment_formula_valid": null,
+      "latency_ms": 0.067805,
+      "contract_reasoning": {
+        "coverage_candidate": "undetermined",
+        "clause_ids": [
+          "C-01",
+          "C-03"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Insufficient supporting evidence."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0007",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.08432,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 5500.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 5000.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0008",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.135817,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 5500.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 5000.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0009",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.108172,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 3300.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 2550.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0010",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.068198,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0011",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.069361,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 6100.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 5350.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0012",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.0937,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2100.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 1800.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0013",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.087765,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 6900.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 6600.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0014",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.106638,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 7450.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 7150.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0015",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.097924,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2950.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 2450.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0016",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.112938,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2900.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 2150.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0017",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.107242,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 4850.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 4350.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0018",
+      "coverage_candidate": "undetermined",
+      "payment_formula_valid": null,
+      "latency_ms": 0.065801,
+      "contract_reasoning": {
+        "coverage_candidate": "undetermined",
+        "clause_ids": [
+          "C-01",
+          "C-03"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Insufficient supporting evidence."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0019",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.116842,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 1500.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 1200.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0020",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.096976,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 6100.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 5600.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0021",
+      "coverage_candidate": "undetermined",
+      "payment_formula_valid": null,
+      "latency_ms": 0.080378,
+      "contract_reasoning": {
+        "coverage_candidate": "undetermined",
+        "clause_ids": [
+          "C-01",
+          "C-03"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Insufficient supporting evidence."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0022",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.082033,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0023",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.110416,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 4850.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 4100.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0024",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.102078,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 4050.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 3300.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0025",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.094432,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 7100.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 6600.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0026",
+      "coverage_candidate": "undetermined",
+      "payment_formula_valid": null,
+      "latency_ms": 0.071418,
+      "contract_reasoning": {
+        "coverage_candidate": "undetermined",
+        "clause_ids": [
+          "C-01",
+          "C-03"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Insufficient supporting evidence."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0027",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.129288,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 4300.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 4000.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0028",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.094406,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 1900.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 1600.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0029",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.145482,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 5050.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 4550.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0030",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.108076,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 7550.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 7050.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0031",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.081564,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0032",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.104898,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 7450.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 6950.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0033",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.107634,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2250.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 1500.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0034",
+      "coverage_candidate": "undetermined",
+      "payment_formula_valid": null,
+      "latency_ms": 0.077864,
+      "contract_reasoning": {
+        "coverage_candidate": "undetermined",
+        "clause_ids": [
+          "C-01",
+          "C-03"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Insufficient supporting evidence."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0035",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.162666,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 6900.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 6600.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0036",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.079406,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0037",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.11537,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 1650.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 900.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0038",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.087173,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 7650.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 7350.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0039",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.104766,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 1500.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 1000.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0040",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.107784,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 7700.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 7200.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0041",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.06477,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0042",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.107264,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 7600.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 7100.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0043",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.104186,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2500.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 1750.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0044",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.086836,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 4500.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 4200.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0045",
+      "coverage_candidate": "undetermined",
+      "payment_formula_valid": null,
+      "latency_ms": 0.081212,
+      "contract_reasoning": {
+        "coverage_candidate": "undetermined",
+        "clause_ids": [
+          "C-01",
+          "C-03"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Insufficient supporting evidence."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0046",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.106934,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 5500.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 5200.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0047",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.087448,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 6550.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 6250.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0048",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.091683,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2400.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 1650.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0049",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.11053,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 4200.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 3700.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0050",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.107328,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 4600.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 4100.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0051",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.107248,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 5350.0,
+        "deductible_eur": 500.0,
+        "proposed_payment_eur": 4850.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0052",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.085121,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 5300.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 4550.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0053",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.106804,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2850.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 2550.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0054",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.081686,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0055",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.08054,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0056",
+      "coverage_candidate": "not_covered",
+      "payment_formula_valid": null,
+      "latency_ms": 0.065243,
+      "contract_reasoning": {
+        "coverage_candidate": "not_covered",
+        "clause_ids": [
+          "C-02"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy"
+        ],
+        "eligible_amount_eur": null,
+        "deductible_eur": null,
+        "proposed_payment_eur": null,
+        "reasons": [
+          "Mechanical failure without insured collision is excluded from collision damage coverage."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0057",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.106218,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 4850.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 4550.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0058",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.08679,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 1600.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 850.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0059",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.106332,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 6200.0,
+        "deductible_eur": 300.0,
+        "proposed_payment_eur": 5900.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0060",
+      "coverage_candidate": "covered",
+      "payment_formula_valid": true,
+      "latency_ms": 0.088261,
+      "contract_reasoning": {
+        "coverage_candidate": "covered",
+        "clause_ids": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-form-incident-type",
+          "ev-contract-policy",
+          "ev-pdf-estimate-amount",
+          "ev-form-incident-description"
+        ],
+        "eligible_amount_eur": 2000.0,
+        "deductible_eur": 750.0,
+        "proposed_payment_eur": 1250.0,
+        "reasons": [
+          "Collision coverage and policy dates match. Final approval requires consistency validation."
+        ]
+      }
+    }
+  ],
+  "failures": []
+}

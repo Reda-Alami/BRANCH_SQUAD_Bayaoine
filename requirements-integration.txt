@@ -1,0 +1,11 @@
+# VeriClaim integrated application
+# Python 3.11.14
+
+# Knowledge Graph and Explainable AI
+-r requirements-graph.txt
+
+# Document Agent and OCR
+-r requirements-document.txt
+
+# Computer Vision and Deep Learning
+-r requirements-vision.txt

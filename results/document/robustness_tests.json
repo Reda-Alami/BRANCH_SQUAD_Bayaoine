@@ -1,0 +1,159 @@
+{
+    "total_tests": 11,
+    "passed": 11,
+    "failed": 0,
+    "success_rate": 1.0,
+    "tests": [
+        {
+            "test": "Missing file",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "invalid_or_unreadable_document"
+            ],
+            "errors": [
+                {
+                    "code": "invalid_input",
+                    "message": "File not found"
+                }
+            ],
+            "processing_time_seconds": 0.000245
+        },
+        {
+            "test": "Empty PDF",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "invalid_or_unreadable_document"
+            ],
+            "errors": [
+                {
+                    "code": "invalid_input",
+                    "message": "Empty file"
+                }
+            ],
+            "processing_time_seconds": 0.000362
+        },
+        {
+            "test": "Corrupted PDF",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "invalid_or_unreadable_document"
+            ],
+            "errors": [
+                {
+                    "code": "extraction_failed",
+                    "message": "Failed to open file '/var/folders/p_/s5zsf1pj7dn6_3r82zp_thn40000gn/T/tmp10z_csp5/corrupted.pdf'."
+                }
+            ],
+            "processing_time_seconds": 0.010281
+        },
+        {
+            "test": "Unsupported file format",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "invalid_or_unreadable_document"
+            ],
+            "errors": [
+                {
+                    "code": "invalid_input",
+                    "message": "Unsupported file format"
+                }
+            ],
+            "processing_time_seconds": 0.000151
+        },
+        {
+            "test": "Unknown document type",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "unknown_document_type"
+            ],
+            "errors": [],
+            "processing_time_seconds": 0.025867
+        },
+        {
+            "test": "Multipage PDF",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "multipage_document_requires_review"
+            ],
+            "errors": [],
+            "processing_time_seconds": 0.004647
+        },
+        {
+            "test": "Wrong claim identity",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "claim_identity_mismatch"
+            ],
+            "errors": [],
+            "processing_time_seconds": 0.013962
+        },
+        {
+            "test": "Wrong policy identity",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "policy_identity_mismatch"
+            ],
+            "errors": [],
+            "processing_time_seconds": 0.006003
+        },
+        {
+            "test": "Empty TXT",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "text_extraction_failed_or_incomplete"
+            ],
+            "errors": [
+                {
+                    "code": "invalid_input",
+                    "message": "Empty document"
+                }
+            ],
+            "processing_time_seconds": 0.000207
+        },
+        {
+            "test": "Unverified TXT attachment",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "attachment_link_unverified"
+            ],
+            "errors": [],
+            "processing_time_seconds": 0.005826
+        },
+        {
+            "test": "Password-protected PDF",
+            "passed": true,
+            "status": "needs_human_review",
+            "evidence_count": 0,
+            "issues": [
+                "invalid_or_unreadable_document"
+            ],
+            "errors": [
+                {
+                    "code": "invalid_input",
+                    "message": "Password-protected PDF"
+                }
+            ],
+            "processing_time_seconds": 0.04801
+        }
+    ]
+}

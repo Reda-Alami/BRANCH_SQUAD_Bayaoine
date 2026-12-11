@@ -1,0 +1,1051 @@
+{
+    "total_cases": 5,
+    "passed": 5,
+    "failed": 0,
+    "total_evidences": 33,
+    "results": [
+        {
+            "agent": "form_agent",
+            "claim_id": "CLM-DEMO-001",
+            "domain": "auto",
+            "status": "needs_human_review",
+            "identity_valid": true,
+            "normalized_claim": {
+                "claim_id": "CLM-DEMO-001",
+                "policy_id": "POL-SYN-001",
+                "domain": "auto",
+                "incident_date": "2026-11-17",
+                "incident_description": "Choc lateral gauche lors d'une manoeuvre de stationnement.",
+                "incident_location": "Parking public - zone A",
+                "estimated_amount_eur": 1850,
+                "declared_at": "2026-11-18T09:30:00Z",
+                "declared_coverage": "dommages collision",
+                "declared_deductible_eur": 300,
+                "attachments": [
+                    {
+                        "type": "image",
+                        "path": "damage-left-side.svg",
+                        "source_ref": "/attachments/0",
+                        "mock": true
+                    },
+                    {
+                        "type": "image",
+                        "path": "damage-front-bumper.svg",
+                        "source_ref": "/attachments/1",
+                        "mock": true
+                    },
+                    {
+                        "type": "image",
+                        "path": "damage-rear-view.svg",
+                        "source_ref": "/attachments/2",
+                        "mock": true
+                    },
+                    {
+                        "type": "pdf",
+                        "path": "repair-estimate.txt",
+                        "source_ref": "/attachments/3",
+                        "mock": false
+                    }
+                ]
+            },
+            "provenance": {
+                "claim_id": [
+                    "/claim_id"
+                ],
+                "domain": [
+                    "/domain"
+                ],
+                "policy_id": [
+                    "/policy/policy_id"
+                ],
+                "incident_date": [
+                    "/incident/date"
+                ],
+                "incident_description": [
+                    "/incident/description"
+                ],
+                "incident_location": [
+                    "/incident/location"
+                ],
+                "estimated_amount_eur": [
+                    "/incident/estimated_amount_eur"
+                ],
+                "declared_at": [
+                    "/declared_at"
+                ],
+                "declared_coverage": [
+                    "/policy/coverage"
+                ],
+                "declared_deductible_eur": [
+                    "/policy/deductible_eur"
+                ],
+                "attachments": [
+                    "/attachments"
+                ]
+            },
+            "domain_inferred": false,
+            "evidences": [
+                {
+                    "evidence_id": "ev-form-incident-date",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/incident/date",
+                    "claim": "Declared incident date: 2026-11-17",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_date": "2026-11-17",
+                        "field": "incident_date",
+                        "value": "2026-11-17",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/date"
+                        ],
+                        "form_review_required": true
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-declared-amount",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/incident/estimated_amount_eur",
+                    "claim": "Declared repair amount in EUR: 1850",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "amount_eur": 1850,
+                        "field": "estimated_amount_eur",
+                        "value": 1850,
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/estimated_amount_eur"
+                        ],
+                        "form_review_required": true
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-policy-id",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/policy/policy_id",
+                    "claim": "Declared insurance policy identifier: POL-SYN-001",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "policy_id": "POL-SYN-001",
+                        "field": "policy_id",
+                        "value": "POL-SYN-001",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/policy/policy_id"
+                        ],
+                        "form_review_required": true
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-description",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/incident/description",
+                    "claim": "Declared incident description: Choc lateral gauche lors d'une manoeuvre de stationnement.",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_description": "Choc lateral gauche lors d'une manoeuvre de stationnement.",
+                        "field": "incident_description",
+                        "value": "Choc lateral gauche lors d'une manoeuvre de stationnement.",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/description"
+                        ],
+                        "form_review_required": true
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-location",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/incident/location",
+                    "claim": "Declared incident location: Parking public - zone A",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_location": "Parking public - zone A",
+                        "field": "incident_location",
+                        "value": "Parking public - zone A",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/location"
+                        ],
+                        "form_review_required": true
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-declared-at",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/declared_at",
+                    "claim": "Claim declaration timestamp: 2026-11-18T09:30:00Z",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "declared_at": "2026-11-18T09:30:00Z",
+                        "field": "declared_at",
+                        "value": "2026-11-18T09:30:00Z",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/declared_at"
+                        ],
+                        "form_review_required": true
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-declared-coverage",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/policy/coverage",
+                    "claim": "Coverage stated in the claim form: dommages collision",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "declared_coverage": "dommages collision",
+                        "field": "declared_coverage",
+                        "value": "dommages collision",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/policy/coverage"
+                        ],
+                        "form_review_required": true
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-declared-deductible",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/policy/deductible_eur",
+                    "claim": "Deductible stated in the claim form in EUR: 300",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "declared_deductible_eur": 300,
+                        "field": "declared_deductible_eur",
+                        "value": 300,
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/policy/deductible_eur"
+                        ],
+                        "form_review_required": true
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-domain",
+                    "source_type": "form",
+                    "source_ref": "data/sample-claim/claim.json#/domain",
+                    "claim": "Declared insurance domain: auto",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "domain": "auto",
+                        "field": "domain",
+                        "value": "auto",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/domain"
+                        ],
+                        "form_review_required": true
+                    }
+                }
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [
+                    {
+                        "code": "missing_incident_type",
+                        "field": "incident_type"
+                    }
+                ],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "missing_incident_type"
+                ]
+            },
+            "errors": [],
+            "processing_time_seconds": 0.0009961659961845726
+        },
+        {
+            "agent": "form_agent",
+            "claim_id": "CLM-SYN-001",
+            "domain": "auto",
+            "status": "success",
+            "identity_valid": true,
+            "normalized_claim": {
+                "claim_id": "CLM-SYN-001",
+                "policy_id": "POL-SYN-AUTO-001",
+                "domain": "auto",
+                "incident_date": "2026-11-17",
+                "incident_type": "collision",
+                "incident_description": "Lateral impact while parking.",
+                "estimated_amount_eur": 1850,
+                "reported_by": "policyholder",
+                "attachments": [
+                    {
+                        "type": "image",
+                        "path": "../sample-claim/damage-left-side.svg",
+                        "source_ref": "/attachments/0",
+                        "mock": true
+                    },
+                    {
+                        "type": "pdf",
+                        "path": "../sample-claim/repair-estimate.txt",
+                        "source_ref": "/attachments/1",
+                        "mock": false
+                    }
+                ]
+            },
+            "provenance": {
+                "claim_id": [
+                    "/claim_id"
+                ],
+                "policy_id": [
+                    "/policy_id"
+                ],
+                "incident_date": [
+                    "/incident/date"
+                ],
+                "incident_type": [
+                    "/incident/type"
+                ],
+                "incident_description": [
+                    "/incident/description"
+                ],
+                "estimated_amount_eur": [
+                    "/estimated_amount_eur"
+                ],
+                "reported_by": [
+                    "/reported_by"
+                ],
+                "attachments": [
+                    "/attachments"
+                ]
+            },
+            "domain_inferred": true,
+            "evidences": [
+                {
+                    "evidence_id": "ev-form-incident-date",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/0/incident/date",
+                    "claim": "Declared incident date: 2026-11-17",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_date": "2026-11-17",
+                        "field": "incident_date",
+                        "value": "2026-11-17",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/date"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-type",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/0/incident/type",
+                    "claim": "Declared incident type: collision",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_type": "collision",
+                        "field": "incident_type",
+                        "value": "collision",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/type"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-declared-amount",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/0/estimated_amount_eur",
+                    "claim": "Declared repair amount in EUR: 1850",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "amount_eur": 1850,
+                        "field": "estimated_amount_eur",
+                        "value": 1850,
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/estimated_amount_eur"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-policy-id",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/0/policy_id",
+                    "claim": "Declared insurance policy identifier: POL-SYN-AUTO-001",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "policy_id": "POL-SYN-AUTO-001",
+                        "field": "policy_id",
+                        "value": "POL-SYN-AUTO-001",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/policy_id"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-description",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/0/incident/description",
+                    "claim": "Declared incident description: Lateral impact while parking.",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_description": "Lateral impact while parking.",
+                        "field": "incident_description",
+                        "value": "Lateral impact while parking.",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/description"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-reported-by",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/0/reported_by",
+                    "claim": "Declared reporting party: policyholder",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "reported_by": "policyholder",
+                        "field": "reported_by",
+                        "value": "policyholder",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/reported_by"
+                        ],
+                        "form_review_required": false
+                    }
+                }
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "consistency": {
+                "status": "consistent",
+                "issues": []
+            },
+            "errors": [],
+            "processing_time_seconds": 0.00043345800077077
+        },
+        {
+            "agent": "form_agent",
+            "claim_id": "CLM-SYN-002",
+            "domain": "auto",
+            "status": "success",
+            "identity_valid": true,
+            "normalized_claim": {
+                "claim_id": "CLM-SYN-002",
+                "policy_id": "POL-SYN-AUTO-002",
+                "domain": "auto",
+                "incident_date": "2026-11-20",
+                "incident_type": "collision",
+                "incident_description": "Front impact at low speed.",
+                "estimated_amount_eur": 4200,
+                "reported_by": "policyholder",
+                "attachments": [
+                    {
+                        "type": "image",
+                        "path": "../sample-claim/damage-front-bumper.svg",
+                        "source_ref": "/attachments/0",
+                        "mock": true
+                    }
+                ]
+            },
+            "provenance": {
+                "claim_id": [
+                    "/claim_id"
+                ],
+                "policy_id": [
+                    "/policy_id"
+                ],
+                "incident_date": [
+                    "/incident/date"
+                ],
+                "incident_type": [
+                    "/incident/type"
+                ],
+                "incident_description": [
+                    "/incident/description"
+                ],
+                "estimated_amount_eur": [
+                    "/estimated_amount_eur"
+                ],
+                "reported_by": [
+                    "/reported_by"
+                ],
+                "attachments": [
+                    "/attachments"
+                ]
+            },
+            "domain_inferred": true,
+            "evidences": [
+                {
+                    "evidence_id": "ev-form-incident-date",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/1/incident/date",
+                    "claim": "Declared incident date: 2026-11-20",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_date": "2026-11-20",
+                        "field": "incident_date",
+                        "value": "2026-11-20",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/date"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-type",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/1/incident/type",
+                    "claim": "Declared incident type: collision",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_type": "collision",
+                        "field": "incident_type",
+                        "value": "collision",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/type"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-declared-amount",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/1/estimated_amount_eur",
+                    "claim": "Declared repair amount in EUR: 4200",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "amount_eur": 4200,
+                        "field": "estimated_amount_eur",
+                        "value": 4200,
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/estimated_amount_eur"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-policy-id",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/1/policy_id",
+                    "claim": "Declared insurance policy identifier: POL-SYN-AUTO-002",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "policy_id": "POL-SYN-AUTO-002",
+                        "field": "policy_id",
+                        "value": "POL-SYN-AUTO-002",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/policy_id"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-description",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/1/incident/description",
+                    "claim": "Declared incident description: Front impact at low speed.",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_description": "Front impact at low speed.",
+                        "field": "incident_description",
+                        "value": "Front impact at low speed.",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/description"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-reported-by",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/1/reported_by",
+                    "claim": "Declared reporting party: policyholder",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "reported_by": "policyholder",
+                        "field": "reported_by",
+                        "value": "policyholder",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/reported_by"
+                        ],
+                        "form_review_required": false
+                    }
+                }
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "consistency": {
+                "status": "consistent",
+                "issues": []
+            },
+            "errors": [],
+            "processing_time_seconds": 0.00029141700360924006
+        },
+        {
+            "agent": "form_agent",
+            "claim_id": "CLM-SYN-003",
+            "domain": "auto",
+            "status": "success",
+            "identity_valid": true,
+            "normalized_claim": {
+                "claim_id": "CLM-SYN-003",
+                "policy_id": "POL-SYN-AUTO-003",
+                "domain": "auto",
+                "incident_date": "2026-11-25",
+                "incident_type": "collision",
+                "incident_description": "Major damage reported after an alleged overnight incident.",
+                "estimated_amount_eur": 9800,
+                "reported_by": "policyholder",
+                "attachments": [
+                    {
+                        "type": "image",
+                        "path": "../sample-claim/damage-left-side.svg",
+                        "source_ref": "/attachments/0",
+                        "mock": true
+                    },
+                    {
+                        "type": "pdf",
+                        "path": "../sample-claim/repair-estimate.txt",
+                        "source_ref": "/attachments/1",
+                        "mock": false
+                    }
+                ]
+            },
+            "provenance": {
+                "claim_id": [
+                    "/claim_id"
+                ],
+                "policy_id": [
+                    "/policy_id"
+                ],
+                "incident_date": [
+                    "/incident/date"
+                ],
+                "incident_type": [
+                    "/incident/type"
+                ],
+                "incident_description": [
+                    "/incident/description"
+                ],
+                "estimated_amount_eur": [
+                    "/estimated_amount_eur"
+                ],
+                "reported_by": [
+                    "/reported_by"
+                ],
+                "attachments": [
+                    "/attachments"
+                ]
+            },
+            "domain_inferred": true,
+            "evidences": [
+                {
+                    "evidence_id": "ev-form-incident-date",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/2/incident/date",
+                    "claim": "Declared incident date: 2026-11-25",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_date": "2026-11-25",
+                        "field": "incident_date",
+                        "value": "2026-11-25",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/date"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-type",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/2/incident/type",
+                    "claim": "Declared incident type: collision",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_type": "collision",
+                        "field": "incident_type",
+                        "value": "collision",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/type"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-declared-amount",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/2/estimated_amount_eur",
+                    "claim": "Declared repair amount in EUR: 9800",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "amount_eur": 9800,
+                        "field": "estimated_amount_eur",
+                        "value": 9800,
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/estimated_amount_eur"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-policy-id",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/2/policy_id",
+                    "claim": "Declared insurance policy identifier: POL-SYN-AUTO-003",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "policy_id": "POL-SYN-AUTO-003",
+                        "field": "policy_id",
+                        "value": "POL-SYN-AUTO-003",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/policy_id"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-description",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/2/incident/description",
+                    "claim": "Declared incident description: Major damage reported after an alleged overnight incident.",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_description": "Major damage reported after an alleged overnight incident.",
+                        "field": "incident_description",
+                        "value": "Major damage reported after an alleged overnight incident.",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/description"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-reported-by",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/2/reported_by",
+                    "claim": "Declared reporting party: policyholder",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "reported_by": "policyholder",
+                        "field": "reported_by",
+                        "value": "policyholder",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/reported_by"
+                        ],
+                        "form_review_required": false
+                    }
+                }
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "consistency": {
+                "status": "consistent",
+                "issues": []
+            },
+            "errors": [],
+            "processing_time_seconds": 0.0006699580117128789
+        },
+        {
+            "agent": "form_agent",
+            "claim_id": "CLM-SYN-004",
+            "domain": "auto",
+            "status": "success",
+            "identity_valid": true,
+            "normalized_claim": {
+                "claim_id": "CLM-SYN-004",
+                "policy_id": "POL-SYN-AUTO-004",
+                "domain": "auto",
+                "incident_date": "2026-11-28",
+                "incident_type": "mechanical_failure",
+                "incident_description": "Engine failure without a collision.",
+                "estimated_amount_eur": 3100,
+                "reported_by": "policyholder",
+                "attachments": [
+                    {
+                        "type": "pdf",
+                        "path": "../sample-claim/repair-estimate.txt",
+                        "source_ref": "/attachments/0",
+                        "mock": false
+                    }
+                ]
+            },
+            "provenance": {
+                "claim_id": [
+                    "/claim_id"
+                ],
+                "policy_id": [
+                    "/policy_id"
+                ],
+                "incident_date": [
+                    "/incident/date"
+                ],
+                "incident_type": [
+                    "/incident/type"
+                ],
+                "incident_description": [
+                    "/incident/description"
+                ],
+                "estimated_amount_eur": [
+                    "/estimated_amount_eur"
+                ],
+                "reported_by": [
+                    "/reported_by"
+                ],
+                "attachments": [
+                    "/attachments"
+                ]
+            },
+            "domain_inferred": true,
+            "evidences": [
+                {
+                    "evidence_id": "ev-form-incident-date",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/3/incident/date",
+                    "claim": "Declared incident date: 2026-11-28",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_date": "2026-11-28",
+                        "field": "incident_date",
+                        "value": "2026-11-28",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/date"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-type",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/3/incident/type",
+                    "claim": "Declared incident type: mechanical_failure",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_type": "mechanical_failure",
+                        "field": "incident_type",
+                        "value": "mechanical_failure",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/type"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-declared-amount",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/3/estimated_amount_eur",
+                    "claim": "Declared repair amount in EUR: 3100",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "amount_eur": 3100,
+                        "field": "estimated_amount_eur",
+                        "value": 3100,
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/estimated_amount_eur"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-policy-id",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/3/policy_id",
+                    "claim": "Declared insurance policy identifier: POL-SYN-AUTO-004",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "policy_id": "POL-SYN-AUTO-004",
+                        "field": "policy_id",
+                        "value": "POL-SYN-AUTO-004",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/policy_id"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-incident-description",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/3/incident/description",
+                    "claim": "Declared incident description: Engine failure without a collision.",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "incident_description": "Engine failure without a collision.",
+                        "field": "incident_description",
+                        "value": "Engine failure without a collision.",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/incident/description"
+                        ],
+                        "form_review_required": false
+                    }
+                },
+                {
+                    "evidence_id": "ev-form-reported-by",
+                    "source_type": "form",
+                    "source_ref": "data/synthetic-dataset/claims.json#/3/reported_by",
+                    "claim": "Declared reporting party: policyholder",
+                    "confidence": 1.0,
+                    "attributes": {
+                        "reported_by": "policyholder",
+                        "field": "reported_by",
+                        "value": "policyholder",
+                        "validation_status": "valid",
+                        "verification_status": "self_reported",
+                        "confidence_kind": "extraction_certainty",
+                        "is_synthetic": true,
+                        "source_pointers": [
+                            "/reported_by"
+                        ],
+                        "form_review_required": false
+                    }
+                }
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "consistency": {
+                "status": "consistent",
+                "issues": []
+            },
+            "errors": [],
+            "processing_time_seconds": 0.0008514159999322146
+        }
+    ]
+}

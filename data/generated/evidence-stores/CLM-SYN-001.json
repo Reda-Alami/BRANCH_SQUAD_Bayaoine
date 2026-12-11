@@ -1,0 +1,71 @@
+{
+    "claim_id": "CLM-SYN-001",
+    "domain": "auto",
+    "evidences": [
+        {
+            "evidence_id": "ev-form-incident-date",
+            "source_type": "form",
+            "source_ref": "data/synthetic-dataset/claims.json#CLM-SYN-001/incident/date",
+            "claim": "Declared incident date: 2026-11-17",
+            "confidence": 1.0,
+            "attributes": {
+                "incident_date": "2026-11-17",
+                "is_synthetic": true
+            }
+        },
+        {
+            "evidence_id": "ev-form-incident-type",
+            "source_type": "form",
+            "source_ref": "data/synthetic-dataset/claims.json#CLM-SYN-001/incident/type",
+            "claim": "Declared incident type: collision",
+            "confidence": 1.0,
+            "attributes": {
+                "incident_type": "collision",
+                "is_synthetic": true
+            }
+        },
+        {
+            "evidence_id": "ev-form-declared-amount",
+            "source_type": "form",
+            "source_ref": "data/synthetic-dataset/claims.json#CLM-SYN-001/estimated_amount_eur",
+            "claim": "Declared repair amount: 1850 EUR",
+            "confidence": 1.0,
+            "attributes": {
+                "amount_eur": 1850,
+                "is_synthetic": true
+            }
+        },
+        {
+            "evidence_id": "ev-pdf-estimate-date",
+            "source_type": "pdf",
+            "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+            "claim": "Repair estimate date: 2026-11-18",
+            "confidence": 1.0,
+            "attributes": {
+                "estimate_date": "2026-11-18",
+                "is_synthetic": true
+            }
+        },
+        {
+            "evidence_id": "ev-pdf-estimate-amount",
+            "source_type": "pdf",
+            "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+            "claim": "Repair estimate amount: 1850.0 EUR",
+            "confidence": 1.0,
+            "attributes": {
+                "amount_eur": 1850.0,
+                "is_synthetic": true
+            }
+        }
+    ],
+    "fraud": {
+        "score": 0.0,
+        "signals": []
+    },
+    "consistency": {
+        "status": "ambiguous",
+        "issues": [
+            "Assessment pending"
+        ]
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "original_images": 13945,
+    "original_instances": 36081,
+    "cleaned_training_images": 11086,
+    "cleaned_validation_images": 2218,
+    "cleaned_training_instances": 27878,
+    "cleaned_validation_instances": 5624,
+    "invalid_polygons": 0,
+    "remaining_train_duplicates": 0,
+    "remaining_val_duplicates": 0,
+    "remaining_cross_split_leakage": 0,
+    "max_overflow_ratio": 0.01
+}

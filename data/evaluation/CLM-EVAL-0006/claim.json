@@ -1,0 +1,20 @@
+{
+  "claim_id": "CLM-EVAL-0006",
+  "policy_id": "POL-SYN-AUTO-002",
+  "domain": "auto",
+  "incident": {
+    "date": "2026-10-06",
+    "type": "collision",
+    "description": "Side impact during a parking maneuver."
+  },
+  "estimated_amount_eur": 4300.0,
+  "declared_damage_types": [
+    "paint_scratch"
+  ],
+  "declaration_exhaustive": true,
+  "attachments": [
+    "report.pdf",
+    "statement.pdf"
+  ],
+  "reported_by": "policyholder"
+}

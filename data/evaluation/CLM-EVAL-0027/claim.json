@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-EVAL-0027",
+  "policy_id": "POL-SYN-AUTO-001",
+  "domain": "auto",
+  "incident": {
+    "date": "2026-11-19",
+    "type": "collision",
+    "description": "Side impact during a parking maneuver."
+  },
+  "estimated_amount_eur": 4300.0,
+  "declared_damage_types": [
+    "broken_light"
+  ],
+  "declaration_exhaustive": true,
+  "attachments": [
+    "report.pdf",
+    "statement.pdf",
+    "estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+}

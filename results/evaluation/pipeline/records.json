@@ -1,0 +1,1342 @@
+[
+  {
+    "claim_id": "CLM-EVAL-0001",
+    "status": "success",
+    "latency_ms": 85.08326800074428,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0002",
+    "status": "success",
+    "latency_ms": 19.412581999858958,
+    "evidence_count": 22,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 14
+    },
+    "processed_documents": 2,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "ambiguous",
+    "issues": [
+      "missing_usable_repair_estimate"
+    ],
+    "evidence_readiness": {
+      "R01_evidence_available": false,
+      "R02_evidence_available": false,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0003",
+    "status": "success",
+    "latency_ms": 27.332887999364175,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0004",
+    "status": "success",
+    "latency_ms": 26.91904699895531,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0005",
+    "status": "success",
+    "latency_ms": 28.90896900134976,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0006",
+    "status": "success",
+    "latency_ms": 18.901178000305663,
+    "evidence_count": 22,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 14
+    },
+    "processed_documents": 2,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "ambiguous",
+    "issues": [
+      "missing_usable_repair_estimate"
+    ],
+    "evidence_readiness": {
+      "R01_evidence_available": false,
+      "R02_evidence_available": false,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0007",
+    "status": "success",
+    "latency_ms": 30.008104999069474,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0008",
+    "status": "success",
+    "latency_ms": 28.026022999256384,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0009",
+    "status": "success",
+    "latency_ms": 27.99172500090208,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0010",
+    "status": "success",
+    "latency_ms": 25.706939999508904,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0011",
+    "status": "success",
+    "latency_ms": 27.496638000229723,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0012",
+    "status": "success",
+    "latency_ms": 26.022627998827375,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0013",
+    "status": "success",
+    "latency_ms": 28.822635000324226,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0014",
+    "status": "success",
+    "latency_ms": 28.52961300050083,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0015",
+    "status": "success",
+    "latency_ms": 28.089043000363745,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0016",
+    "status": "success",
+    "latency_ms": 35.20273799949791,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0017",
+    "status": "success",
+    "latency_ms": 42.28274900015094,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0018",
+    "status": "success",
+    "latency_ms": 35.160032000931096,
+    "evidence_count": 28,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 20
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "ambiguous",
+    "issues": [
+      "missing_field:currency",
+      "missing_usable_repair_estimate",
+      "needs_human_review"
+    ],
+    "evidence_readiness": {
+      "R01_evidence_available": false,
+      "R02_evidence_available": false,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0019",
+    "status": "success",
+    "latency_ms": 28.144239000539528,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0020",
+    "status": "success",
+    "latency_ms": 26.8753039999865,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0021",
+    "status": "success",
+    "latency_ms": 18.00640700093936,
+    "evidence_count": 22,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 14
+    },
+    "processed_documents": 2,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "ambiguous",
+    "issues": [
+      "missing_usable_repair_estimate"
+    ],
+    "evidence_readiness": {
+      "R01_evidence_available": false,
+      "R02_evidence_available": false,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0022",
+    "status": "success",
+    "latency_ms": 27.277158000288182,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0023",
+    "status": "success",
+    "latency_ms": 25.198067000019364,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0024",
+    "status": "success",
+    "latency_ms": 19.326349000039045,
+    "evidence_count": 24,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 16
+    },
+    "processed_documents": 2,
+    "document_nodes": 1,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": false
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0025",
+    "status": "success",
+    "latency_ms": 26.201269998637144,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0026",
+    "status": "success",
+    "latency_ms": 26.69579299981706,
+    "evidence_count": 28,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 20
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "ambiguous",
+    "issues": [
+      "missing_field:currency",
+      "missing_usable_repair_estimate",
+      "needs_human_review"
+    ],
+    "evidence_readiness": {
+      "R01_evidence_available": false,
+      "R02_evidence_available": false,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0027",
+    "status": "success",
+    "latency_ms": 26.459443999556242,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0028",
+    "status": "success",
+    "latency_ms": 28.159689998574322,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0029",
+    "status": "success",
+    "latency_ms": 33.33060300064972,
+    "evidence_count": 24,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 16
+    },
+    "processed_documents": 2,
+    "document_nodes": 1,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": false
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0030",
+    "status": "success",
+    "latency_ms": 35.06449199994677,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0031",
+    "status": "success",
+    "latency_ms": 26.615624001351534,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0032",
+    "status": "success",
+    "latency_ms": 20.76136100004078,
+    "evidence_count": 24,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 16
+    },
+    "processed_documents": 2,
+    "document_nodes": 1,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": false
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0033",
+    "status": "success",
+    "latency_ms": 25.706992999403155,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0034",
+    "status": "success",
+    "latency_ms": 19.6973150013946,
+    "evidence_count": 22,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 14
+    },
+    "processed_documents": 2,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "ambiguous",
+    "issues": [
+      "missing_usable_repair_estimate"
+    ],
+    "evidence_readiness": {
+      "R01_evidence_available": false,
+      "R02_evidence_available": false,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0035",
+    "status": "success",
+    "latency_ms": 28.959023000425077,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0036",
+    "status": "success",
+    "latency_ms": 29.623443000673433,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0037",
+    "status": "success",
+    "latency_ms": 27.59389899983944,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0038",
+    "status": "success",
+    "latency_ms": 35.03027799888514,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0039",
+    "status": "success",
+    "latency_ms": 30.313934999867342,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0040",
+    "status": "success",
+    "latency_ms": 28.237911999895005,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0041",
+    "status": "success",
+    "latency_ms": 25.748627000211854,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0042",
+    "status": "success",
+    "latency_ms": 24.473260000377195,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0043",
+    "status": "success",
+    "latency_ms": 24.560330999520374,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0044",
+    "status": "success",
+    "latency_ms": 24.24809100011771,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0045",
+    "status": "success",
+    "latency_ms": 23.558410999612533,
+    "evidence_count": 28,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 20
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "ambiguous",
+    "issues": [
+      "missing_field:currency",
+      "missing_usable_repair_estimate",
+      "needs_human_review"
+    ],
+    "evidence_readiness": {
+      "R01_evidence_available": false,
+      "R02_evidence_available": false,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0046",
+    "status": "success",
+    "latency_ms": 24.255323000033968,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0047",
+    "status": "success",
+    "latency_ms": 23.94798600107606,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0048",
+    "status": "success",
+    "latency_ms": 34.57576400069229,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0049",
+    "status": "success",
+    "latency_ms": 44.763212999896496,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0050",
+    "status": "success",
+    "latency_ms": 41.52395400160458,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0051",
+    "status": "success",
+    "latency_ms": 28.968021000764566,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0052",
+    "status": "success",
+    "latency_ms": 28.188924999994924,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0053",
+    "status": "success",
+    "latency_ms": 27.48415899986867,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0054",
+    "status": "success",
+    "latency_ms": 30.792314999416703,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0055",
+    "status": "success",
+    "latency_ms": 35.956044999693404,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0056",
+    "status": "success",
+    "latency_ms": 31.84180700009165,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0057",
+    "status": "success",
+    "latency_ms": 27.070592001109617,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0058",
+    "status": "success",
+    "latency_ms": 26.5618440007529,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0059",
+    "status": "success",
+    "latency_ms": 29.829125000105705,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  },
+  {
+    "claim_id": "CLM-EVAL-0060",
+    "status": "success",
+    "latency_ms": 48.31980000017211,
+    "evidence_count": 31,
+    "evidence_types": {
+      "form": 8,
+      "pdf": 23
+    },
+    "processed_documents": 3,
+    "document_nodes": 2,
+    "damage_nodes": 0,
+    "consistency": "consistent",
+    "issues": [],
+    "evidence_readiness": {
+      "R01_evidence_available": true,
+      "R02_evidence_available": true,
+      "R03_declaration_available": true,
+      "R03_damage_nodes_available": false,
+      "R04_document_candidates_available": true
+    }
+  }
+]

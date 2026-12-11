@@ -1,0 +1,493 @@
+[
+    {
+        "agent": "document_agent",
+        "claim_id": "CLM-SYN-001",
+        "filename": "repair-estimate.txt",
+        "document_format": "text",
+        "document_type": "repair_estimate",
+        "extraction_method": "direct_text",
+        "ocr_confidence": null,
+        "status": "success",
+        "ownership_verified": false,
+        "attachment_link_verified": true,
+        "fields": {
+            "document_id": "DEV-001",
+            "vehicle": "modele fictif VC-01",
+            "damage_zone": "aile avant gauche et portiere avant gauche",
+            "total_amount": 1850.0,
+            "currency": "EUR",
+            "issue_date": "2026-11-18"
+        },
+        "evidences": [
+            {
+                "evidence_id": "ev-doc-24b4aa00dac91b4b3ecd-document-id",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Reference",
+                "claim": "The attached repair estimate reports document_id as DEV-001.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "document_id",
+                    "value": "DEV-001",
+                    "document_id": "DEV-001",
+                    "raw_value": "DEV-001",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-83f6bb2c35fd34118904-vehicle",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Vehicule",
+                "claim": "The attached repair estimate reports vehicle as modele fictif VC-01.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "vehicle",
+                    "value": "modele fictif VC-01",
+                    "vehicle": "modele fictif VC-01",
+                    "raw_value": "modele fictif VC-01",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-d0beff4ac7f63e53fdf9-damage-zone",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Zone",
+                "claim": "The attached repair estimate reports damage_zone as aile avant gauche et portiere avant gauche.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "damage_zone",
+                    "value": "aile avant gauche et portiere avant gauche",
+                    "damage_zone": "aile avant gauche et portiere avant gauche",
+                    "raw_value": "aile avant gauche et portiere avant gauche",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-2c4d9bd0cd0d357246c8-total-amount",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                "claim": "The attached repair estimate reports total_amount as 1850.0.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "total_amount",
+                    "value": 1850.0,
+                    "amount_eur": 1850.0,
+                    "raw_value": "1850 EUR",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-a2358b194a32e8b1fc69-currency",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                "claim": "The attached repair estimate reports currency as EUR.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "currency",
+                    "value": "EUR",
+                    "currency": "EUR",
+                    "raw_value": null,
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-d7316d23f48abe6ee5db-issue-date",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+                "claim": "The attached repair estimate reports issue_date as 2026-11-18.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "issue_date",
+                    "value": "2026-11-18",
+                    "issue_date": "2026-11-18",
+                    "raw_value": "2026-11-18",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            }
+        ],
+        "consistency": {
+            "status": "ambiguous",
+            "issues": [
+                "document_identity_not_explicit"
+            ]
+        },
+        "errors": [],
+        "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+        "processing_time_seconds": 0.011565,
+        "declared_amount_eur": 1850,
+        "extracted_amount_eur": 1850.0,
+        "amount_difference_eur": 0.0
+    },
+    {
+        "claim_id": "CLM-SYN-002",
+        "status": "missing_document",
+        "evidences": [],
+        "consistency": {
+            "status": "ambiguous",
+            "issues": [
+                "missing_document"
+            ]
+        }
+    },
+    {
+        "agent": "document_agent",
+        "claim_id": "CLM-SYN-003",
+        "filename": "repair-estimate.txt",
+        "document_format": "text",
+        "document_type": "repair_estimate",
+        "extraction_method": "direct_text",
+        "ocr_confidence": null,
+        "status": "success",
+        "ownership_verified": false,
+        "attachment_link_verified": true,
+        "fields": {
+            "document_id": "DEV-001",
+            "vehicle": "modele fictif VC-01",
+            "damage_zone": "aile avant gauche et portiere avant gauche",
+            "total_amount": 1850.0,
+            "currency": "EUR",
+            "issue_date": "2026-11-18"
+        },
+        "evidences": [
+            {
+                "evidence_id": "ev-doc-f7c7908b59a0f555daad-document-id",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Reference",
+                "claim": "The attached repair estimate reports document_id as DEV-001.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "document_id",
+                    "value": "DEV-001",
+                    "document_id": "DEV-001",
+                    "raw_value": "DEV-001",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-1b4ae9a0d6815d6b0058-vehicle",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Vehicule",
+                "claim": "The attached repair estimate reports vehicle as modele fictif VC-01.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "vehicle",
+                    "value": "modele fictif VC-01",
+                    "vehicle": "modele fictif VC-01",
+                    "raw_value": "modele fictif VC-01",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-fb4f81d70fc2655d0c09-damage-zone",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Zone",
+                "claim": "The attached repair estimate reports damage_zone as aile avant gauche et portiere avant gauche.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "damage_zone",
+                    "value": "aile avant gauche et portiere avant gauche",
+                    "damage_zone": "aile avant gauche et portiere avant gauche",
+                    "raw_value": "aile avant gauche et portiere avant gauche",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-6e411bc19773ee37def7-total-amount",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                "claim": "The attached repair estimate reports total_amount as 1850.0.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "total_amount",
+                    "value": 1850.0,
+                    "amount_eur": 1850.0,
+                    "raw_value": "1850 EUR",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-6f290a77eab2016913cd-currency",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                "claim": "The attached repair estimate reports currency as EUR.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "currency",
+                    "value": "EUR",
+                    "currency": "EUR",
+                    "raw_value": null,
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-b0c6937a2620e62d497f-issue-date",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+                "claim": "The attached repair estimate reports issue_date as 2026-11-18.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "issue_date",
+                    "value": "2026-11-18",
+                    "issue_date": "2026-11-18",
+                    "raw_value": "2026-11-18",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            }
+        ],
+        "consistency": {
+            "status": "ambiguous",
+            "issues": [
+                "document_identity_not_explicit"
+            ]
+        },
+        "errors": [],
+        "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+        "processing_time_seconds": 0.001726,
+        "declared_amount_eur": 9800,
+        "extracted_amount_eur": 1850.0,
+        "amount_difference_eur": 7950.0
+    },
+    {
+        "agent": "document_agent",
+        "claim_id": "CLM-SYN-004",
+        "filename": "repair-estimate.txt",
+        "document_format": "text",
+        "document_type": "repair_estimate",
+        "extraction_method": "direct_text",
+        "ocr_confidence": null,
+        "status": "success",
+        "ownership_verified": false,
+        "attachment_link_verified": true,
+        "fields": {
+            "document_id": "DEV-001",
+            "vehicle": "modele fictif VC-01",
+            "damage_zone": "aile avant gauche et portiere avant gauche",
+            "total_amount": 1850.0,
+            "currency": "EUR",
+            "issue_date": "2026-11-18"
+        },
+        "evidences": [
+            {
+                "evidence_id": "ev-doc-69ecd52786ba0b796d1a-document-id",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Reference",
+                "claim": "The attached repair estimate reports document_id as DEV-001.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "document_id",
+                    "value": "DEV-001",
+                    "document_id": "DEV-001",
+                    "raw_value": "DEV-001",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-69780ed61f124cea8b92-vehicle",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Vehicule",
+                "claim": "The attached repair estimate reports vehicle as modele fictif VC-01.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "vehicle",
+                    "value": "modele fictif VC-01",
+                    "vehicle": "modele fictif VC-01",
+                    "raw_value": "modele fictif VC-01",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-90814052f49f0169a64f-damage-zone",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Zone",
+                "claim": "The attached repair estimate reports damage_zone as aile avant gauche et portiere avant gauche.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "damage_zone",
+                    "value": "aile avant gauche et portiere avant gauche",
+                    "damage_zone": "aile avant gauche et portiere avant gauche",
+                    "raw_value": "aile avant gauche et portiere avant gauche",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-3b4e473fbc946f498476-total-amount",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                "claim": "The attached repair estimate reports total_amount as 1850.0.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "total_amount",
+                    "value": 1850.0,
+                    "amount_eur": 1850.0,
+                    "raw_value": "1850 EUR",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-721428dd036f51a5e54b-currency",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                "claim": "The attached repair estimate reports currency as EUR.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "currency",
+                    "value": "EUR",
+                    "currency": "EUR",
+                    "raw_value": null,
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            },
+            {
+                "evidence_id": "ev-doc-a2a9e0ab3765f1d1d598-issue-date",
+                "source_type": "pdf",
+                "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+                "claim": "The attached repair estimate reports issue_date as 2026-11-18.",
+                "confidence": 0.99,
+                "attributes": {
+                    "document_type": "repair_estimate",
+                    "document_format": "txt",
+                    "field": "issue_date",
+                    "value": "2026-11-18",
+                    "issue_date": "2026-11-18",
+                    "raw_value": "2026-11-18",
+                    "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                    "extraction_method": "direct_text",
+                    "attachment_link_verified": true,
+                    "ownership_verified": false,
+                    "validation_status": "valid",
+                    "confidence_kind": "heuristic"
+                }
+            }
+        ],
+        "consistency": {
+            "status": "ambiguous",
+            "issues": [
+                "document_identity_not_explicit"
+            ]
+        },
+        "errors": [],
+        "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+        "processing_time_seconds": 0.001591,
+        "declared_amount_eur": 3100,
+        "extracted_amount_eur": 1850.0,
+        "amount_difference_eur": 1250.0
+    }
+]

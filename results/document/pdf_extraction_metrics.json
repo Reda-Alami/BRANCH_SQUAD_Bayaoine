@@ -1,0 +1,12 @@
+{
+    "total_documents": 90,
+    "correct_format_predictions": 90,
+    "format_detection_accuracy": 1.0,
+    "errors": 0,
+    "ocr_required": 45,
+    "average_processing_time_seconds": 0.005807,
+    "predicted_formats": {
+        "digital": 45,
+        "scanned": 45
+    }
+}

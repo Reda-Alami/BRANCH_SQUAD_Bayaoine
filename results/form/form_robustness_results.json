@@ -1,0 +1,910 @@
+{
+    "total_tests": 25,
+    "passed": 25,
+    "failed": 0,
+    "success_rate": 1.0,
+    "results": [
+        {
+            "test_id": 1,
+            "name": "Null input",
+            "category": "input_structure",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_input"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [
+                "invalid_input:expected_json_object"
+            ],
+            "failures": [],
+            "processing_time_seconds": 1.7080019460991025e-06
+        },
+        {
+            "test_id": 2,
+            "name": "List input",
+            "category": "input_structure",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_input"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [
+                "invalid_input:expected_json_object"
+            ],
+            "failures": [],
+            "processing_time_seconds": 1.167005393654108e-06
+        },
+        {
+            "test_id": 3,
+            "name": "String input",
+            "category": "input_structure",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_input"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [
+                "invalid_input:expected_json_object"
+            ],
+            "failures": [],
+            "processing_time_seconds": 1.0420044418424368e-06
+        },
+        {
+            "test_id": 4,
+            "name": "Missing claim ID",
+            "category": "identity",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "missing_field:claim_id"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [
+                    "claim_id"
+                ],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [
+                "invalid_claim_identity"
+            ],
+            "failures": [],
+            "processing_time_seconds": 0.00017004199617076665
+        },
+        {
+            "test_id": 5,
+            "name": "Invalid claim ID",
+            "category": "identity",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:claim_id:invalid_field_value"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "claim_id": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [
+                "invalid_claim_identity"
+            ],
+            "failures": [],
+            "processing_time_seconds": 0.00014029198791831732
+        },
+        {
+            "test_id": 6,
+            "name": "Missing policy ID",
+            "category": "identity",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "missing_field:policy_id"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [
+                    "policy_id"
+                ],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [
+                "invalid_claim_identity"
+            ],
+            "failures": [],
+            "processing_time_seconds": 8.604199683759362e-05
+        },
+        {
+            "test_id": 7,
+            "name": "Invalid policy ID",
+            "category": "identity",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:policy_id:invalid_field_value"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "policy_id": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [
+                "invalid_claim_identity"
+            ],
+            "failures": [],
+            "processing_time_seconds": 8.420798985753208e-05
+        },
+        {
+            "test_id": 8,
+            "name": "Unsupported domain",
+            "category": "identity",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:domain:invalid_field_value"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "domain": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [
+                "invalid_claim_identity"
+            ],
+            "failures": [],
+            "processing_time_seconds": 8.520900155417621e-05
+        },
+        {
+            "test_id": 9,
+            "name": "Impossible incident date",
+            "category": "dates",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:incident_date:invalid_field_value"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "incident_date": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00023187500482890755
+        },
+        {
+            "test_id": 10,
+            "name": "Invalid date format",
+            "category": "dates",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:incident_date:invalid_field_value"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "incident_date": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00021258299238979816
+        },
+        {
+            "test_id": 11,
+            "name": "Missing incident date",
+            "category": "dates",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "missing_field:incident_date"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [
+                    "incident_date"
+                ],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.0002053749922197312
+        },
+        {
+            "test_id": 12,
+            "name": "Incident after declaration",
+            "category": "dates",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "inconsistent",
+                "issues": [
+                    "incident_after_declaration"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 7,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-declared-at",
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [],
+                "contradictions": [
+                    {
+                        "code": "incident_after_declaration",
+                        "incident_date": "2026-11-17",
+                        "declaration_date": "2026-11-16"
+                    }
+                ],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.0002715839946176857
+        },
+        {
+            "test_id": 13,
+            "name": "Negative amount",
+            "category": "financial",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:estimated_amount_eur:invalid_field_value"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "estimated_amount_eur": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00021483300952240825
+        },
+        {
+            "test_id": 14,
+            "name": "Boolean amount",
+            "category": "financial",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:estimated_amount_eur:invalid_field_value"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "estimated_amount_eur": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00021612498676404357
+        },
+        {
+            "test_id": 15,
+            "name": "Text amount",
+            "category": "financial",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:estimated_amount_eur:invalid_field_value"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "estimated_amount_eur": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.0002131670044036582
+        },
+        {
+            "test_id": 16,
+            "name": "Infinite amount",
+            "category": "financial",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:estimated_amount_eur:invalid_field_value"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "estimated_amount_eur": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00020500000391621143
+        },
+        {
+            "test_id": 17,
+            "name": "NaN amount",
+            "category": "financial",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "inconsistent",
+                "issues": [
+                    "invalid_field:estimated_amount_eur:conflicting_field_values",
+                    "conflicting_field_values"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "estimated_amount_eur": "conflicting_field_values"
+                },
+                "warnings": [],
+                "contradictions": [
+                    {
+                        "code": "conflicting_field_values",
+                        "field": "estimated_amount_eur",
+                        "sources": [
+                            "/estimated_amount_eur"
+                        ]
+                    }
+                ],
+                "normalization_issues": [
+                    {
+                        "code": "conflicting_field_values",
+                        "field": "estimated_amount_eur",
+                        "sources": [
+                            "/estimated_amount_eur"
+                        ]
+                    }
+                ]
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00021262500376906246
+        },
+        {
+            "test_id": 18,
+            "name": "Unsupported incident type",
+            "category": "business",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:incident_type:invalid_field_value"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "incident_type": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00020149999181739986
+        },
+        {
+            "test_id": 19,
+            "name": "Missing incident type",
+            "category": "business",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "missing_incident_type"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [
+                    {
+                        "code": "missing_incident_type",
+                        "field": "incident_type"
+                    }
+                ],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00020200001017656177
+        },
+        {
+            "test_id": 20,
+            "name": "Empty incident description",
+            "category": "business",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_field:incident_description:invalid_field_value"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-date",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "incident_description": "invalid_field_value"
+                },
+                "warnings": [],
+                "contradictions": [],
+                "normalization_issues": []
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00027075000980403274
+        },
+        {
+            "test_id": 21,
+            "name": "Invalid attachment structure",
+            "category": "attachments",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "invalid_attachments",
+                    "no_valid_attachments"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 6,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [
+                    {
+                        "code": "no_valid_attachments",
+                        "field": "attachments"
+                    }
+                ],
+                "contradictions": [],
+                "normalization_issues": [
+                    {
+                        "code": "invalid_attachments",
+                        "field": "attachments"
+                    }
+                ]
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00023608400078956038
+        },
+        {
+            "test_id": 22,
+            "name": "Unsupported attachment extension",
+            "category": "attachments",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "unsupported_attachment_type",
+                    "no_valid_attachments"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 6,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [
+                    {
+                        "code": "no_valid_attachments",
+                        "field": "attachments"
+                    }
+                ],
+                "contradictions": [],
+                "normalization_issues": [
+                    {
+                        "code": "unsupported_attachment_type",
+                        "source": "/attachments/0"
+                    }
+                ]
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.0002252080012112856
+        },
+        {
+            "test_id": 23,
+            "name": "Attachment type mismatch",
+            "category": "attachments",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "ambiguous",
+                "issues": [
+                    "attachment_type_mismatch",
+                    "no_valid_attachments"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 6,
+            "evidence_ids": [
+                "ev-form-declared-amount",
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {},
+                "warnings": [
+                    {
+                        "code": "no_valid_attachments",
+                        "field": "attachments"
+                    }
+                ],
+                "contradictions": [],
+                "normalization_issues": [
+                    {
+                        "code": "attachment_type_mismatch",
+                        "source": "/attachments/0"
+                    }
+                ]
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00022095801250543445
+        },
+        {
+            "test_id": 24,
+            "name": "Conflicting policy identifiers",
+            "category": "contradictions",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "inconsistent",
+                "issues": [
+                    "invalid_field:policy_id:conflicting_field_values",
+                    "conflicting_field_values"
+                ]
+            },
+            "identity_valid": false,
+            "evidence_count": 0,
+            "evidence_ids": [],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "policy_id": "conflicting_field_values"
+                },
+                "warnings": [],
+                "contradictions": [
+                    {
+                        "code": "conflicting_field_values",
+                        "field": "policy_id",
+                        "sources": [
+                            "/policy_id",
+                            "/policy/policy_id"
+                        ]
+                    }
+                ],
+                "normalization_issues": [
+                    {
+                        "code": "conflicting_field_values",
+                        "field": "policy_id",
+                        "sources": [
+                            "/policy_id",
+                            "/policy/policy_id"
+                        ]
+                    }
+                ]
+            },
+            "errors": [
+                "invalid_claim_identity"
+            ],
+            "failures": [],
+            "processing_time_seconds": 9.537499863654375e-05
+        },
+        {
+            "test_id": 25,
+            "name": "Conflicting declared amounts",
+            "category": "contradictions",
+            "passed": true,
+            "agent_status": "needs_human_review",
+            "consistency": {
+                "status": "inconsistent",
+                "issues": [
+                    "invalid_field:estimated_amount_eur:conflicting_field_values",
+                    "conflicting_field_values"
+                ]
+            },
+            "identity_valid": true,
+            "evidence_count": 5,
+            "evidence_ids": [
+                "ev-form-incident-date",
+                "ev-form-incident-description",
+                "ev-form-incident-type",
+                "ev-form-policy-id",
+                "ev-form-reported-by"
+            ],
+            "validation": {
+                "missing_fields": [],
+                "invalid_fields": {
+                    "estimated_amount_eur": "conflicting_field_values"
+                },
+                "warnings": [],
+                "contradictions": [
+                    {
+                        "code": "conflicting_field_values",
+                        "field": "estimated_amount_eur",
+                        "sources": [
+                            "/estimated_amount_eur",
+                            "/incident/estimated_amount_eur"
+                        ]
+                    }
+                ],
+                "normalization_issues": [
+                    {
+                        "code": "conflicting_field_values",
+                        "field": "estimated_amount_eur",
+                        "sources": [
+                            "/estimated_amount_eur",
+                            "/incident/estimated_amount_eur"
+                        ]
+                    }
+                ]
+            },
+            "errors": [],
+            "failures": [],
+            "processing_time_seconds": 0.00021645899687428027
+        }
+    ]
+}

@@ -1,0 +1,1490 @@
+{
+  "claim_id": "CLM-SYN-004",
+  "execution_mode": "synthetic_demo",
+  "evidence_store": {
+    "claim_id": "CLM-SYN-004",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/incident/date",
+        "claim": "Declared incident date: 2026-11-28",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_date": "2026-11-28",
+          "field": "incident_date",
+          "value": "2026-11-28",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/date"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/incident/type",
+        "claim": "Declared incident type: mechanical_failure",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_type": "mechanical_failure",
+          "field": "incident_type",
+          "value": "mechanical_failure",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/type"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/estimated_amount_eur",
+        "claim": "Declared repair amount in EUR: 3100",
+        "confidence": 1.0,
+        "attributes": {
+          "amount_eur": 3100,
+          "field": "estimated_amount_eur",
+          "value": 3100,
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/estimated_amount_eur"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-policy-id",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/policy_id",
+        "claim": "Declared insurance policy identifier: POL-SYN-AUTO-004",
+        "confidence": 1.0,
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-004",
+          "field": "policy_id",
+          "value": "POL-SYN-AUTO-004",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/policy_id"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-description",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/incident/description",
+        "claim": "Declared incident description: Engine failure without a collision.",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_description": "Engine failure without a collision.",
+          "field": "incident_description",
+          "value": "Engine failure without a collision.",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/description"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-reported-by",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/reported_by",
+        "claim": "Declared reporting party: policyholder",
+        "confidence": 1.0,
+        "attributes": {
+          "reported_by": "policyholder",
+          "field": "reported_by",
+          "value": "policyholder",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/reported_by"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-doc-69ecd52786ba0b796d1a-document-id",
+        "source_type": "pdf",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Reference",
+        "claim": "The attached repair estimate reports document_id as DEV-001.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "document_format": "txt",
+          "field": "document_id",
+          "value": "DEV-001",
+          "document_id": "DEV-001",
+          "raw_value": "DEV-001",
+          "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+          "extraction_method": "direct_text",
+          "attachment_link_verified": true,
+          "ownership_verified": false,
+          "validation_status": "valid",
+          "confidence_kind": "heuristic",
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-69780ed61f124cea8b92-vehicle",
+        "source_type": "pdf",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Vehicule",
+        "claim": "The attached repair estimate reports vehicle as modele fictif VC-01.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "document_format": "txt",
+          "field": "vehicle",
+          "value": "modele fictif VC-01",
+          "vehicle": "modele fictif VC-01",
+          "raw_value": "modele fictif VC-01",
+          "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+          "extraction_method": "direct_text",
+          "attachment_link_verified": true,
+          "ownership_verified": false,
+          "validation_status": "valid",
+          "confidence_kind": "heuristic",
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-90814052f49f0169a64f-damage-zone",
+        "source_type": "pdf",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Zone",
+        "claim": "The attached repair estimate reports damage_zone as aile avant gauche et portiere avant gauche.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "document_format": "txt",
+          "field": "damage_zone",
+          "value": "aile avant gauche et portiere avant gauche",
+          "damage_zone": "aile avant gauche et portiere avant gauche",
+          "raw_value": "aile avant gauche et portiere avant gauche",
+          "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+          "extraction_method": "direct_text",
+          "attachment_link_verified": true,
+          "ownership_verified": false,
+          "validation_status": "valid",
+          "confidence_kind": "heuristic",
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-3b4e473fbc946f498476-total-amount",
+        "source_type": "pdf",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+        "claim": "The attached repair estimate reports total_amount as 1850.0.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "document_format": "txt",
+          "field": "total_amount",
+          "value": 1850.0,
+          "amount_eur": 1850.0,
+          "raw_value": "1850 EUR",
+          "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+          "extraction_method": "direct_text",
+          "attachment_link_verified": true,
+          "ownership_verified": false,
+          "validation_status": "valid",
+          "confidence_kind": "heuristic",
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-721428dd036f51a5e54b-currency",
+        "source_type": "pdf",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+        "claim": "The attached repair estimate reports currency as EUR.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "document_format": "txt",
+          "field": "currency",
+          "value": "EUR",
+          "currency": "EUR",
+          "raw_value": null,
+          "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+          "extraction_method": "direct_text",
+          "attachment_link_verified": true,
+          "ownership_verified": false,
+          "validation_status": "valid",
+          "confidence_kind": "heuristic",
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-a2a9e0ab3765f1d1d598-issue-date",
+        "source_type": "pdf",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+        "claim": "The attached repair estimate reports issue_date as 2026-11-18.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "document_format": "txt",
+          "field": "issue_date",
+          "value": "2026-11-18",
+          "issue_date": "2026-11-18",
+          "raw_value": "2026-11-18",
+          "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+          "extraction_method": "direct_text",
+          "attachment_link_verified": true,
+          "ownership_verified": false,
+          "validation_status": "valid",
+          "confidence_kind": "heuristic",
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+        "claim": "The attached repair estimate reports total_amount as 1850.0.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "document_format": "txt",
+          "field": "total_amount",
+          "value": 1850.0,
+          "amount_eur": 1850.0,
+          "raw_value": "1850 EUR",
+          "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+          "extraction_method": "direct_text",
+          "attachment_link_verified": true,
+          "ownership_verified": false,
+          "validation_status": "valid",
+          "confidence_kind": "heuristic",
+          "is_synthetic": true,
+          "original_evidence_id": "ev-doc-3b4e473fbc946f498476-total-amount",
+          "is_derived": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+        "claim": "The attached repair estimate reports issue_date as 2026-11-18.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "document_format": "txt",
+          "field": "issue_date",
+          "value": "2026-11-18",
+          "issue_date": "2026-11-18",
+          "raw_value": "2026-11-18",
+          "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+          "extraction_method": "direct_text",
+          "attachment_link_verified": true,
+          "ownership_verified": false,
+          "validation_status": "valid",
+          "confidence_kind": "heuristic",
+          "is_synthetic": true,
+          "estimate_date": "2026-11-18",
+          "original_evidence_id": "ev-doc-a2a9e0ab3765f1d1d598-issue-date",
+          "is_derived": true
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-01",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-01",
+        "claim": "Collision damage\n\nCollision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-01"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-02",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-02",
+        "claim": "Mechanical failure\n\nMechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-02"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-03",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-03",
+        "claim": "Evidence requirement\n\nThe claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-03"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-04",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-04",
+        "claim": "Fraud review\n\nMaterial contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-04"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-c-05",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-05",
+        "claim": "Deductible\n\nWhen a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "confidence": 1.0,
+        "attributes": {
+          "clause_id": "C-05"
+        }
+      },
+      {
+        "evidence_id": "ev-contract-policy",
+        "source_type": "contract",
+        "source_ref": "data/synthetic-dataset/policies.json#POL-SYN-AUTO-004",
+        "claim": "Applicable insurance policy conditions.",
+        "confidence": 1.0,
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-004",
+          "product": "auto-basic",
+          "effective_from": "2026-01-01",
+          "effective_to": "2026-12-31",
+          "coverage": [
+            "third_party_liability"
+          ],
+          "deductible_eur": 0
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.5,
+      "signals": [
+        "R01: The repair estimate predates the declared incident by 10 day(s). Estimate date: 2026-11-18. Incident date: 2026-11-28.",
+        "R02: Declared amount: EUR 3,100.00. Documented estimate: EUR 1,850.00. Absolute difference: EUR 1,250.00. Relative difference: 67.57%."
+      ]
+    },
+    "consistency": {
+      "status": "inconsistent",
+      "issues": [
+        "R01: The repair estimate predates the declared incident by 10 day(s). Estimate date: 2026-11-18. Incident date: 2026-11-28.",
+        "R02: Declared amount: EUR 3,100.00. Documented estimate: EUR 1,850.00. Absolute difference: EUR 1,250.00. Relative difference: 67.57%.",
+        "document_identity_not_explicit"
+      ]
+    },
+    "contract_reasoning": {
+      "coverage_candidate": "not_covered",
+      "clause_ids": [
+        "C-02"
+      ],
+      "evidence_ids": [
+        "ev-form-incident-date",
+        "ev-form-incident-type",
+        "ev-contract-policy"
+      ],
+      "eligible_amount_eur": null,
+      "deductible_eur": null,
+      "proposed_payment_eur": null,
+      "reasons": [
+        "Mechanical failure without insured collision is excluded from collision damage coverage."
+      ]
+    },
+    "audit": {
+      "status": "inconsistent",
+      "issues": [
+        "R01: The repair estimate predates the declared incident by 10 day(s). Estimate date: 2026-11-18. Incident date: 2026-11-28.",
+        "R02: Declared amount: EUR 3,100.00. Documented estimate: EUR 1,850.00. Absolute difference: EUR 1,250.00. Relative difference: 67.57%.",
+        "document_identity_not_explicit"
+      ],
+      "material_contradictions": true,
+      "triggered_rules": [
+        "R01",
+        "R02"
+      ],
+      "unknown_rules": [
+        "R03",
+        "R04"
+      ],
+      "assessment_coverage": 0.55,
+      "evidence_ids": [
+        "ev-form-declared-amount",
+        "ev-form-incident-date",
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    }
+  },
+  "document_results": [
+    {
+      "agent": "document_agent",
+      "claim_id": "CLM-SYN-004",
+      "filename": "repair-estimate.txt",
+      "document_format": "text",
+      "document_type": "repair_estimate",
+      "extraction_method": "direct_text",
+      "ocr_confidence": null,
+      "status": "success",
+      "ownership_verified": false,
+      "attachment_link_verified": true,
+      "fields": {
+        "document_id": "DEV-001",
+        "vehicle": "modele fictif VC-01",
+        "damage_zone": "aile avant gauche et portiere avant gauche",
+        "total_amount": 1850.0,
+        "currency": "EUR",
+        "issue_date": "2026-11-18"
+      },
+      "evidences": [
+        {
+          "evidence_id": "ev-doc-69ecd52786ba0b796d1a-document-id",
+          "source_type": "pdf",
+          "source_ref": "data/sample-claim/repair-estimate.txt#Reference",
+          "claim": "The attached repair estimate reports document_id as DEV-001.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "document_format": "txt",
+            "field": "document_id",
+            "value": "DEV-001",
+            "document_id": "DEV-001",
+            "raw_value": "DEV-001",
+            "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+            "extraction_method": "direct_text",
+            "attachment_link_verified": true,
+            "ownership_verified": false,
+            "validation_status": "valid",
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-69780ed61f124cea8b92-vehicle",
+          "source_type": "pdf",
+          "source_ref": "data/sample-claim/repair-estimate.txt#Vehicule",
+          "claim": "The attached repair estimate reports vehicle as modele fictif VC-01.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "document_format": "txt",
+            "field": "vehicle",
+            "value": "modele fictif VC-01",
+            "vehicle": "modele fictif VC-01",
+            "raw_value": "modele fictif VC-01",
+            "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+            "extraction_method": "direct_text",
+            "attachment_link_verified": true,
+            "ownership_verified": false,
+            "validation_status": "valid",
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-90814052f49f0169a64f-damage-zone",
+          "source_type": "pdf",
+          "source_ref": "data/sample-claim/repair-estimate.txt#Zone",
+          "claim": "The attached repair estimate reports damage_zone as aile avant gauche et portiere avant gauche.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "document_format": "txt",
+            "field": "damage_zone",
+            "value": "aile avant gauche et portiere avant gauche",
+            "damage_zone": "aile avant gauche et portiere avant gauche",
+            "raw_value": "aile avant gauche et portiere avant gauche",
+            "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+            "extraction_method": "direct_text",
+            "attachment_link_verified": true,
+            "ownership_verified": false,
+            "validation_status": "valid",
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-3b4e473fbc946f498476-total-amount",
+          "source_type": "pdf",
+          "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+          "claim": "The attached repair estimate reports total_amount as 1850.0.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "document_format": "txt",
+            "field": "total_amount",
+            "value": 1850.0,
+            "amount_eur": 1850.0,
+            "raw_value": "1850 EUR",
+            "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+            "extraction_method": "direct_text",
+            "attachment_link_verified": true,
+            "ownership_verified": false,
+            "validation_status": "valid",
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-721428dd036f51a5e54b-currency",
+          "source_type": "pdf",
+          "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+          "claim": "The attached repair estimate reports currency as EUR.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "document_format": "txt",
+            "field": "currency",
+            "value": "EUR",
+            "currency": "EUR",
+            "raw_value": null,
+            "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+            "extraction_method": "direct_text",
+            "attachment_link_verified": true,
+            "ownership_verified": false,
+            "validation_status": "valid",
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-a2a9e0ab3765f1d1d598-issue-date",
+          "source_type": "pdf",
+          "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+          "claim": "The attached repair estimate reports issue_date as 2026-11-18.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "document_format": "txt",
+            "field": "issue_date",
+            "value": "2026-11-18",
+            "issue_date": "2026-11-18",
+            "raw_value": "2026-11-18",
+            "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+            "extraction_method": "direct_text",
+            "attachment_link_verified": true,
+            "ownership_verified": false,
+            "validation_status": "valid",
+            "confidence_kind": "heuristic"
+          }
+        }
+      ],
+      "consistency": {
+        "status": "ambiguous",
+        "issues": [
+          "document_identity_not_explicit"
+        ]
+      },
+      "errors": [],
+      "document_sha256": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+      "processing_time_seconds": 0.000503
+    }
+  ],
+  "form_result": {
+    "agent": "form_agent",
+    "claim_id": "CLM-SYN-004",
+    "domain": "auto",
+    "status": "success",
+    "identity_valid": true,
+    "normalized_claim": {
+      "claim_id": "CLM-SYN-004",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "incident_date": "2026-11-28",
+      "incident_type": "mechanical_failure",
+      "incident_description": "Engine failure without a collision.",
+      "estimated_amount_eur": 3100,
+      "reported_by": "policyholder",
+      "attachments": [
+        {
+          "type": "pdf",
+          "path": "../sample-claim/repair-estimate.txt",
+          "source_ref": "/attachments/0",
+          "mock": false
+        }
+      ]
+    },
+    "provenance": {
+      "claim_id": [
+        "/claim_id"
+      ],
+      "policy_id": [
+        "/policy_id"
+      ],
+      "incident_date": [
+        "/incident/date"
+      ],
+      "incident_type": [
+        "/incident/type"
+      ],
+      "incident_description": [
+        "/incident/description"
+      ],
+      "estimated_amount_eur": [
+        "/estimated_amount_eur"
+      ],
+      "reported_by": [
+        "/reported_by"
+      ],
+      "attachments": [
+        "/attachments"
+      ]
+    },
+    "domain_inferred": true,
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/incident/date",
+        "claim": "Declared incident date: 2026-11-28",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_date": "2026-11-28",
+          "field": "incident_date",
+          "value": "2026-11-28",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/date"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/incident/type",
+        "claim": "Declared incident type: mechanical_failure",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_type": "mechanical_failure",
+          "field": "incident_type",
+          "value": "mechanical_failure",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/type"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/estimated_amount_eur",
+        "claim": "Declared repair amount in EUR: 3100",
+        "confidence": 1.0,
+        "attributes": {
+          "amount_eur": 3100,
+          "field": "estimated_amount_eur",
+          "value": 3100,
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/estimated_amount_eur"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-policy-id",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/policy_id",
+        "claim": "Declared insurance policy identifier: POL-SYN-AUTO-004",
+        "confidence": 1.0,
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-004",
+          "field": "policy_id",
+          "value": "POL-SYN-AUTO-004",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/policy_id"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-description",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/incident/description",
+        "claim": "Declared incident description: Engine failure without a collision.",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_description": "Engine failure without a collision.",
+          "field": "incident_description",
+          "value": "Engine failure without a collision.",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/description"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-reported-by",
+        "source_type": "form",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/reported_by",
+        "claim": "Declared reporting party: policyholder",
+        "confidence": 1.0,
+        "attributes": {
+          "reported_by": "policyholder",
+          "field": "reported_by",
+          "value": "policyholder",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/reported_by"
+          ],
+          "form_review_required": false
+        }
+      }
+    ],
+    "validation": {
+      "missing_fields": [],
+      "invalid_fields": {},
+      "warnings": [],
+      "contradictions": [],
+      "normalization_issues": []
+    },
+    "consistency": {
+      "status": "consistent",
+      "issues": []
+    },
+    "errors": [],
+    "processing_time_seconds": 0.00028287500026635826
+  },
+  "normalized_claim": {
+    "claim_id": "CLM-SYN-004",
+    "policy_id": "POL-SYN-AUTO-004",
+    "domain": "auto",
+    "incident_date": "2026-11-28",
+    "incident_type": "mechanical_failure",
+    "incident_description": "Engine failure without a collision.",
+    "estimated_amount_eur": 3100,
+    "reported_by": "policyholder",
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "../sample-claim/repair-estimate.txt",
+        "source_ref": "/attachments/0",
+        "mock": false
+      }
+    ]
+  },
+  "fraud_assessment": {
+    "claim_id": "CLM-SYN-004",
+    "scoring_version": "rule-based-v1.0-draft",
+    "raw_score": 0.55,
+    "score": 0.5,
+    "assessment_coverage": 0.55,
+    "rule_results": [
+      {
+        "claim_id": "CLM-SYN-004",
+        "rule_id": "R01",
+        "rule_name": "Temporal inconsistency",
+        "status": "triggered",
+        "weight": 0.3,
+        "raw_contribution": 0.3,
+        "contribution": 0.3,
+        "explanation": "The repair estimate predates the declared incident by 10 day(s). Estimate date: 2026-11-18. Incident date: 2026-11-28.",
+        "evidence_ids": [
+          "ev-form-incident-date",
+          "ev-pdf-estimate-date"
+        ],
+        "source_refs": [
+          "data/synthetic-dataset/claims.json#/3/incident/date",
+          "data/sample-claim/repair-estimate.txt#Date du devis"
+        ],
+        "document_ids": [
+          "CLM-SYN-004-DOC-001"
+        ],
+        "graph_paths": [
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-form-incident-date",
+            "path_type": "evidence",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 1.0,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/synthetic-dataset/claims.json#/3/incident/date",
+                  "source_type": "form",
+                  "evidence_id": "ev-form-incident-date"
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence",
+            "verified": true
+          },
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-pdf-estimate-date",
+            "path_type": "evidence",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 0.99,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+                  "source_type": "pdf",
+                  "evidence_id": "ev-pdf-estimate-date"
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence",
+            "verified": true
+          },
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-form-incident-date",
+            "path_type": "incident",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 1.0,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/synthetic-dataset/claims.json#/3/incident/date",
+                  "source_type": "form",
+                  "evidence_id": "ev-form-incident-date"
+                }
+              },
+              {
+                "label": "Incident",
+                "properties": {
+                  "date": "2026-11-28",
+                  "incident_id": "CLM-SYN-004-INC-001",
+                  "claim_id": "CLM-SYN-004",
+                  "type": "mechanical_failure"
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY",
+              "DESCRIBES"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence -[DESCRIBES]-> Incident",
+            "verified": true
+          },
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-pdf-estimate-date",
+            "path_type": "document",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 0.99,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+                  "source_type": "pdf",
+                  "evidence_id": "ev-pdf-estimate-date"
+                }
+              },
+              {
+                "label": "Document",
+                "properties": {
+                  "file_hash": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                  "claim_id": "CLM-SYN-004",
+                  "source_path": "data/sample-claim/repair-estimate.txt",
+                  "document_id": "CLM-SYN-004-DOC-001",
+                  "is_synthetic": true,
+                  "document_type": "repair_estimate"
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY",
+              "SOURCE"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence -[SOURCE]-> Document",
+            "verified": true
+          },
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-pdf-estimate-date",
+            "path_type": "repair_estimate",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 0.99,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+                  "source_type": "pdf",
+                  "evidence_id": "ev-pdf-estimate-date"
+                }
+              },
+              {
+                "label": "Document",
+                "properties": {
+                  "file_hash": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                  "claim_id": "CLM-SYN-004",
+                  "source_path": "data/sample-claim/repair-estimate.txt",
+                  "document_id": "CLM-SYN-004-DOC-001",
+                  "is_synthetic": true,
+                  "document_type": "repair_estimate"
+                }
+              },
+              {
+                "label": "RepairEstimate",
+                "properties": {
+                  "date": "2026-11-18",
+                  "estimate_id": "CLM-SYN-004-EST-001",
+                  "claim_id": "CLM-SYN-004",
+                  "amount_eur": 1850.0
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY",
+              "SOURCE",
+              "CONTAINS"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence -[SOURCE]-> Document -[CONTAINS]-> RepairEstimate",
+            "verified": true
+          }
+        ],
+        "details": {
+          "claim_id": "CLM-SYN-004",
+          "rule_id": "R01",
+          "rule_name": "Temporal inconsistency",
+          "status": "triggered",
+          "incident_date": "2026-11-28",
+          "estimate_date": "2026-11-18",
+          "days_before_incident": 10,
+          "evidence_ids": [
+            "ev-form-incident-date",
+            "ev-pdf-estimate-date"
+          ],
+          "source_refs": [
+            "data/synthetic-dataset/claims.json#/3/incident/date",
+            "data/sample-claim/repair-estimate.txt#Date du devis"
+          ],
+          "explanation": "The repair estimate predates the declared incident by 10 day(s). Estimate date: 2026-11-18. Incident date: 2026-11-28.",
+          "document_ids": [
+            "CLM-SYN-004-DOC-001"
+          ],
+          "evidence_provenance": [
+            {
+              "claim_id": "CLM-SYN-004",
+              "evidence_id": "ev-form-incident-date",
+              "source_type": "form",
+              "source_ref": "data/synthetic-dataset/claims.json#/3/incident/date",
+              "confidence": 1.0,
+              "is_mock": true,
+              "documents": []
+            },
+            {
+              "claim_id": "CLM-SYN-004",
+              "evidence_id": "ev-pdf-estimate-date",
+              "source_type": "pdf",
+              "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis",
+              "confidence": 0.99,
+              "is_mock": true,
+              "documents": [
+                {
+                  "document_id": "CLM-SYN-004-DOC-001",
+                  "document_type": "repair_estimate",
+                  "source_path": "data/sample-claim/repair-estimate.txt",
+                  "file_hash": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                  "is_mock": true
+                }
+              ]
+            }
+          ],
+          "provenance_verified": true,
+          "is_mock": true
+        },
+        "is_mock": true
+      },
+      {
+        "claim_id": "CLM-SYN-004",
+        "rule_id": "R02",
+        "rule_name": "Financial inconsistency",
+        "status": "triggered",
+        "weight": 0.25,
+        "raw_contribution": 0.25,
+        "contribution": 0.2,
+        "explanation": "Declared amount: EUR 3,100.00. Documented estimate: EUR 1,850.00. Absolute difference: EUR 1,250.00. Relative difference: 67.57%.",
+        "evidence_ids": [
+          "ev-form-declared-amount",
+          "ev-pdf-estimate-amount"
+        ],
+        "source_refs": [
+          "data/synthetic-dataset/claims.json#/3/estimated_amount_eur",
+          "data/sample-claim/repair-estimate.txt#Montant total TTC"
+        ],
+        "document_ids": [
+          "CLM-SYN-004-DOC-001"
+        ],
+        "graph_paths": [
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-form-declared-amount",
+            "path_type": "evidence",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 1.0,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/synthetic-dataset/claims.json#/3/estimated_amount_eur",
+                  "source_type": "form",
+                  "evidence_id": "ev-form-declared-amount"
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence",
+            "verified": true
+          },
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-pdf-estimate-amount",
+            "path_type": "evidence",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 0.99,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                  "source_type": "pdf",
+                  "evidence_id": "ev-pdf-estimate-amount"
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence",
+            "verified": true
+          },
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-pdf-estimate-amount",
+            "path_type": "document",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 0.99,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                  "source_type": "pdf",
+                  "evidence_id": "ev-pdf-estimate-amount"
+                }
+              },
+              {
+                "label": "Document",
+                "properties": {
+                  "file_hash": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                  "claim_id": "CLM-SYN-004",
+                  "source_path": "data/sample-claim/repair-estimate.txt",
+                  "document_id": "CLM-SYN-004-DOC-001",
+                  "is_synthetic": true,
+                  "document_type": "repair_estimate"
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY",
+              "SOURCE"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence -[SOURCE]-> Document",
+            "verified": true
+          },
+          {
+            "claim_id": "CLM-SYN-004",
+            "evidence_id": "ev-pdf-estimate-amount",
+            "path_type": "repair_estimate",
+            "nodes": [
+              {
+                "label": "Claim",
+                "properties": {
+                  "domain": "auto",
+                  "claim_id": "CLM-SYN-004",
+                  "estimated_amount_eur": 3100.0,
+                  "is_synthetic": true
+                }
+              },
+              {
+                "label": "Evidence",
+                "properties": {
+                  "confidence": 0.99,
+                  "claim_id": "CLM-SYN-004",
+                  "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+                  "source_type": "pdf",
+                  "evidence_id": "ev-pdf-estimate-amount"
+                }
+              },
+              {
+                "label": "Document",
+                "properties": {
+                  "file_hash": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                  "claim_id": "CLM-SYN-004",
+                  "source_path": "data/sample-claim/repair-estimate.txt",
+                  "document_id": "CLM-SYN-004-DOC-001",
+                  "is_synthetic": true,
+                  "document_type": "repair_estimate"
+                }
+              },
+              {
+                "label": "RepairEstimate",
+                "properties": {
+                  "date": "2026-11-18",
+                  "estimate_id": "CLM-SYN-004-EST-001",
+                  "claim_id": "CLM-SYN-004",
+                  "amount_eur": 1850.0
+                }
+              }
+            ],
+            "relationships": [
+              "SUPPORTED_BY",
+              "SOURCE",
+              "CONTAINS"
+            ],
+            "readable_path": "Claim -[SUPPORTED_BY]-> Evidence -[SOURCE]-> Document -[CONTAINS]-> RepairEstimate",
+            "verified": true
+          }
+        ],
+        "details": {
+          "claim_id": "CLM-SYN-004",
+          "rule_id": "R02",
+          "rule_name": "Financial inconsistency",
+          "status": "triggered",
+          "declared_amount": 3100.0,
+          "estimate_amount": 1850.0,
+          "absolute_gap": 1250.0,
+          "relative_gap_pct": 67.57,
+          "evidence_ids": [
+            "ev-form-declared-amount",
+            "ev-pdf-estimate-amount"
+          ],
+          "source_refs": [
+            "data/synthetic-dataset/claims.json#/3/estimated_amount_eur",
+            "data/sample-claim/repair-estimate.txt#Montant total TTC"
+          ],
+          "explanation": "Declared amount: EUR 3,100.00. Documented estimate: EUR 1,850.00. Absolute difference: EUR 1,250.00. Relative difference: 67.57%.",
+          "document_ids": [
+            "CLM-SYN-004-DOC-001"
+          ],
+          "evidence_provenance": [
+            {
+              "claim_id": "CLM-SYN-004",
+              "evidence_id": "ev-form-declared-amount",
+              "source_type": "form",
+              "source_ref": "data/synthetic-dataset/claims.json#/3/estimated_amount_eur",
+              "confidence": 1.0,
+              "is_mock": true,
+              "documents": []
+            },
+            {
+              "claim_id": "CLM-SYN-004",
+              "evidence_id": "ev-pdf-estimate-amount",
+              "source_type": "pdf",
+              "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC",
+              "confidence": 0.99,
+              "is_mock": true,
+              "documents": [
+                {
+                  "document_id": "CLM-SYN-004-DOC-001",
+                  "document_type": "repair_estimate",
+                  "source_path": "data/sample-claim/repair-estimate.txt",
+                  "file_hash": "92a028d4da969c13fe7f24b2880703983c80af3da35ef5ca4f0f78f84ccfa191",
+                  "is_mock": true
+                }
+              ]
+            }
+          ],
+          "provenance_verified": true,
+          "is_mock": true
+        },
+        "is_mock": true
+      },
+      {
+        "claim_id": "CLM-SYN-004",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "weight": 0.25,
+        "raw_contribution": 0.0,
+        "contribution": 0.0,
+        "explanation": "Missing or ambiguous structured damage declaration.",
+        "evidence_ids": [],
+        "source_refs": [],
+        "document_ids": [],
+        "graph_paths": [],
+        "details": {
+          "claim_id": "CLM-SYN-004",
+          "rule_id": "R03",
+          "rule_name": "Visual inconsistency",
+          "status": "unknown",
+          "explanation": "Missing or ambiguous structured damage declaration.",
+          "evidence_ids": [],
+          "source_refs": [],
+          "document_ids": [],
+          "evidence_provenance": [],
+          "provenance_verified": false,
+          "is_mock": false
+        },
+        "is_mock": false
+      },
+      {
+        "claim_id": "CLM-SYN-004",
+        "rule_id": "R04",
+        "rule_name": "Document contradiction",
+        "status": "unknown",
+        "weight": 0.2,
+        "raw_contribution": 0.0,
+        "contribution": 0.0,
+        "explanation": "Insufficient reliable document evidence.",
+        "evidence_ids": [],
+        "source_refs": [],
+        "document_ids": [],
+        "graph_paths": [],
+        "details": {
+          "claim_id": "CLM-SYN-004",
+          "rule_id": "R04",
+          "rule_name": "Document contradiction",
+          "status": "unknown",
+          "explanation": "Insufficient reliable document evidence.",
+          "evidence_ids": [],
+          "source_refs": [],
+          "document_ids": [],
+          "evidence_provenance": [],
+          "provenance_verified": false,
+          "is_mock": false
+        },
+        "is_mock": false
+      }
+    ],
+    "triggered_rules": [
+      "R01",
+      "R02"
+    ],
+    "unknown_rules": [
+      "R03",
+      "R04"
+    ],
+    "signals": [
+      "R01: The repair estimate predates the declared incident by 10 day(s). Estimate date: 2026-11-18. Incident date: 2026-11-28.",
+      "R02: Declared amount: EUR 3,100.00. Documented estimate: EUR 1,850.00. Absolute difference: EUR 1,250.00. Relative difference: 67.57%."
+    ],
+    "evidence_ids": [
+      "ev-form-incident-date",
+      "ev-pdf-estimate-date",
+      "ev-form-declared-amount",
+      "ev-pdf-estimate-amount"
+    ],
+    "source_refs": [
+      "data/synthetic-dataset/claims.json#/3/incident/date",
+      "data/sample-claim/repair-estimate.txt#Date du devis",
+      "data/synthetic-dataset/claims.json#/3/estimated_amount_eur",
+      "data/sample-claim/repair-estimate.txt#Montant total TTC"
+    ],
+    "adjustments": [
+      {
+        "adjustment_id": "CORR-R01-R02",
+        "rule_ids": [
+          "R01",
+          "R02"
+        ],
+        "adjusted_rule": "R02",
+        "shared_document_ids": [
+          "CLM-SYN-004-DOC-001"
+        ],
+        "discount": 0.2,
+        "original_contribution": 0.25,
+        "adjusted_contribution": 0.2,
+        "reduction": 0.05,
+        "explanation": "R01 and R02 rely on the same repair document. The financial rule contribution was reduced to limit correlated risk accumulation."
+      }
+    ],
+    "review_recommended": true,
+    "review_reasons": [
+      "Risk score 0.50 reached the review threshold 0.50.",
+      "Incomplete assessment. Unknown rules: R03, R04",
+      "Potential material inconsistencies detected: R01, R02"
+    ],
+    "is_mock": true
+  },
+  "decision": {
+    "claim_id": "CLM-SYN-004",
+    "coverage_decision": "not_covered",
+    "coverage_candidate": "not_covered",
+    "route": "fraud_review",
+    "fraud_score": 0.5,
+    "fraud_risk": "high",
+    "assessment_coverage": 0.55,
+    "clause_ids": [
+      "C-02",
+      "C-04"
+    ],
+    "evidence_ids": [
+      "ev-contract-c-02",
+      "ev-contract-c-04",
+      "ev-contract-policy",
+      "ev-form-declared-amount",
+      "ev-form-incident-date",
+      "ev-form-incident-type",
+      "ev-pdf-estimate-amount",
+      "ev-pdf-estimate-date"
+    ],
+    "citations": [
+      {
+        "evidence_id": "ev-contract-c-02",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-02"
+      },
+      {
+        "evidence_id": "ev-contract-c-04",
+        "source_ref": "data/synthetic-dataset/contracts/auto-policy-synthetic.md#C-04"
+      },
+      {
+        "evidence_id": "ev-contract-policy",
+        "source_ref": "data/synthetic-dataset/policies.json#POL-SYN-AUTO-004"
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/estimated_amount_eur"
+      },
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/incident/date"
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_ref": "data/synthetic-dataset/claims.json#/3/incident/type"
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-amount",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Montant total TTC"
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-date",
+        "source_ref": "data/sample-claim/repair-estimate.txt#Date du devis"
+      }
+    ],
+    "eligible_amount_eur": null,
+    "deductible_eur": null,
+    "proposed_payment_eur": null,
+    "approved_payment_eur": null,
+    "explanation": "Mechanical failure without insured collision is excluded from collision damage coverage. Material contradictions require fraud review. Fraud signals are not proof of fraud.",
+    "review_required": true
+  },
+  "evaluation": {
+    "coverage": true,
+    "routing": false,
+    "fraud_risk": false,
+    "required_clauses": true
+  },
+  "processing_time_seconds": 0.0689
+}

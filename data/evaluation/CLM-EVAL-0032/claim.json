@@ -1,0 +1,20 @@
+{
+  "claim_id": "CLM-EVAL-0032",
+  "policy_id": "POL-SYN-AUTO-002",
+  "domain": "auto",
+  "incident": {
+    "date": "2026-09-29",
+    "type": "collision",
+    "description": "Collision with a stationary vehicle."
+  },
+  "estimated_amount_eur": 7450.0,
+  "declared_damage_types": [
+    "broken_glass"
+  ],
+  "declaration_exhaustive": true,
+  "attachments": [
+    "report.pdf",
+    "estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+}

@@ -1,0 +1,812 @@
+[
+    {
+        "filename": "doc-accident_report-001-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.034394
+    },
+    {
+        "filename": "doc-accident_report-002-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.008416
+    },
+    {
+        "filename": "doc-accident_report-003-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.008971
+    },
+    {
+        "filename": "doc-accident_report-004-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007412
+    },
+    {
+        "filename": "doc-accident_report-005-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007662
+    },
+    {
+        "filename": "doc-accident_report-006-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007443
+    },
+    {
+        "filename": "doc-accident_report-007-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006859
+    },
+    {
+        "filename": "doc-accident_report-008-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007468
+    },
+    {
+        "filename": "doc-accident_report-009-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007093
+    },
+    {
+        "filename": "doc-accident_report-010-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007016
+    },
+    {
+        "filename": "doc-accident_statement-001-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.00696
+    },
+    {
+        "filename": "doc-accident_statement-002-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007147
+    },
+    {
+        "filename": "doc-accident_statement-003-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006437
+    },
+    {
+        "filename": "doc-accident_statement-004-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007129
+    },
+    {
+        "filename": "doc-accident_statement-005-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006331
+    },
+    {
+        "filename": "doc-accident_statement-006-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006824
+    },
+    {
+        "filename": "doc-accident_statement-007-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006654
+    },
+    {
+        "filename": "doc-accident_statement-008-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006289
+    },
+    {
+        "filename": "doc-accident_statement-009-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.01146
+    },
+    {
+        "filename": "doc-accident_statement-010-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007708
+    },
+    {
+        "filename": "doc-insurance_policy-001-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006781
+    },
+    {
+        "filename": "doc-insurance_policy-002-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007081
+    },
+    {
+        "filename": "doc-insurance_policy-003-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006455
+    },
+    {
+        "filename": "doc-insurance_policy-004-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006381
+    },
+    {
+        "filename": "doc-insurance_policy-005-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006609
+    },
+    {
+        "filename": "doc-repair_estimate-001-contradictory.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006499
+    },
+    {
+        "filename": "doc-repair_estimate-001-incomplete.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007299
+    },
+    {
+        "filename": "doc-repair_estimate-001-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006531
+    },
+    {
+        "filename": "doc-repair_estimate-002-contradictory.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.011564
+    },
+    {
+        "filename": "doc-repair_estimate-002-incomplete.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007304
+    },
+    {
+        "filename": "doc-repair_estimate-002-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006243
+    },
+    {
+        "filename": "doc-repair_estimate-003-contradictory.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006702
+    },
+    {
+        "filename": "doc-repair_estimate-003-incomplete.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006024
+    },
+    {
+        "filename": "doc-repair_estimate-003-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006519
+    },
+    {
+        "filename": "doc-repair_estimate-004-contradictory.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.011369
+    },
+    {
+        "filename": "doc-repair_estimate-004-incomplete.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007418
+    },
+    {
+        "filename": "doc-repair_estimate-004-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.005886
+    },
+    {
+        "filename": "doc-repair_estimate-005-contradictory.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.009844
+    },
+    {
+        "filename": "doc-repair_estimate-005-incomplete.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007448
+    },
+    {
+        "filename": "doc-repair_estimate-005-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.007428
+    },
+    {
+        "filename": "doc-repair_estimate-006-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.00608
+    },
+    {
+        "filename": "doc-repair_estimate-007-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006323
+    },
+    {
+        "filename": "doc-repair_estimate-008-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006237
+    },
+    {
+        "filename": "doc-repair_estimate-009-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006181
+    },
+    {
+        "filename": "doc-repair_estimate-010-normal.pdf",
+        "expected_format": "digital",
+        "predicted_format": "digital",
+        "correct": true,
+        "status": "success",
+        "ocr_required": false,
+        "processing_time_seconds": 0.006208
+    },
+    {
+        "filename": "doc-accident_report-001-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004998
+    },
+    {
+        "filename": "doc-accident_report-002-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004513
+    },
+    {
+        "filename": "doc-accident_report-003-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003575
+    },
+    {
+        "filename": "doc-accident_report-004-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003394
+    },
+    {
+        "filename": "doc-accident_report-005-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003419
+    },
+    {
+        "filename": "doc-accident_report-006-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003429
+    },
+    {
+        "filename": "doc-accident_report-007-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003605
+    },
+    {
+        "filename": "doc-accident_report-008-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004143
+    },
+    {
+        "filename": "doc-accident_report-009-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003643
+    },
+    {
+        "filename": "doc-accident_report-010-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004472
+    },
+    {
+        "filename": "doc-accident_statement-001-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003903
+    },
+    {
+        "filename": "doc-accident_statement-002-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004438
+    },
+    {
+        "filename": "doc-accident_statement-003-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003895
+    },
+    {
+        "filename": "doc-accident_statement-004-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004157
+    },
+    {
+        "filename": "doc-accident_statement-005-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003977
+    },
+    {
+        "filename": "doc-accident_statement-006-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003665
+    },
+    {
+        "filename": "doc-accident_statement-007-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003556
+    },
+    {
+        "filename": "doc-accident_statement-008-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003181
+    },
+    {
+        "filename": "doc-accident_statement-009-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003408
+    },
+    {
+        "filename": "doc-accident_statement-010-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003344
+    },
+    {
+        "filename": "doc-insurance_policy-001-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003092
+    },
+    {
+        "filename": "doc-insurance_policy-002-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003322
+    },
+    {
+        "filename": "doc-insurance_policy-003-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003073
+    },
+    {
+        "filename": "doc-insurance_policy-004-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.00322
+    },
+    {
+        "filename": "doc-insurance_policy-005-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.002857
+    },
+    {
+        "filename": "doc-repair_estimate-001-contradictory-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.002908
+    },
+    {
+        "filename": "doc-repair_estimate-001-incomplete-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.002908
+    },
+    {
+        "filename": "doc-repair_estimate-001-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003598
+    },
+    {
+        "filename": "doc-repair_estimate-002-contradictory-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004572
+    },
+    {
+        "filename": "doc-repair_estimate-002-incomplete-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003503
+    },
+    {
+        "filename": "doc-repair_estimate-002-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003686
+    },
+    {
+        "filename": "doc-repair_estimate-003-contradictory-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003629
+    },
+    {
+        "filename": "doc-repair_estimate-003-incomplete-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003642
+    },
+    {
+        "filename": "doc-repair_estimate-003-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003413
+    },
+    {
+        "filename": "doc-repair_estimate-004-contradictory-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003675
+    },
+    {
+        "filename": "doc-repair_estimate-004-incomplete-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003301
+    },
+    {
+        "filename": "doc-repair_estimate-004-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003356
+    },
+    {
+        "filename": "doc-repair_estimate-005-contradictory-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003176
+    },
+    {
+        "filename": "doc-repair_estimate-005-incomplete-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003454
+    },
+    {
+        "filename": "doc-repair_estimate-005-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003278
+    },
+    {
+        "filename": "doc-repair_estimate-006-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.003203
+    },
+    {
+        "filename": "doc-repair_estimate-007-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004891
+    },
+    {
+        "filename": "doc-repair_estimate-008-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.006184
+    },
+    {
+        "filename": "doc-repair_estimate-009-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.005088
+    },
+    {
+        "filename": "doc-repair_estimate-010-normal-scanned.pdf",
+        "expected_format": "scanned",
+        "predicted_format": "scanned",
+        "correct": true,
+        "status": "ocr_required",
+        "ocr_required": true,
+        "processing_time_seconds": 0.004799
+    }
+]
