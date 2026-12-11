@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-EVAL-0031",
+  "policy_id": "POL-SYN-AUTO-004",
+  "domain": "auto",
+  "incident": {
+    "date": "2026-10-13",
+    "type": "mechanical_failure",
+    "description": "Engine failure without a collision."
+  },
+  "estimated_amount_eur": 2700.0,
+  "declared_damage_types": [
+    "paint_scratch"
+  ],
+  "declaration_exhaustive": true,
+  "attachments": [
+    "report.pdf",
+    "statement.pdf",
+    "estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+}

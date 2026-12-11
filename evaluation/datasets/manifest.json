@@ -1,0 +1,660 @@
+{
+  "dataset_version": "1.0",
+  "seed": 42,
+  "total_claims": 60,
+  "claims": [
+    {
+      "claim_id": "CLM-EVAL-0001",
+      "source_ref": "data/evaluation/CLM-EVAL-0001/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "0997f7b2cb8d3cdbb64d372a6d9a5a36fca09d157a53ce46520f18783db406c6",
+        "estimate.pdf": "adbf601a48dcea21a9dfa56958750a2c59009410d6f143a41cac5bc70898a677",
+        "report.pdf": "0cb4ddf4a17710bfb5f4a9433519bf223422802341cf8187c53fb12b9b5dc7ca",
+        "statement.pdf": "c38967579257ad0aec966d4252427b37523336452ac6e2caa5000ded900f2cf4"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0002",
+      "source_ref": "data/evaluation/CLM-EVAL-0002/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "bf5b0639fde6e70a1a293f44fe33ea47cf66323385e93b20f467b64b15277eb8",
+        "report.pdf": "ff0fae97f10bfc0f48ff296f75ae16ba1672e2874b1b6e87d0ad1efc08897a24",
+        "statement.pdf": "1e64706f0cb6dcb532e133d2d8fe166de1ee23a7dcd973908d7eb8516b6bcdbf"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0003",
+      "source_ref": "data/evaluation/CLM-EVAL-0003/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "76ebb5d48ee85d7f13c5d4db2dc5ed05ffcc8bb02364d616ac5fb4325e0fdfe4",
+        "estimate.pdf": "1821583c4350a791522df758c2ebc4d75dd1d26be6df4e48d195c049fae6e6ab",
+        "report.pdf": "a22a6749e6ccafff1268f9f00aa3019707ea06afe5ed1f60ab639b830af8c4d9",
+        "statement.pdf": "e7d5cb6efdb2e961c5689a6ab958cb8fc049034bcc793583c972f3810a4014b8"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0004",
+      "source_ref": "data/evaluation/CLM-EVAL-0004/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "4bd3243a97479a520e2d6c57cc83a54810daf9b3cf590a468e0eb07f8f426d80",
+        "estimate.pdf": "38831f843b4709ce93c36c23d16966f19e07950d648e89701bf244169065ce01",
+        "report.pdf": "7efacd6bfe5ab4abf6b180bd44428240bbdd3bab62222f3a8150e97c0668171f",
+        "statement.pdf": "3c164f28f1673df261d9caed65d1eea76face5250f713d34dd0c9ffa641a5a2e"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0005",
+      "source_ref": "data/evaluation/CLM-EVAL-0005/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "6b2c384a9a35175597f4f4e984b9b63157951e9a947e22508b014ca0dec9f847",
+        "estimate.pdf": "76a51064bef6103823515465794f6bfa9ee113d39d16b1985958041eabd276f6",
+        "report.pdf": "a1714b46ded6bdd6686b42f269e549a3f4ec07da86502a53f1da7391ffa6395d",
+        "statement.pdf": "9f54d93fca97ab29c2f04c66f47b466e7b153e4894f36d8a98aa2dfcfda123c6"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0006",
+      "source_ref": "data/evaluation/CLM-EVAL-0006/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "475e1cd372332917fff9e96f67b5d7c8c40bce500cde7ce49219e06c976be068",
+        "report.pdf": "33a06df1365fca427082f9b2ef17e511d5f1a44eb7cbe0d3faa852273a8aa689",
+        "statement.pdf": "8d316d08e2580af9961d4db327ccf553ad1ebcd5b657f30d38f46e0da337cf74"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0007",
+      "source_ref": "data/evaluation/CLM-EVAL-0007/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "a2164278fd6559ff518b91ea387cb5f9849821313ff3ec899084f34762245a33",
+        "estimate.pdf": "e469bd2a9b3035368b6dd6692c9809e9760ad5c9b212ae451b096204c3d77565",
+        "report.pdf": "1de18dfd0aea294493562234d0f3356615f8c13424c58460a7c5af1ebe410dfa",
+        "statement.pdf": "e641af91b8fd6aa217a5a15aadfe233ca268026cdbc759f358ab9a518c783a3e"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0008",
+      "source_ref": "data/evaluation/CLM-EVAL-0008/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "f89ceb706b75b9978bd1bab6cd32b7770f879b174bbec650938a4f7b1f61ba68",
+        "estimate.pdf": "71a07a79dc59976bb61d2e8b57adbe676df6e3905b997b872ea38a785a8bd97e",
+        "report.pdf": "dd120ed4787204800957d7d34c19574ea5fe7824a05df14d26a2ea29a9dcd403",
+        "statement.pdf": "aa61940900f2398799a8a34de7e89ef34b24b580b42a1b14d52150ff129f2a17"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0009",
+      "source_ref": "data/evaluation/CLM-EVAL-0009/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "59569c5013c69ec7cb4acec0354790aa5a5a738ebbe92c64fc519ff04d299477",
+        "estimate.pdf": "56f6f0a7a51d1ec9aa30ee7ec8837e3a05c024398182005da4744ab3bbe70bb9",
+        "report.pdf": "084434a09f9a0604bd30503fa1e8f623c3173759fb0af915503850bc7f90863a",
+        "statement.pdf": "1f1c799ab80f53b58d059a341b2fb3cfc80e72f7e6441c32554e36e609c8068f"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0010",
+      "source_ref": "data/evaluation/CLM-EVAL-0010/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "85f6694bb4d6012c65b2738a96d2d2138068847f2345a4b618c0998a0229a10d",
+        "estimate.pdf": "d7b9f0287557a04f695228bed6783adb8be501e33111452bcf2ba929f92281db",
+        "report.pdf": "60cb06cf10cb27cd6c3465341f639c2ae4487e08b9aed0914fb4b96b39d8efb9",
+        "statement.pdf": "817674ed216773b1118247a23ed68eb1d0d1616eb3676fd0bf5eaff34cb58189"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0011",
+      "source_ref": "data/evaluation/CLM-EVAL-0011/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "13304c2a89563bfef6d98171ad4a60f4ff739796418ef977ad019e33457f4a6a",
+        "estimate.pdf": "a0df150ffc27f517621619384b116e5b12aa93f99de78651c7bced3901e2c99d",
+        "report.pdf": "0547efca9d019f6299f7293d153e84aea7cc95fdb6d1863bfdd07a865d4a14d5",
+        "statement.pdf": "5d03ad89fcff1f2f0f19452a0270304776b7e305562127f136db67b5cf1cdefc"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0012",
+      "source_ref": "data/evaluation/CLM-EVAL-0012/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "535d1f7ef59a1c1d92db1dd1f9251f75659d25155e73aeb4b38fb33082b3a133",
+        "estimate.pdf": "aa0f9d710e217414332bf21858364fb7543a56387849a5c4072b0aaf68f67692",
+        "report.pdf": "e9ff2d79484da7dd4363f09d6b8d7029383bc45d8a0a4da87568732be0ed2b37",
+        "statement.pdf": "efe1171aafda2b880a761b06113a976d26faeccf5f9c0ed4249d6243c16c70c7"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0013",
+      "source_ref": "data/evaluation/CLM-EVAL-0013/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "f6bdcdcdce952291e8442413b11f2cdc5612d376985414d21e320f3eae9bebe6",
+        "estimate.pdf": "13cf3a3ea4996635e8551b14a6defd318a0d75bf619b54001a95deb299a67605",
+        "report.pdf": "e00a474016b90a50dbc44271f9f8dcd9c1ec4317ec092abc171eaf21d4ecc6d5",
+        "statement.pdf": "83684ffadabf0affd316240b4e7d12dc1e1b39b7f12f7fc37f4b39076437e545"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0014",
+      "source_ref": "data/evaluation/CLM-EVAL-0014/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "d4034479d704205188e82423e4a10bd4d99a4338883c4f8dcdb3e80ae1eacc5d",
+        "estimate.pdf": "fb45de8b43a98165bebee728207827bda5c77fe9ad182ecb78420066c574bcef",
+        "report.pdf": "7a7f39793e993fd6bfaded290049500c4265cd4a50eea16c4d71c7beec380330",
+        "statement.pdf": "78b149730e5997a97bed6e63813c723bd7e7a3c0b771ea658267afad65f5ec46"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0015",
+      "source_ref": "data/evaluation/CLM-EVAL-0015/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "cd62a5d88b28ecf7d29a8c6aaa0c2b51a6f15a0f84a2121d1ca3b85a0801a0ca",
+        "estimate.pdf": "51dfbf806872a14e4dd9de02f48ba8bea33cd4eccca1175b6bf2fe0a8832b464",
+        "report.pdf": "a611cdcdc7606ccd404dc17cc6dec36586bb244134e717ba26063ace96e4201d",
+        "statement.pdf": "ac0a41e601d1180811c41d0712382fb20fbc89b494f3d4db07173cb76b8bfef1"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0016",
+      "source_ref": "data/evaluation/CLM-EVAL-0016/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "c1b23c6d474832c3cde668b242a591d0166fcdd96c0a8196451898dec91cd20a",
+        "estimate.pdf": "bcaac1a85c827a7a559998db1bf41bd7b0174151f46aa64ca6fe784576423d5a",
+        "report.pdf": "f4cbf569ddff1c194258beb9ef43c7ba9cd00787de6e80f31b4d0c5c06b63891",
+        "statement.pdf": "ed308c608baf31affbc163d3f70570a12ae80ce6ff7163cbbae9b0e74acba117"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0017",
+      "source_ref": "data/evaluation/CLM-EVAL-0017/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "7a490cf14a231402dbaf27443c3c6492392fb8749c32db8710a42ac6a002b365",
+        "estimate.pdf": "4edaebb03e8fa4073b8bfc73e75c80dd271f426ad6a7643e7415b044ca1755f9",
+        "report.pdf": "f090bbd26c147857968c93ec45204e173c9d4a7a9c41498d8432645d7a2d0041",
+        "statement.pdf": "d240e4a77d56a63cf2d3b282442ac5b158b8401bbd5d09a995914b5552273433"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0018",
+      "source_ref": "data/evaluation/CLM-EVAL-0018/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "3cc23a12353600d95ad32be03fb88264854a29b0642ec3633006e239752e1133",
+        "estimate.pdf": "9034736d1133b98cc45db38489bcbfda88f330850df2c25ddd9274506fff6ff6",
+        "report.pdf": "fbd314ce0a2b59868e855c3f42e476dcfd9e6520adcc4f13a1d894977e227618",
+        "statement.pdf": "7c10353aded068257bc7b162f2ca56f156320abb2450d401177204bc6d90399b"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0019",
+      "source_ref": "data/evaluation/CLM-EVAL-0019/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "c09e6ae02d14c615a3fe700715f97ed3d04f4e8f745ac61cb3abddbe1f33f9ba",
+        "estimate.pdf": "66e0f4ab7403c178d5adfaac06f0ea75e08a69c47943256ab44c4cdc99521d78",
+        "report.pdf": "93fd84fb4076b9c6e64358d42926a81f9cf5687e674a27c1f745969557e6ccf4",
+        "statement.pdf": "327edd5dd2b5716735bddf92507cc1001fe06ba735a82a0c346ca284935fed54"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0020",
+      "source_ref": "data/evaluation/CLM-EVAL-0020/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "27f9035aceba2d6eefaa0b03bf4359be4518b3bb397f7411fa428476dc517ff9",
+        "estimate.pdf": "d67bdcc0364a39e2dc8d0fd0eb7f1f8ece5d7663bb7437ad057bd8adb175d4ea",
+        "report.pdf": "6d8d6366dfacc1efcfd0c6959e7fa67c7adae46e5496a57ba11933e27640d55c",
+        "statement.pdf": "32f5ced102fcbd2ed200bdfb52923263e7033e1b9c1d45bda68f12d94618ceb5"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0021",
+      "source_ref": "data/evaluation/CLM-EVAL-0021/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "ad259ef86e7b8644f4bae9db4336569a62c41492b4a046aef48c8c7a5f73638d",
+        "report.pdf": "d09946fe6fc4bdbd8c201557d1486185aa8cf3bbd1c4867c3e21aedaa0ee5dec",
+        "statement.pdf": "9287a3812f194df5a2547e1aa2492d4bdbcaf212e2801c155a1331fec80d634b"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0022",
+      "source_ref": "data/evaluation/CLM-EVAL-0022/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "10f91fd233a9d4087cdc80a278c92562e5796c2bd963bf25379fffe95dbf18ff",
+        "estimate.pdf": "04d1dc9d3195fb7baf112ec486226d5de8740d8e75206230d60611a505b5d18a",
+        "report.pdf": "bee49da672651759557781d94f153bc874fc47ce59144c46db782c6353bcc68b",
+        "statement.pdf": "44b4e204f277d95ca31be65be5b2034646f134360057cc4a0cdf98e4a16b6fdb"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0023",
+      "source_ref": "data/evaluation/CLM-EVAL-0023/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "a1ffadc69ee67726b0e7550f4a802be8ff3c3b33521254cb3a972019fd7f6105",
+        "estimate.pdf": "41498252019e44ea8866573cbf2fb3830af2c8d53931c22d4f8da703163f93e5",
+        "report.pdf": "51ef30fd5997e743ce95c3dc46bee4cff6d4bd384fe12b386d903b3754fc7e8b",
+        "statement.pdf": "7b8bed3a12b90747d8d9224cb61360fe7dfb7a32e731f480d92d109135865837"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0024",
+      "source_ref": "data/evaluation/CLM-EVAL-0024/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "7d3be9a15a1b217fadcf542a1daccb604723e9507f68fffdf458deb1592bf0ab",
+        "estimate.pdf": "e19c052f54a902a48b9d4a91c5cdf296b3fa5a6ab315b7ec0ea5eb64f66f7db4",
+        "report.pdf": "f00b279178abe9100587f7fc8b862b91702d93992dc62b1bd136b633ea93f9cf"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0025",
+      "source_ref": "data/evaluation/CLM-EVAL-0025/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "f76e057f877a5e4c111ce7c9155b3753e58300f1a40ea1ff2eefff7b23b0f900",
+        "estimate.pdf": "2431f133b99f18a30f299ba03f479624d1f2dec06e980a81a6ae6b7aff74fd21",
+        "report.pdf": "6a70de1ae71fcf8a5d1617659d325b18b906181d2eef1468cadcec3ad681a55f",
+        "statement.pdf": "847ba6288af88fd050b6ccc70675ee0cb89abd583d1db70ac1ee08bed4cab171"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0026",
+      "source_ref": "data/evaluation/CLM-EVAL-0026/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "546c5722c794bc8050e140ff07c8b03f891cc7738c5553158aa6a9060f7c46fb",
+        "estimate.pdf": "871abc064eab649f85c8ac42036174c3f193b73d80b8365e24aa2f1e201dc36f",
+        "report.pdf": "1d14d939999cf0947c9047bb4161e076e9c469f2c4df7eb435bfcbd1de8b5530",
+        "statement.pdf": "8dcf033f9aa7fa7bc4d5cc1c37e573528d6af8a690d1727d2c1bab520bc1cfed"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0027",
+      "source_ref": "data/evaluation/CLM-EVAL-0027/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "a2d068ec2410cc4c981d436edbd336de30ac9fe90a0673ac52a7e1e02d4d16f4",
+        "estimate.pdf": "c45c443debe14121e6d68e36bb9d3dd4b19a43c884c888250536373b6fde2597",
+        "report.pdf": "83ae1dcdc7ee92c7cdf382e99ba615e2c54fba6d37568e44f05b76bd269aac35",
+        "statement.pdf": "1eadca904011a8669193f02807629436d9c91d87c6d6793543b6212f0f1b56be"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0028",
+      "source_ref": "data/evaluation/CLM-EVAL-0028/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "6691f6b4958529b81484472579f0a9f78f02e567ad61f3d06b795b5a55c781b8",
+        "estimate.pdf": "83fae6f6be3664a8091e262c54c0c2b88a05d95808c703738438dfc086f6f349",
+        "report.pdf": "a8bb29bd276098faa59e22119e9d6d4aa2a0551167b439abc4feec9f75d39db9",
+        "statement.pdf": "bb622eab52a506960d25c86425d0f06861b134977ba408418e85109f4d13711e"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0029",
+      "source_ref": "data/evaluation/CLM-EVAL-0029/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "01b4ed52401f093bb14729a15d4662f08c268aabb2762bff285bae17b29d8cf3",
+        "estimate.pdf": "d21604453746954dee64ab734b419a0ac7414f2a0daadcb007c75de21cb14616",
+        "report.pdf": "a23ec2b8a18b94897c4b96d4ea3e9c796bbc7a8e548739c0b48f2433c29812ba"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0030",
+      "source_ref": "data/evaluation/CLM-EVAL-0030/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "83de85360bec10df490cfcdd454e2ac818266701caa9332f8b58f6da32bac2dd",
+        "estimate.pdf": "fe85f35aa69133037ff2f9ea859b2d58b07adcb9a7f88a50827cf4905bd783df",
+        "report.pdf": "5d797791003b6f98ac6dec530c8c4d6f4848099e3e7ee9078efc1d8d42ea6b60",
+        "statement.pdf": "23fe3cb01ee4a605f87dab6ca8c4e0d742f942bf2efb281070094743e41d57d3"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0031",
+      "source_ref": "data/evaluation/CLM-EVAL-0031/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "5872ad8a1e5f62012d31f53563fb72535eb26fb72e2b846d857d13cbc395e6ad",
+        "estimate.pdf": "72e3f2ab42bef75a587cdab04b634034769afcef2399edc3b083f8d5fdb0162d",
+        "report.pdf": "0ee0a8117484820ee451788fb70f2dc88a476211ad527cbf640d93149b96a14d",
+        "statement.pdf": "a273276581db696826b70d33ba64387d2069e881f5ec9a8bd581d852a8b33bfd"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0032",
+      "source_ref": "data/evaluation/CLM-EVAL-0032/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "6f0ce688d614858d347dcaa68e1dffc500aa852f5d6801b13b5653a8d3f5250c",
+        "estimate.pdf": "e197ecb66fdb0316b4a2e211840610b17f01a50c6028f848257a1114194c1c02",
+        "report.pdf": "02da552a3e6b8f14db94fee8c5ed76ec6654a63e98d97cedaccef1d70680aff7"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0033",
+      "source_ref": "data/evaluation/CLM-EVAL-0033/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "6985544aad7c7f59370965135f2533c3af7d4ea5e81b5b8d279439b3dadf36ea",
+        "estimate.pdf": "f673918d2d8d48237d510efb906c2ae8f11ded95a5f8e55b56d3a310b9294967",
+        "report.pdf": "4b990ed84bcf655ba4327c3a1c7e4de2f4d53db106192ccdea46c2ef7d68c7b9",
+        "statement.pdf": "6cb3dc7232ebb9ce4c8ceb1a73da55cce93b7011c352b7d2a04e4c391d3bca21"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0034",
+      "source_ref": "data/evaluation/CLM-EVAL-0034/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "a501e9de4064785896ffc88bae48add05ac881ab151693d1ce74d59188a7da0c",
+        "report.pdf": "0b6c4dfbae9b2c68c7abcb229db36535dde8a61f8368b353e2310b4eafd385ec",
+        "statement.pdf": "376f4785e100404cf0e88c6227adaee796521fae2fcbbdef3fc47cff5e243ee9"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0035",
+      "source_ref": "data/evaluation/CLM-EVAL-0035/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "9a487ebd436cb9786c7d35b019048d07ed497ec014f8427b906fa762435a5a3a",
+        "estimate.pdf": "56e8ce75ae0a4e1e87e38a8291f6f2cc82fab224d841d4589cfd573f581a9699",
+        "report.pdf": "eda86ea8799e8e2240418470dc3e4623e9aae326257ef5cd9610c54a5df05dad",
+        "statement.pdf": "1c081f18693d987488f2e558a0bc0eee0eb41c4342b9dacc2de3f3a72e59af0b"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0036",
+      "source_ref": "data/evaluation/CLM-EVAL-0036/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "20b5aa5cc3222b7497518df9926783367ec055c06200a545f7b1ba441342ec35",
+        "estimate.pdf": "e430a498806c00020ae757d2133a8ee5e1ebdf66df2f81a4e2a8ecd0ae342529",
+        "report.pdf": "adf8fac410e4fd94a55ea5133051c694d3be2dfb8edc64eb1c5b17f9fdfd1231",
+        "statement.pdf": "9e4a4dee52b4a2f59c9977531cb3c968746d27d4d7c236d0bd957851953260cd"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0037",
+      "source_ref": "data/evaluation/CLM-EVAL-0037/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "e83821cf475f78591ef94a163d8717540d2894a6089a90d5548790490b2df427",
+        "estimate.pdf": "6b7aebe0cfeaffce42dac457c2081a9ac3dc81f798f7a2389eed081607cca65c",
+        "report.pdf": "69fb955c0d9ec3200b607be8e873aba05683a013901984a2e3034f383fd00263",
+        "statement.pdf": "02b0cdc63582737f2f4b20571a0f18b81d0db84cf02e4ec8d2a08c15c28df05a"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0038",
+      "source_ref": "data/evaluation/CLM-EVAL-0038/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "ab032e6f4637af8ff84d8ab75929dccdf85ea9f690f16f14aa5bcb6fa3fff129",
+        "estimate.pdf": "3caa34203ccf8c9fa85f73af6c6420b7c06c5b7b242726bb1275767e429c613a",
+        "report.pdf": "c69cf21b423f859ddc8edf9e86979f1db3e7aa8950a01928c8d76d63fe40092f",
+        "statement.pdf": "b5e84a5f9d016e59104f1c55d5d4e8da98e1884338d501985fb103b9b2149c57"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0039",
+      "source_ref": "data/evaluation/CLM-EVAL-0039/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "840ac4d3d40f6402699b92143150712f90cf31820f0efa57d27e29b10ecacdc6",
+        "estimate.pdf": "0a86bc7fc2be38187e874e9dd0f4337dc6d228723b5c0e04b049418ce3703864",
+        "report.pdf": "7402ec3d061be6a56087c4918a9505f76fd1b2f94737b7b2e09a3239c5c07d1c",
+        "statement.pdf": "e9138a252e59131ff6ccc00432fe67b19cbcf8c637710eff2bc278fb4d0d12df"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0040",
+      "source_ref": "data/evaluation/CLM-EVAL-0040/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "d8a3ed64d9cdae8bc6d50eb938111ab4f644cf67002cf2439da5df2e914ea5b1",
+        "estimate.pdf": "d8fc090e317e676fc38001ee04a7854a09c1ce768e3136221922e29251cae24f",
+        "report.pdf": "a7dae5fe639f4d240e349d86b3335a0673965aa754b4ad3741e8dd0c16cc6dcd",
+        "statement.pdf": "5ca503528fa1d9f94f1946b33b794e8141f7c1cf941729f659c820980cae987a"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0041",
+      "source_ref": "data/evaluation/CLM-EVAL-0041/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "ddc8cb9c4c5b36cc1289719f20fc426c8c9d1849aacf7f643bfa1a9d3fe07801",
+        "estimate.pdf": "a9e47b21a0e361ec118c48d192a0b2eb2cd2e28970f292275584185e12c08824",
+        "report.pdf": "1cae1f7a6e1871d2e79aa9254f5d7174439319e41a8bc53ecbd82c2e459299eb",
+        "statement.pdf": "3f4226f19e02bb466ed3f0315e30f965b9bc9b497b08eeaf81b86f1f52cb6dd0"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0042",
+      "source_ref": "data/evaluation/CLM-EVAL-0042/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "603914272ba15bb3a9fdc256595e0d8d8b3767042ac140020013c6f3cf361460",
+        "estimate.pdf": "efdaa28941ead19fcdf4fbc7140c3874163f914a6b730c9ac1db5a0fb0200ee9",
+        "report.pdf": "95fd21a8b84b8c819575fdccf8fd012cb62ef60fd683ebdc5071e41552c4a75a",
+        "statement.pdf": "f30162b764e83b31fe1544962565489908f2165eb1524bc733c980d0243dd4fb"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0043",
+      "source_ref": "data/evaluation/CLM-EVAL-0043/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "da56091f3a50dd01dae12f10024ae272644061905550ef123e6a32616051a85f",
+        "estimate.pdf": "4c678f0b9b6663556f87f5defb5a6fb07c65dd75d848d884b617ddddb469eea9",
+        "report.pdf": "cec18fa1321923fce8538d427393bd1ca30c058a7b6789b89c23d1bb4e2c013e",
+        "statement.pdf": "fe30ff23c9c32eb1af53101b802ed035943a170ff8a5e974ccae33e491b8219d"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0044",
+      "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "0dbbefdf6967947b62744c62f0645f9a69b8d7a21c267f165bd6652e0e5e669b",
+        "estimate.pdf": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+        "report.pdf": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+        "statement.pdf": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0045",
+      "source_ref": "data/evaluation/CLM-EVAL-0045/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "2aa67bccfc72f24e893b0bc555a268074d1986cc4cfc501d0eaa4e965110f645",
+        "estimate.pdf": "6216cdccc7899a54a66f654e10514afb94818af3f45069ed2bd6e48737fac449",
+        "report.pdf": "6486d98f7836371a643d633a4f619e5b6095ee928788305e16b0f0285de72f29",
+        "statement.pdf": "ed7409ea5077534becba32f9b7f70a2d65d6844313e44b70f049621b3962d14d"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0046",
+      "source_ref": "data/evaluation/CLM-EVAL-0046/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "8b1c3ae16660eb16a48f826316c995cab572e0aaf5a3ba9ac3f3b3a69eb53d01",
+        "estimate.pdf": "c2d5c70f6a3b24de70679d6a3622e306de4039387fbfc99112c5235a0f4c8ca6",
+        "report.pdf": "20267b3a527f367733cae54421146a5e622c23b80d32ea35dde9f4d2b619c112",
+        "statement.pdf": "cff3baa362f4a492eb596ab42b9110d8b515c974a605612b20b5ec48f1caf2a9"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0047",
+      "source_ref": "data/evaluation/CLM-EVAL-0047/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "b9477d2c9084839841f7cdd4c53469a17f1311a5ffd334666beae80415f838d3",
+        "estimate.pdf": "f4dee49e873f5f8d62122463dec02b5458023327a651d978b2f4b90b2c1167c4",
+        "report.pdf": "de973011cf40d4a271c0c603d184445af32975eb433d96f676429b1f0ab0601f",
+        "statement.pdf": "f6792064c020ad7dfb709084985df4ead2181bd74b7397bfa46a3ea04ecc49fa"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0048",
+      "source_ref": "data/evaluation/CLM-EVAL-0048/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "d522cccbfaad8b0fb5be58c00de304f85e7575beaed9b31ade4202d9a49e4930",
+        "estimate.pdf": "f11ed0bbaa760fea9d48c4534b15e7e4136dd73c150e8738856a68f334d8e616",
+        "report.pdf": "c5484f492097779e4b890e412c0389e18da44e2e1eb69741371f822b9796e596",
+        "statement.pdf": "094382b72809da4a2388ae24779ba482c47bce9179302dae814657a8ef8c7de1"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0049",
+      "source_ref": "data/evaluation/CLM-EVAL-0049/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "5e4654bde379869874e9bb9104395ed649f17fba47bcefbfb4f7bb20b2063095",
+        "estimate.pdf": "8ef0efdd213fe52a4a09f38e9508d308d8d9fe961f6c2f4d003ba4970a5da0ea",
+        "report.pdf": "155c5399b518e6afba3cd1b21f469ea81b4e85d155d0f261de029f82e3a6164a",
+        "statement.pdf": "9bed6135066fc16fbe4de6a184903326eaa76c7fb5ad47e02de8c58a2f845572"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0050",
+      "source_ref": "data/evaluation/CLM-EVAL-0050/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "2a64c63f0db4451489c08c2355cb62e75b07449c81dd3ab8950356fdbbf275f2",
+        "estimate.pdf": "1bde302f89d23a8e54bfc416c3d1fbb74823b10ce05592618afa680794316f24",
+        "report.pdf": "1b318e6cc7e575e358daebd623cda1323450608e233fc30730708fde5ea040d3",
+        "statement.pdf": "0cc97bef1aa5cb28efb781136c63e385b69a4b8d26202361d2238f9b6d21a1df"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0051",
+      "source_ref": "data/evaluation/CLM-EVAL-0051/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "b1275f0a4b453bc3c6d4c2971efea5f4429ac8c4e72479a0a11a3afa9be3b395",
+        "estimate.pdf": "5609560638719567df851fffd30f71457920097848f865c2dbcc670a8e3bc59f",
+        "report.pdf": "ea22d1d5e556d42e4b3df9eec6634c90d5919ddb5c6d7e2929aff8e6ff710cef",
+        "statement.pdf": "28c474064fc2ccecefe3ae536ebfb6bf0d5eec68b63080244270c1ce79a7c9f5"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0052",
+      "source_ref": "data/evaluation/CLM-EVAL-0052/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "365e4a7088f02a13d21c07764ca6b77ebd2dfc9897be67adad154f87c8bf14ad",
+        "estimate.pdf": "0a0c574523f4e34f2fba87d447614442ea3117daec465ba3f6dd49620de0f581",
+        "report.pdf": "d9e0ff7d3e4704e1be6fe7a41c5d1bc2c186eb8fd5a14d6928650c4a45168cf3",
+        "statement.pdf": "1fbd73507b26cf2bcc1f55b385ac933e373304ec5324baefffbde06a96081c26"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0053",
+      "source_ref": "data/evaluation/CLM-EVAL-0053/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "137d9d739c7e08fed79d61ff0c20f7b9f39b98415bd3874db1e01022aad09d4c",
+        "estimate.pdf": "4021ee6f5cde919e44e9d855bb01e6fc95809e1f9aaec708cedcc9e1d23ad9ec",
+        "report.pdf": "5110db86449580270d3b43bb7927c5adfec9ad0be23f688782564cd563c77372",
+        "statement.pdf": "8e2bceee1f558f5d909a9f9ebbd5057fb8a215cbd660a4c265a1aff339bd54bd"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0054",
+      "source_ref": "data/evaluation/CLM-EVAL-0054/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "095022a6c81c9ea36f3fa4d320e70a3dc2533f4f9f04623c2cf52beb21ff7085",
+        "estimate.pdf": "a9801846dd8c3f622fb6b8a9adc45de398a0eb33fcb8c8539b51d8eebb9fc7b9",
+        "report.pdf": "f5b9049d1eea0197319130b6e1d66bd41e966e0385b88fb23d18e173eb826517",
+        "statement.pdf": "f9058729ce29b3b6779b3ef8b7cccb236372b8296c48ed8e4db6bf265b4ac0d8"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0055",
+      "source_ref": "data/evaluation/CLM-EVAL-0055/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "b961ae5dd8e84ba4fc1b3a7f2ad9a2a9f06e0e8eabfbf62af6f665a16d97d495",
+        "estimate.pdf": "19abeceed52b6cce0a52e2a6935e20a04d5619079d0889e39a1593758f6b2b12",
+        "report.pdf": "d3f4cc8c144292cb5772f3b5a6ad2cafbb76a2b250f5f436a30e2436798f2972",
+        "statement.pdf": "fa4c62700945d9e78834faada5281e8360399c587a78ae320d42018f55a44f55"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0056",
+      "source_ref": "data/evaluation/CLM-EVAL-0056/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "340ecf8660fde8e30bee7273d17e2f4481a7289ccd2700a672fe737b53105ab6",
+        "estimate.pdf": "8fe7871e4b3fa2412d1bf6eb2d773793275ea2f78b64268c31e5c914a8371099",
+        "report.pdf": "843208a01a4b8eca9873fd43d10572bc747411842d35cbdae033075b97b97a43",
+        "statement.pdf": "02d866c871f80f6e51c2e53cd36f1eb8875d058b2bcbb99b2691fa6a9d6a7b1c"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0057",
+      "source_ref": "data/evaluation/CLM-EVAL-0057/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "8842e01eced721536ffa77247a5833ab67d3c0d9dc2fca9de11654dc42a64b89",
+        "estimate.pdf": "39b9ff9f339ff68cbaf8cd3ea098b0fd2d865ccc92ccc1b653bbbb96aa9bc7c8",
+        "report.pdf": "ae28ac3e86cbe859ee6bc8b744cd78b8074304788a2d0c6abf63f20d3de94316",
+        "statement.pdf": "96f3eb0011002e80066310aa28939bb6735d66a5bb0e4b8f710d0c69cd1cf056"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0058",
+      "source_ref": "data/evaluation/CLM-EVAL-0058/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "4fdcd707868f519aa14e907e5afc1e9e7204e41f22f5770dc137413cce5ac136",
+        "estimate.pdf": "b345d010fbcfd2a72f283f67ebe545f7b29aa69a5da364558cd715a7a0b3ab5e",
+        "report.pdf": "41b45482b303a1e1724bf952aa4f646b6553e1bbfeab16787c018aa5d04c0800",
+        "statement.pdf": "c918028dceb4aac1c3b9a66a1189f1c9fea597457281de71dc197a7c41d3aa97"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0059",
+      "source_ref": "data/evaluation/CLM-EVAL-0059/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "1384a42e9406c581758ddf0907c4cf74b509c8a9061cef95d94087ddaec0acb7",
+        "estimate.pdf": "800aa2b984ea622b5cca14d02991d471d365047d07ce2d55740dce45c2744b2c",
+        "report.pdf": "8086bd7a985799cd2ba894ad471fe6d523c5cd7817bbf06f67f5da7273bdd061",
+        "statement.pdf": "f2078be833d8ef17b7966745a3b60f08e2b18712674ea60f462021309a132ce5"
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0060",
+      "source_ref": "data/evaluation/CLM-EVAL-0060/claim.json",
+      "is_synthetic": true,
+      "files": {
+        "claim.json": "806ce298c7ea0b57a87b702da2b4c8661acab8f1145a24768fcec6c5f8cf03c5",
+        "estimate.pdf": "47533d1a6dc867e93177ec174f0bdd281735daef8d7873f229db7f9b04ecadac",
+        "report.pdf": "95875d75f400c881c18dbd2d863cb73e83c153d568a48a863fb1f9e9e40f3156",
+        "statement.pdf": "638c79ab0112bffd92740333e69ee73a5fb525726f584911b81aef99f5dc6a7b"
+      }
+    }
+  ]
+}

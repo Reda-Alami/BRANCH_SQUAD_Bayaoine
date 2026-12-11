@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-EVAL-0018",
+  "policy_id": "POL-SYN-AUTO-001",
+  "domain": "auto",
+  "incident": {
+    "date": "2026-11-07",
+    "type": "collision",
+    "description": "Rear impact during slow traffic."
+  },
+  "estimated_amount_eur": 7950.0,
+  "declared_damage_types": [
+    "puncture"
+  ],
+  "declaration_exhaustive": true,
+  "attachments": [
+    "report.pdf",
+    "statement.pdf",
+    "estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+}

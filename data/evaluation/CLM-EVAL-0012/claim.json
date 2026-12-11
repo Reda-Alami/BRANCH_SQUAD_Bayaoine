@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-EVAL-0012",
+  "policy_id": "POL-SYN-AUTO-001",
+  "domain": "auto",
+  "incident": {
+    "date": "2026-11-08",
+    "type": "collision",
+    "description": "Lateral impact while parking."
+  },
+  "estimated_amount_eur": 2100.0,
+  "declared_damage_types": [
+    "broken_glass"
+  ],
+  "declaration_exhaustive": true,
+  "attachments": [
+    "report.pdf",
+    "statement.pdf",
+    "estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+}

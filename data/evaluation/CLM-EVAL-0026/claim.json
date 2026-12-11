@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-EVAL-0026",
+  "policy_id": "POL-SYN-AUTO-002",
+  "domain": "auto",
+  "incident": {
+    "date": "2026-07-31",
+    "type": "collision",
+    "description": "Front collision at an intersection."
+  },
+  "estimated_amount_eur": 2300.0,
+  "declared_damage_types": [
+    "dent"
+  ],
+  "declaration_exhaustive": true,
+  "attachments": [
+    "report.pdf",
+    "statement.pdf",
+    "estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+}
