@@ -264,6 +264,15 @@ class EvidencePipeline:
 
         attachment_base = source_file.parent
         seen_paths = set()
+        seen_hashes = set()
+
+        dynamic = claim.get("claim_origin") == "user_created"
+
+        authorized_root = (
+            attachment_base
+            if dynamic
+            else (ROOT / "data").resolve()
+        )
 
         for attachment in normalized.get("attachments", []):
             path = (attachment_base / attachment["path"]).resolve()
@@ -274,7 +283,7 @@ class EvidencePipeline:
 
             seen_paths.add(path)
 
-            if not path.is_relative_to((ROOT / "data").resolve()):
+            if not path.is_relative_to(authorized_root):
                 issues.append("invalid_attachment_path")
                 continue
 
@@ -286,13 +295,34 @@ class EvidencePipeline:
                 issues.append(f"attachment_too_large:{path.name}")
                 continue
 
+            digest = hashlib.sha256(
+                path.read_bytes()
+            ).hexdigest()
+
+            if digest in seen_hashes:
+                issues.append("duplicate_attachment_content")
+                continue
+
+            seen_hashes.add(digest)
+
             suffix = path.suffix.lower()
+
+            if dynamic and suffix not in {
+                ".pdf", ".jpg", ".jpeg", ".png", ".webp"
+            }:
+                issues.append("unsupported_dynamic_attachment")
+                continue
 
             if suffix in {".pdf", ".txt"}:
 
                 original, derived, result = (
                     self.document.process(validated_claim, path)
                 )
+
+                for evidence in original + derived:
+                    evidence.setdefault("attributes", {})[
+                        "is_synthetic"
+                    ] = is_synthetic
 
                 evidences.extend(original)
                 aliases.extend(derived)
@@ -310,7 +340,14 @@ class EvidencePipeline:
                 if self.vision is None:
                     self.vision = VisionAgent()
 
-                evidences.extend(self.vision.process(path))
+                detections = self.vision.process(path)
+
+                for evidence in detections:
+                    evidence.setdefault("attributes", {})[
+                        "is_synthetic"
+                    ] = is_synthetic
+
+                evidences.extend(detections)
 
             elif suffix == ".svg":
                 issues.append(

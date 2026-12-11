@@ -25,7 +25,30 @@ class VeriClaimOrchestrator:
             allow_mock=self.demo_mode
         )
 
-    def process(self, claim):
+    def process(self, claim, source_ref=None):
+
+        dynamic = claim.get("claim_origin") == "user_created"
+
+        if dynamic:
+            expected_source = (
+                f"data/claims/{claim['claim_id']}/claim.json"
+            )
+
+            if source_ref != expected_source:
+                raise ValueError("Invalid dynamic claim source")
+
+            if self.demo_mode:
+                raise ValueError("Dynamic claims require non-mock analysis")
+
+            source_file = (ROOT / source_ref).resolve()
+            claims_root = (ROOT / "data/claims").resolve()
+
+            if not source_file.is_relative_to(claims_root):
+                raise ValueError("Invalid claim path")
+
+            if json.loads(source_file.read_text()) != claim:
+                raise ValueError("Claim source mismatch")
+
 
         with Neo4jClient() as client:
             info = client.query(
@@ -40,12 +63,16 @@ class VeriClaimOrchestrator:
         store, documents, form_result, validated_claim = (
             self.pipeline.process(
                 claim,
+                source_ref=source_ref,
                 is_synthetic=self.demo_mode,
                 return_form_result=True
             )
         )
 
-        build_graph(store)
+        build_graph(
+            store,
+            dynamic_claim=validated_claim if dynamic else None
+        )
 
         assessment = self.fraud_agent.evaluate_claim(
             claim["claim_id"]
@@ -58,9 +85,9 @@ class VeriClaimOrchestrator:
         result = {
             "claim_id": claim["claim_id"],
             "execution_mode": (
-                "synthetic_demo"
-                if self.demo_mode
-                else "production"
+                "user_created_demo" if dynamic
+                else "synthetic_demo" if self.demo_mode
+                else "non_mock_analysis"
             ),
             "evidence_store": store,
             "document_results": documents,

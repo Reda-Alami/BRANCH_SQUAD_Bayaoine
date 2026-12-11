@@ -6,6 +6,11 @@ from jsonschema import Draft202012Validator
 
 from src.graph.neo4j_client import Neo4jClient
 
+from src.graph.dynamic_claim import (
+    prepare_dynamic_claim,
+    create_dynamic_entities
+)
+
 from src.graph.document_integrity import (
     prepare_document_hashes,
     synchronize_document_hashes
@@ -407,11 +412,18 @@ def synchronize_evidence_links(
         "evidence_ids": evidence_ids
     })
 
-def build_graph(evidence_store: dict) -> None:
+def build_graph(
+    evidence_store: dict,
+    dynamic_claim=None
+) -> None:
     """Build a claim and its evidence graph in Neo4j."""
 
     # Validate input before database operations
     validate_evidence_store(evidence_store)
+
+    dynamic_data = prepare_dynamic_claim(
+        evidence_store, dynamic_claim
+    )
 
     business_facts = prepare_business_facts(evidence_store)
 
@@ -480,6 +492,8 @@ def build_graph(evidence_store: dict) -> None:
             "claim_id": claim_id,
             "domain": evidence_store["domain"]
         })
+
+        create_dynamic_entities(client, dynamic_data)
 
         synchronize_evidence_links(client, claim_id, evidence_ids)
 
