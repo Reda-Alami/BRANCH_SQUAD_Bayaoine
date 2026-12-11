@@ -52,3 +52,8 @@ results/vision/local-inference/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Private dynamic claims and analysis results
+/data/claims/
+/results/integration/final/CLM-NEW-*.json
+/results/integration/final/CLM-NEW-*.tmp

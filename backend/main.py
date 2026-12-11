@@ -15,6 +15,15 @@ from fastapi.concurrency import run_in_threadpool
 
 from agents.document_agent import DocumentAgent
 from agents.form_agent import FormAgent
+
+from backend.claim_repository import (
+    load_all_claims,
+    load_policies,
+    generate_claim_id,
+    create_claim,
+    is_dynamic_claim
+)
+
 from src.integration.orchestrator import VeriClaimOrchestrator
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,9 +44,7 @@ vision_model = None
 
 
 def load_claims():
-    return json.loads(
-        (DATA / "claims.json").read_text()
-    )
+    return load_all_claims()
 
 
 def get_claim(claim_id):
@@ -270,6 +277,12 @@ def claim_details(claim_id: str):
 
 def execute_claim(claim):
 
+    if is_dynamic_claim(claim["claim_id"]):
+        raise HTTPException(
+            status_code=409,
+            detail="Dynamic claim analysis is not yet configured"
+        )
+
     with analysis_lock:
 
         start = time.perf_counter()
@@ -293,6 +306,9 @@ def analyze_claim(claim_id: str):
     try:
         return execute_claim(claim)
 
+    except HTTPException:
+        raise
+
     except Exception:
         logger.exception("Claim analysis failed")
 
@@ -309,6 +325,9 @@ def analyze_all():
     failures = []
 
     for claim in load_claims():
+
+        if is_dynamic_claim(claim["claim_id"]):
+            continue
 
         try:
             result = execute_claim(claim)
@@ -713,3 +732,255 @@ async def analyze_form(
             status_code=500,
             detail="Form analysis failed"
         )
+
+
+# =========================================================
+# DYNAMIC CLAIM MANAGEMENT
+# =========================================================
+
+@app.get("/api/policies")
+def list_policies():
+    return load_policies()
+
+
+@app.post("/api/claims", status_code=201)
+async def register_claim(
+    policy_id: str = Form(...),
+    incident_type: str = Form(...),
+    incident_date: str = Form(...),
+    description: str = Form(...),
+    estimated_amount_eur: float = Form(...),
+    location: str = Form(""),
+    images: list[UploadFile] = File(default=[]),
+    documents: list[UploadFile] = File(default=[])
+):
+    import io
+    import math
+
+    from datetime import date
+    from PIL import Image
+    import fitz
+
+    policies = {
+        policy["policy_id"]: policy
+        for policy in load_policies()
+    }
+
+    if policy_id not in policies:
+        raise HTTPException(
+            status_code=400,
+            detail="Unknown insurance policy"
+        )
+
+    allowed_types = {
+        "collision",
+        "mechanical_failure",
+        "theft",
+        "glass_breakage",
+        "fire",
+        "vandalism",
+        "natural_disaster",
+        "other"
+    }
+
+    if incident_type not in allowed_types:
+        raise HTTPException(
+            status_code=400,
+            detail="Unsupported incident type"
+        )
+
+    try:
+        parsed_date = date.fromisoformat(incident_date)
+
+        if parsed_date.isoformat() != incident_date:
+            raise ValueError()
+
+        if parsed_date > date.today():
+            raise ValueError()
+
+    except ValueError:
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid incident date"
+        )
+
+    if (
+        not math.isfinite(estimated_amount_eur)
+        or estimated_amount_eur < 0
+        or estimated_amount_eur > 100_000_000
+    ):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid estimated amount"
+        )
+
+    description = description.strip()
+    location = location.strip()
+
+    if not description or len(description) > 5000:
+        raise HTTPException(
+            status_code=400,
+            detail="Description must contain 1 to 5000 characters"
+        )
+
+    if len(location) > 200:
+        raise HTTPException(
+            status_code=400,
+            detail="Location is too long"
+        )
+
+    if len(images) > 10 or len(documents) > 5:
+        raise HTTPException(
+            status_code=400,
+            detail="Maximum 10 images and 5 documents"
+        )
+
+    attachments = []
+    total_size = 0
+    max_total_size = 50 * 1024 * 1024
+
+    for image in images:
+
+        content, suffix = await read_upload(
+            image,
+            {".jpg", ".jpeg", ".png", ".webp"}
+        )
+
+        total_size += len(content)
+
+        if total_size > max_total_size:
+            raise HTTPException(
+                status_code=413,
+                detail="Total attachments exceed 50 MB"
+            )
+
+        try:
+            with Image.open(io.BytesIO(content)) as img:
+
+                expected = {
+                    ".jpg": "JPEG",
+                    ".jpeg": "JPEG",
+                    ".png": "PNG",
+                    ".webp": "WEBP"
+                }
+
+                if img.format != expected[suffix]:
+                    raise ValueError("Image format mismatch")
+
+                if img.width * img.height > 25_000_000:
+                    raise ValueError("Image too large")
+
+                img.verify()
+
+        except Exception:
+            raise HTTPException(
+                status_code=400,
+                detail="Invalid vehicle image"
+            )
+
+        attachments.append(
+            ("images", suffix, content)
+        )
+
+    for document in documents:
+
+        content, suffix = await read_upload(
+            document,
+            {".pdf"}
+        )
+
+        total_size += len(content)
+
+        if total_size > max_total_size:
+            raise HTTPException(
+                status_code=413,
+                detail="Total attachments exceed 50 MB"
+            )
+
+        try:
+            with fitz.open(
+                stream=content,
+                filetype="pdf"
+            ) as pdf:
+
+                if not pdf.is_pdf or pdf.needs_pass:
+                    raise ValueError("Invalid PDF")
+
+                if pdf.page_count != 1:
+                    raise ValueError("Single-page PDF required")
+
+        except Exception:
+            raise HTTPException(
+                status_code=400,
+                detail="Invalid, encrypted or multi-page PDF"
+            )
+
+        attachments.append(
+            ("documents", suffix, content)
+        )
+
+    claim_id = generate_claim_id()
+
+    claim = {
+        "claim_id": claim_id,
+        "policy_id": policy_id,
+        "domain": "auto",
+        "incident": {
+            "date": incident_date,
+            "type": incident_type,
+            "description": description
+        },
+        "estimated_amount_eur": estimated_amount_eur,
+        "reported_by": "policyholder"
+    }
+
+    if location:
+        claim["incident"]["location"] = location
+
+    # Validate the exact attachment structure before saving.
+    claim["attachments"] = [
+        f"{category}/attachment-{index:03d}{suffix}"
+        for index, (category, suffix, _) in
+        enumerate(attachments, 1)
+    ]
+
+    form_result = await run_in_threadpool(
+        FormAgent().process,
+        claim_data=claim,
+        source_ref=f"data/claims/{claim_id}/claim.json",
+        is_synthetic=False
+    )
+
+    if (
+        not form_result["identity_valid"]
+        or form_result["errors"]
+        or form_result["validation"]["invalid_fields"]
+        or form_result["validation"]["missing_fields"]
+    ):
+        raise HTTPException(
+            status_code=400,
+            detail="Claim form validation failed"
+        )
+
+    try:
+        record = await run_in_threadpool(
+            create_claim,
+            claim,
+            attachments
+        )
+
+    except Exception:
+        logger.exception("Claim creation failed")
+
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to save claim"
+        )
+
+    return {
+        "status": "created",
+        "claim_id": claim_id,
+        "claim": record,
+        "analysis_status": "pending",
+        "form_validation": form_result["status"]
+    }
