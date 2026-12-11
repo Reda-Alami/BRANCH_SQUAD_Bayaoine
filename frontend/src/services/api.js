@@ -17,6 +17,15 @@ async function request(path, options = {}) {
 
 export const api = {
 
+  policies: () => request("/api/policies"),
+
+  createClaim: (data) =>
+    request("/api/claims", {
+      method: "POST",
+      body: data,
+    }),
+
+
   form: (file, isSynthetic = false) => {
     const data = new FormData();
 
