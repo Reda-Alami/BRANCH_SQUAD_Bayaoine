@@ -12,6 +12,13 @@ OPTIONAL MATCH (c)-[:HAS_DOCUMENT]->(d:Document)
                  -[:CONTAINS]->(r:RepairEstimate)
 WHERE d.claim_id = c.claim_id
   AND r.claim_id = c.claim_id
+  AND EXISTS {
+      MATCH (c)-[:SUPPORTED_BY]->(active:Evidence)
+            -[:SOURCE]->(d)
+      WHERE active.claim_id = c.claim_id
+        AND active.evidence_id = 'ev-pdf-estimate-date'
+        AND (active)-[:DESCRIBES]->(r)
+  }
 
 OPTIONAL MATCH (c)-[:SUPPORTED_BY]->(ei:Evidence)
                -[:DESCRIBES]->(i)
@@ -82,6 +89,13 @@ OPTIONAL MATCH (c)-[:HAS_DOCUMENT]->(d:Document)
 
 WHERE d.claim_id = c.claim_id
   AND r.claim_id = c.claim_id
+  AND EXISTS {
+      MATCH (c)-[:SUPPORTED_BY]->(active:Evidence)
+            -[:SOURCE]->(d)
+      WHERE active.claim_id = c.claim_id
+        AND active.evidence_id = 'ev-pdf-estimate-amount'
+        AND (active)-[:DESCRIBES]->(r)
+  }
 
 OPTIONAL MATCH (c)-[:SUPPORTED_BY]->(ef:Evidence)
 
