@@ -91,7 +91,12 @@ async def lifespan(app):
         demo_mode=True
     )
 
-    print("[OK] VeriClaim orchestrator initialized")
+    app.state.dynamic_orchestrator = VeriClaimOrchestrator(
+        demo_mode=False
+    )
+
+    print("[OK] Synthetic orchestrator initialized")
+    print("[OK] Dynamic orchestrator initialized")
 
     yield
 
@@ -277,17 +282,23 @@ def claim_details(claim_id: str):
 
 def execute_claim(claim):
 
-    if is_dynamic_claim(claim["claim_id"]):
-        raise HTTPException(
-            status_code=409,
-            detail="Dynamic claim analysis is not yet configured"
-        )
-
     with analysis_lock:
 
         start = time.perf_counter()
 
-        result = app.state.orchestrator.process(claim)
+        if is_dynamic_claim(claim["claim_id"]):
+
+            source_ref = (
+                f"data/claims/{claim['claim_id']}/claim.json"
+            )
+
+            result = app.state.dynamic_orchestrator.process(
+                claim,
+                source_ref=source_ref
+            )
+
+        else:
+            result = app.state.orchestrator.process(claim)
 
         result["processing_time_seconds"] = round(
             time.perf_counter() - start, 4
@@ -326,9 +337,6 @@ def analyze_all():
 
     for claim in load_claims():
 
-        if is_dynamic_claim(claim["claim_id"]):
-            continue
-
         try:
             result = execute_claim(claim)
 
@@ -366,7 +374,8 @@ def claim_graph(claim_id: str):
     WHERE type(r) IN [
         'SUPPORTED_BY',
         'REPORTS',
-        'UNDER_POLICY'
+        'UNDER_POLICY',
+        'HAS_DECISION'
     ]
     RETURN
         elementId(c) AS source_id,
@@ -392,6 +401,65 @@ def claim_graph(claim_id: str):
         elementId(n) AS target_id,
         labels(n) AS target_labels,
         properties(n) AS target_properties
+
+    UNION
+
+    MATCH (c:Claim {claim_id: $claim_id})
+          -[:HAS_DECISION]->(d:Decision)
+          -[r]->(n)
+
+    WHERE d.claim_id = c.claim_id
+      AND (
+          (
+              type(r) = 'JUSTIFIED_BY'
+              AND n:Evidence
+              AND n.claim_id = c.claim_id
+              AND EXISTS {
+                  MATCH (c)-[:SUPPORTED_BY]->(n)
+              }
+          )
+          OR (
+              type(r) = 'APPLIES_CLAUSE'
+              AND n:ContractClause
+          )
+          OR (
+              type(r) = 'HAS_SIGNAL'
+              AND n:FraudSignal
+              AND n.claim_id = c.claim_id
+          )
+      )
+
+    RETURN
+        elementId(d) AS source_id,
+        labels(d) AS source_labels,
+        properties(d) AS source_properties,
+        type(r) AS relationship,
+        elementId(n) AS target_id,
+        labels(n) AS target_labels,
+        properties(n) AS target_properties
+
+    UNION
+
+    MATCH (c:Claim {claim_id: $claim_id})
+          -[:HAS_DECISION]->(d:Decision)
+          -[:HAS_SIGNAL]->(s:FraudSignal)
+          -[r:BASED_ON]->(e:Evidence)
+
+    WHERE d.claim_id = c.claim_id
+      AND s.claim_id = c.claim_id
+      AND e.claim_id = c.claim_id
+      AND EXISTS {
+          MATCH (c)-[:SUPPORTED_BY]->(e)
+      }
+
+    RETURN
+        elementId(s) AS source_id,
+        labels(s) AS source_labels,
+        properties(s) AS source_properties,
+        type(r) AS relationship,
+        elementId(e) AS target_id,
+        labels(e) AS target_labels,
+        properties(e) AS target_properties
     """
 
     try:
@@ -439,6 +507,9 @@ def claim_graph(claim_id: str):
                 (
                     properties[key]
                     for key in [
+                        "coverage_decision",
+                        "clause_id",
+                        "rule_name",
                         "evidence_id",
                         "damage_type",
                         "document_id",

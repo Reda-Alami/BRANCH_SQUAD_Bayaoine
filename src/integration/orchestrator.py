@@ -4,6 +4,7 @@ from pathlib import Path
 
 from src.integration.evidence_pipeline import EvidencePipeline
 from src.graph.graph_builder import build_graph
+from src.graph.decision_graph import persist_decision
 from src.graph.neo4j_client import Neo4jClient
 from src.fraud.fraud_agent import FraudAgent
 
@@ -98,4 +99,10 @@ class VeriClaimOrchestrator:
             )
         }
 
-        return self.decision_engine.process(validated_claim, result)
+        final_result = self.decision_engine.process(
+            validated_claim, result
+        )
+
+        persist_decision(final_result)
+
+        return final_result
