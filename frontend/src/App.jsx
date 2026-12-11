@@ -824,17 +824,33 @@ function Graph({ claims, selected, setSelected }) {
     return () => observer.disconnect();
   }, []);
 
+  useEffect(() => {
+    if (!graph) return;
+
+    const frame = requestAnimationFrame(() => {
+      const instance = graphRef.current;
+
+      if (!instance) return;
+
+      instance.d3Force("charge")?.strength(-220);
+      instance.d3Force("link")?.distance(85);
+      instance.d3ReheatSimulation();
+    });
+
+    return () => cancelAnimationFrame(frame);
+  }, [graph]);
+
   const colors = {
-    Claim:"#38bdf8",
-    Evidence:"#818cf8",
-    Policy:"#34d399",
-    Incident:"#f59e0b",
-    Document:"#fb7185",
-    RepairEstimate:"#a78bfa",
-    Damage:"#ef4444",
-    Clause:"#22d3ee",
-    FraudSignal:"#ef4444",
-    Decision:"#34d399"
+    Claim: "#38bdf8",
+    Policy: "#14b8a6",
+    Incident: "#f97316",
+    Evidence: "#a78bfa",
+    Document: "#94a3b8",
+    RepairEstimate: "#eab308",
+    Damage: "#ec4899",
+    Decision: "#22c55e",
+    ContractClause: "#2dd4bf",
+    FraudSignal: "#ef4444"
   };
 
   return <>
@@ -866,6 +882,7 @@ function Graph({ claims, selected, setSelected }) {
 
       {error && <div className="error">{error}</div>}
 
+      <div className="kg-interactive-layout">
       <div className="graph-canvas" ref={container}>
         {graph ? (
           <ForceGraph2D
@@ -876,17 +893,218 @@ function Graph({ claims, selected, setSelected }) {
             backgroundColor="#0b1220"
             nodeLabel={n => `${n.type}: ${n.label}`}
             nodeColor={n => colors[n.type] ?? "#94a3b8"}
-            nodeRelSize={7}
-            linkColor={() => "#64748b"}
+            nodeVal={n => ({
+              Claim: 5,
+              Decision: 5,
+              FraudSignal: 3.5,
+              ContractClause: 2.8,
+              Policy: 2.5,
+              Incident: 2.5,
+              Document: 2,
+              RepairEstimate: 2,
+              Damage: 2,
+              Evidence: 1.2
+            }[n.type] ?? 1)}
+            nodeCanvasObjectMode={() => "after"}
+            nodeCanvasObject={(node, ctx, globalScale) => {
+              if (
+                globalScale < 1.2 &&
+                !["Claim", "Decision", "FraudSignal"].includes(node.type)
+              ) return;
+
+              const p = node.properties || {};
+
+              const labels = {
+                Claim: p.claim_id?.startsWith("CLM-NEW")
+                  ? "New Claim" : p.claim_id,
+                Decision: p.route?.replaceAll("_", " "),
+                ContractClause: p.clause_id,
+                FraudSignal: p.rule_id,
+                Evidence: p.evidence_id?.replace("ev-", ""),
+                Policy: p.policy_id
+              };
+
+              const label = String(
+                labels[node.type] || node.label || node.type
+              );
+
+              const fontSize = 11 / globalScale;
+
+              ctx.font = `${fontSize}px sans-serif`;
+              ctx.textAlign = "center";
+              ctx.textBaseline = "top";
+              ctx.fillStyle = "#e2e8f0";
+
+              const radius = 4 * Math.sqrt(node.val || ({
+                Claim: 5,
+                Decision: 5,
+                FraudSignal: 3.5,
+                ContractClause: 2.8,
+                Policy: 2.5,
+                Incident: 2.5,
+                Document: 2,
+                RepairEstimate: 2,
+                Damage: 2,
+                Evidence: 1.2
+              }[node.type] ?? 1));
+
+              ctx.fillText(
+                label,
+                node.x,
+                node.y + radius + 3 / globalScale
+              );
+            }}
+            nodeRelSize={4}
+            linkColor={link => ({
+              HAS_DECISION: "#22c55e",
+              JUSTIFIED_BY: "#a78bfa",
+              APPLIES_CLAUSE: "#2dd4bf",
+              HAS_SIGNAL: "#ef4444",
+              BASED_ON: "#f59e0b"
+            }[link.label] ?? "#475569")}
+            linkWidth={link =>
+              ["HAS_DECISION", "HAS_SIGNAL", "APPLIES_CLAUSE"]
+                .includes(link.label) ? 2 : 0.8
+            }
             linkDirectionalArrowLength={4}
             linkDirectionalArrowRelPos={1}
             linkLabel="label"
-            onNodeClick={setNode}
-            cooldownTicks={120}
+            enablePointerInteraction={true}
+            enableNodeDrag={true}
+            enableZoomInteraction={true}
+            enablePanInteraction={true}
+
+            onNodeClick={(clickedNode) => {
+              console.log("Selected node:", clickedNode.id);
+              setNode({...clickedNode});
+            }}
+
+            onNodeHover={hoveredNode => {
+              if (container.current) {
+                container.current.style.cursor =
+                  hoveredNode ? "pointer" : "grab";
+              }
+            }}
+
+            nodePointerAreaPaint={(node, color, ctx) => {
+              const values = {
+                Claim: 5,
+                Decision: 5,
+                FraudSignal: 3.5,
+                ContractClause: 2.8,
+                Policy: 2.5,
+                Incident: 2.5,
+                Document: 2,
+                RepairEstimate: 2,
+                Damage: 2,
+                Evidence: 1.2
+              };
+
+              const radius =
+                4 * Math.sqrt(values[node.type] ?? 1);
+
+              ctx.beginPath();
+              ctx.arc(
+                node.x,
+                node.y,
+                radius + 2,
+                0,
+                2 * Math.PI
+              );
+
+              ctx.fillStyle = color;
+              ctx.fill();
+            }}
+
+            onEngineStop={() => {
+              graphRef.current?.zoomToFit(500, 45);
+            }}
+            d3AlphaDecay={0.025}
+            d3VelocityDecay={0.35}
+            cooldownTicks={180}
           />
         ) : (
           <Empty text={error ? "Graph unavailable" : "Loading graph..."}/>
         )}
+      </div>
+
+      <aside className="kg-inspector" id="selected-node-details">
+
+        <div className="kg-inspector-heading">
+          <Network size={19}/>
+          <h3>Node Inspector</h3>
+        </div>
+
+        <p className="kg-inspector-description">
+          Select a node in the graph to inspect its properties.
+        </p>
+
+        <select
+          className="kg-node-select"
+          value={node?.id ?? ""}
+          onChange={event => {
+            const selectedNode = graph?.nodes.find(
+              n => String(n.id) === event.target.value
+            );
+
+            setNode(selectedNode ? {...selectedNode} : null);
+          }}
+        >
+          <option value="">Select a node...</option>
+
+          {graph?.nodes.map(n => (
+            <option key={n.id} value={n.id}>
+              {n.type} — {n.label}
+            </option>
+          ))}
+        </select>
+
+        {node ? (
+          <>
+            <div className="kg-selected-type">
+              <span style={{
+                background: colors[node.type] ?? "#94a3b8"
+              }}/>
+              {node.type}
+            </div>
+
+            <h4 className="kg-selected-label">
+              {node.label}
+            </h4>
+
+            <div className="kg-properties">
+              {Object.entries(node.properties || {}).map(
+                ([key, value]) => (
+                  <div className="kg-property" key={key}>
+                    <span>{key.replaceAll("_", " ")}</span>
+                    <pre>{
+                      value == null ? "—" :
+                      typeof value === "object"
+                        ? JSON.stringify(value, null, 2)
+                        : String(value)
+                    }</pre>
+                  </div>
+                )
+              )}
+            </div>
+
+            <button
+              type="button"
+              className="secondary kg-clear"
+              onClick={() => setNode(null)}
+            >
+              Clear selection
+            </button>
+          </>
+        ) : (
+          <div className="kg-inspector-empty">
+            <Search size={32}/>
+            <strong>No node selected</strong>
+            <p>Click a node or use the selector above.</p>
+          </div>
+        )}
+
+      </aside>
       </div>
 
       <div className="legend">

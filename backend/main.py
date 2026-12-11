@@ -374,7 +374,8 @@ def claim_graph(claim_id: str):
     WHERE type(r) IN [
         'SUPPORTED_BY',
         'REPORTS',
-        'UNDER_POLICY'
+        'UNDER_POLICY',
+        'HAS_DECISION'
     ]
     RETURN
         elementId(c) AS source_id,
@@ -400,6 +401,65 @@ def claim_graph(claim_id: str):
         elementId(n) AS target_id,
         labels(n) AS target_labels,
         properties(n) AS target_properties
+
+    UNION
+
+    MATCH (c:Claim {claim_id: $claim_id})
+          -[:HAS_DECISION]->(d:Decision)
+          -[r]->(n)
+
+    WHERE d.claim_id = c.claim_id
+      AND (
+          (
+              type(r) = 'JUSTIFIED_BY'
+              AND n:Evidence
+              AND n.claim_id = c.claim_id
+              AND EXISTS {
+                  MATCH (c)-[:SUPPORTED_BY]->(n)
+              }
+          )
+          OR (
+              type(r) = 'APPLIES_CLAUSE'
+              AND n:ContractClause
+          )
+          OR (
+              type(r) = 'HAS_SIGNAL'
+              AND n:FraudSignal
+              AND n.claim_id = c.claim_id
+          )
+      )
+
+    RETURN
+        elementId(d) AS source_id,
+        labels(d) AS source_labels,
+        properties(d) AS source_properties,
+        type(r) AS relationship,
+        elementId(n) AS target_id,
+        labels(n) AS target_labels,
+        properties(n) AS target_properties
+
+    UNION
+
+    MATCH (c:Claim {claim_id: $claim_id})
+          -[:HAS_DECISION]->(d:Decision)
+          -[:HAS_SIGNAL]->(s:FraudSignal)
+          -[r:BASED_ON]->(e:Evidence)
+
+    WHERE d.claim_id = c.claim_id
+      AND s.claim_id = c.claim_id
+      AND e.claim_id = c.claim_id
+      AND EXISTS {
+          MATCH (c)-[:SUPPORTED_BY]->(e)
+      }
+
+    RETURN
+        elementId(s) AS source_id,
+        labels(s) AS source_labels,
+        properties(s) AS source_properties,
+        type(r) AS relationship,
+        elementId(e) AS target_id,
+        labels(e) AS target_labels,
+        properties(e) AS target_properties
     """
 
     try:
@@ -447,6 +507,9 @@ def claim_graph(claim_id: str):
                 (
                     properties[key]
                     for key in [
+                        "coverage_decision",
+                        "clause_id",
+                        "rule_name",
                         "evidence_id",
                         "damage_type",
                         "document_id",
