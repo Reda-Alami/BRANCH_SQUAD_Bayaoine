@@ -546,3 +546,134 @@ def test_dynamic_missing_attachment(workspace):
     )
 
     assert store["consistency"]["status"] == "ambiguous"
+
+
+def test_claim_source_mismatch(workspace):
+
+    claim, source = create_claim(workspace)
+
+    # Modify in-memory data without updating the source.
+    claim["estimated_amount_eur"] = 9500.0
+
+    with pytest.raises(
+        ValueError,
+        match="claim_source_mismatch"
+    ):
+
+        process_claim(claim, source)
+
+
+def test_invalid_claim_source_pointer(workspace):
+
+    claim, source = create_claim(workspace)
+
+    with pytest.raises(
+        ValueError,
+        match="invalid_claim_source_content"
+    ):
+
+        process_claim(
+            claim,
+            source + "#/nonexistent"
+        )
+
+
+def test_document_modified_during_processing(
+    workspace, monkeypatch
+):
+
+    claim, source = create_claim(workspace)
+
+    pipeline = EvidencePipeline()
+
+    original_process = pipeline.document.process
+
+    def modified_process(claim, path, **kwargs):
+
+        result = original_process(
+            claim, path, **kwargs
+        )
+
+        if Path(path).name == "estimate.pdf":
+
+            with open(path, "ab") as file:
+                file.write(b"\nModified after extraction")
+
+        return result
+
+    monkeypatch.setattr(
+        pipeline.document,
+        "process",
+        modified_process
+    )
+
+    store, documents = pipeline.process(
+        claim=claim,
+        source_ref=source,
+        is_synthetic=True
+    )
+
+    ids = {
+        evidence["evidence_id"]
+        for evidence in store["evidences"]
+    }
+
+    assert "ev-pdf-estimate-date" not in ids
+    assert "ev-pdf-estimate-amount" not in ids
+
+    assert "document_source_changed:estimate.pdf" in (
+        store["consistency"]["issues"]
+    )
+
+    assert not any(
+        "estimate.pdf#" in e.get("source_ref", "")
+        for e in store["evidences"]
+    )
+
+
+def test_invalid_document_evidence_hash(
+    workspace, monkeypatch
+):
+
+    claim, source = create_claim(workspace)
+
+    pipeline = EvidencePipeline()
+
+    original_process = pipeline.document.process
+
+    def corrupted_process(claim, path, **kwargs):
+
+        original, derived, result = original_process(
+            claim, path, **kwargs
+        )
+
+        if Path(path).name == "estimate.pdf":
+
+            for evidence in original + derived:
+
+                evidence["attributes"][
+                    "document_sha256"
+                ] = "0" * 64
+
+        return original, derived, result
+
+    monkeypatch.setattr(
+        pipeline.document,
+        "process",
+        corrupted_process
+    )
+
+    store, documents = pipeline.process(
+        claim=claim,
+        source_ref=source,
+        is_synthetic=True
+    )
+
+    assert "document_evidence_hash_mismatch:estimate.pdf" in (
+        store["consistency"]["issues"]
+    )
+
+    assert not any(
+        "estimate.pdf#" in e.get("source_ref", "")
+        for e in store["evidences"]
+    )

@@ -281,6 +281,52 @@ class EvidencePipeline:
         if not source_file.is_file():
             raise ValueError("missing_claim_source")
 
+        # Verify that evidence references point to the
+        # actual persisted claim, not modified in-memory data.
+        try:
+
+            persisted = json.loads(
+                source_file.read_text(encoding="utf-8")
+            )
+
+            pointer = source_ref.partition("#")[2]
+
+            if pointer:
+
+                if not pointer.startswith("/"):
+                    raise ValueError("Invalid JSON pointer")
+
+                for token in pointer.split("/")[1:]:
+
+                    token = token.replace(
+                        "~1", "/"
+                    ).replace("~0", "~")
+
+                    if isinstance(persisted, list):
+
+                        if not token.isdigit():
+                            raise ValueError("Invalid list index")
+
+                        persisted = persisted[int(token)]
+
+                    elif isinstance(persisted, dict):
+
+                        persisted = persisted[token]
+
+                    else:
+
+                        raise ValueError("Invalid JSON pointer")
+
+        except (OSError, ValueError, KeyError, IndexError,
+                TypeError) as error:
+
+            raise ValueError(
+                "invalid_claim_source_content"
+            ) from error
+
+        if persisted != claim:
+            raise ValueError("claim_source_mismatch")
+
         attachment_base = source_file.parent
         seen_paths = set()
         seen_hashes = set()
@@ -341,6 +387,38 @@ class EvidencePipeline:
                         is_synthetic=is_synthetic
                     )
                 )
+
+                try:
+
+                    after_hash = hashlib.sha256(
+                        path.read_bytes()
+                    ).hexdigest()
+
+                except OSError:
+
+                    issues.append(
+                        f"document_source_unreadable:{path.name}"
+                    )
+                    continue
+
+                if after_hash != digest:
+
+                    issues.append(
+                        f"document_source_changed:{path.name}"
+                    )
+                    continue
+
+                if any(
+                    evidence.get("attributes", {}).get(
+                        "document_sha256"
+                    ) != digest
+                    for evidence in original + derived
+                ):
+
+                    issues.append(
+                        f"document_evidence_hash_mismatch:{path.name}"
+                    )
+                    continue
 
                 for evidence in original + derived:
                     evidence.setdefault("attributes", {})[
