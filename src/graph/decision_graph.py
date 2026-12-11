@@ -293,3 +293,33 @@ def persist_decision(result):
             raise RuntimeError("Unexpected Neo4j database")
 
         client.execute_write(write)
+
+
+def invalidate_decision(claim_id):
+    """Remove the active decision before claim modification."""
+
+    def write(transaction):
+
+        transaction.run("""
+            MATCH (d:Decision {claim_id: $claim_id})
+            DETACH DELETE d
+        """, claim_id=claim_id).consume()
+
+        transaction.run("""
+            MATCH (s:FraudSignal {claim_id: $claim_id})
+            DETACH DELETE s
+        """, claim_id=claim_id).consume()
+
+        transaction.run("""
+            MATCH (c:Claim {claim_id: $claim_id})
+                  -[r:SUPPORTED_BY]->(e:Evidence)
+            WHERE e.claim_id = $claim_id
+            DELETE r
+        """, claim_id=claim_id).consume()
+
+    with Neo4jClient() as client:
+
+        if client.database != "vericlaim-integration":
+            raise RuntimeError("Unexpected Neo4j database")
+
+        client.execute_write(write)

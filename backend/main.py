@@ -284,6 +284,8 @@ def execute_claim(claim):
 
     with analysis_lock:
 
+        claim = get_claim(claim["claim_id"])
+
         start = time.perf_counter()
 
         if is_dynamic_claim(claim["claim_id"]):
@@ -1055,3 +1057,131 @@ async def register_claim(
         "analysis_status": "pending",
         "form_validation": form_result["status"]
     }
+
+
+# =========================================================
+# DYNAMIC SUPPORTING DOCUMENTS
+# =========================================================
+
+from backend.document_repository import (
+    prepare_document,
+    append_document
+)
+
+from src.graph.decision_graph import invalidate_decision
+
+
+def attach_document_to_claim(claim_id, content):
+
+    with analysis_lock:
+
+        claim = get_claim(claim_id)
+
+        if not is_dynamic_claim(claim_id):
+            raise HTTPException(
+                status_code=400,
+                detail="Only dynamic claims can be modified"
+            )
+
+        try:
+            prepare_document(claim_id, content)
+
+        except ValueError as exc:
+            raise HTTPException(
+                status_code=400,
+                detail=str(exc)
+            )
+
+        document_result = execute_document(
+            content,
+            ".pdf",
+            claim_id,
+            claim["policy_id"]
+        )
+
+        if (
+            document_result["status"] != "success"
+            or not document_result["ownership_verified"]
+            or document_result["errors"]
+        ):
+            raise HTTPException(
+                status_code=422,
+                detail="Document validation or identity check failed"
+            )
+
+        # Fail closed: the old result must no longer
+        # be available before changing the claim.
+        (RESULTS / f"{claim_id}.json").unlink(
+            missing_ok=True
+        )
+
+        invalidate_decision(claim_id)
+
+        saved = append_document(claim_id, content)
+
+        return {
+            "status": "document_added",
+            "claim_id": claim_id,
+            "attachment": saved["attachment"],
+            "sha256": saved["sha256"],
+            "document_validation": document_result["status"],
+            "ownership_verified": True,
+            "analysis_status": "pending"
+        }
+
+
+@app.post(
+    "/api/claims/{claim_id}/documents",
+    status_code=201
+)
+async def add_claim_document(
+    claim_id: str,
+    file: UploadFile = File(...)
+):
+
+    import fitz
+
+    content, suffix = await read_upload(
+        file, {".pdf"}
+    )
+
+    try:
+
+        with fitz.open(
+            stream=content,
+            filetype="pdf"
+        ) as pdf:
+
+            if (
+                not pdf.is_pdf
+                or pdf.needs_pass
+                or pdf.page_count != 1
+            ):
+                raise ValueError("Invalid PDF")
+
+    except Exception:
+
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid, encrypted or multi-page PDF"
+        )
+
+    try:
+
+        return await run_in_threadpool(
+            attach_document_to_claim,
+            claim_id,
+            content
+        )
+
+    except HTTPException:
+        raise
+
+    except Exception:
+
+        logger.exception("Document attachment failed")
+
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to attach document"
+        )
