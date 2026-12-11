@@ -1,0 +1,1867 @@
+{
+  "summary": {
+    "claims": 60,
+    "incidents": 60,
+    "policies": 4,
+    "repair_estimates": 53,
+    "estimate_documents": 53,
+    "claims_without_usable_estimate": 7,
+    "structured_document_candidates": 117,
+    "damage_nodes": 0,
+    "manifest_sha256": "395e0dc5089cbe5d473ebac2e3a5edf501909163cad85401e8454f5f5c38261b",
+    "policies_sha256": "4736d865aeca8514da997436f7613849780348d4d497a7ea11f43578da4efac1",
+    "ground_truth_accessed": false,
+    "neo4j_accessed": false
+  },
+  "policies": [
+    {
+      "policy_id": "POL-SYN-AUTO-003",
+      "product": "auto-standard",
+      "effective_from": "2026-06-01",
+      "effective_to": "2026-12-31",
+      "coverage": [
+        "collision_damage"
+      ],
+      "deductible_eur": 750
+    },
+    {
+      "policy_id": "POL-SYN-AUTO-001",
+      "product": "auto-premium",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "coverage": [
+        "collision_damage",
+        "theft",
+        "glass"
+      ],
+      "deductible_eur": 300
+    },
+    {
+      "policy_id": "POL-SYN-AUTO-004",
+      "product": "auto-basic",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "coverage": [
+        "third_party_liability"
+      ],
+      "deductible_eur": 0
+    },
+    {
+      "policy_id": "POL-SYN-AUTO-002",
+      "product": "auto-premium",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "coverage": [
+        "collision_damage",
+        "theft",
+        "glass"
+      ],
+      "deductible_eur": 500
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-EVAL-0001",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2350.0,
+      "incident": {
+        "date": "2026-10-01",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0001/claim.json",
+      "evidence_store_sha256": "fd4ad85ef0895b66b23fc3603038b198edd4caab8fe1cd5ecc8b72d7d5e22476"
+    },
+    {
+      "claim_id": "CLM-EVAL-0002",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2500.0,
+      "incident": {
+        "date": "2026-08-28",
+        "type": "collision",
+        "description": "Rear impact during slow traffic."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0002/claim.json",
+      "evidence_store_sha256": "aa8c239399548eb99df1931598c00b3d842cc064c944537fabc520b6cb63ceb0"
+    },
+    {
+      "claim_id": "CLM-EVAL-0003",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 7300.0,
+      "incident": {
+        "date": "2026-07-26",
+        "type": "collision",
+        "description": "Rear impact during slow traffic."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0003/claim.json",
+      "evidence_store_sha256": "aca1a283c4a96f05259eb2eba2d571dcaff3bf9ac5b02b86c97c20dd16a0a190"
+    },
+    {
+      "claim_id": "CLM-EVAL-0004",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4150.0,
+      "incident": {
+        "date": "2026-08-11",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0004/claim.json",
+      "evidence_store_sha256": "d800d4dcb7e3cb49998bb5c4a04915e132c67e5e0fbfa86129b7091b92712950"
+    },
+    {
+      "claim_id": "CLM-EVAL-0005",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4600.0,
+      "incident": {
+        "date": "2026-07-19",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0005/claim.json",
+      "evidence_store_sha256": "7536a91f2b6b03c25f484f1694fed726403656a4d71facc0e3a9478000705cad"
+    },
+    {
+      "claim_id": "CLM-EVAL-0006",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4300.0,
+      "incident": {
+        "date": "2026-10-06",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0006/claim.json",
+      "evidence_store_sha256": "ac15697d082c878aefa5e28ba1f31519a4e26c3aa00a1b9a879cf8eef634604c"
+    },
+    {
+      "claim_id": "CLM-EVAL-0007",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 5500.0,
+      "incident": {
+        "date": "2026-07-15",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0007/claim.json",
+      "evidence_store_sha256": "6e4e442d072ca2cd6c5c01201ba4c2a26495f6f475009f4f333c79192f34bed3"
+    },
+    {
+      "claim_id": "CLM-EVAL-0008",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 16500.0,
+      "incident": {
+        "date": "2026-07-17",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0008/claim.json",
+      "evidence_store_sha256": "783e1e605a2e82e02f5b7febccf613f1961cffecf590190f423f5297d1eeaeb0"
+    },
+    {
+      "claim_id": "CLM-EVAL-0009",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 3300.0,
+      "incident": {
+        "date": "2026-11-05",
+        "type": "collision",
+        "description": "Collision with a stationary vehicle."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0009/claim.json",
+      "evidence_store_sha256": "56f3d86f4e21de80566f14b2897f75573bae244cde0634fafa8fe432474bfe32"
+    },
+    {
+      "claim_id": "CLM-EVAL-0010",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4850.0,
+      "incident": {
+        "date": "2026-09-02",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0010/claim.json",
+      "evidence_store_sha256": "994ee4686551513e7266601c0a9ca7ff199e4b23a8d325cb8c68d934b2e702f1"
+    },
+    {
+      "claim_id": "CLM-EVAL-0011",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 6100.0,
+      "incident": {
+        "date": "2026-10-18",
+        "type": "collision",
+        "description": "Collision with a stationary vehicle."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0011/claim.json",
+      "evidence_store_sha256": "4a1d70bf3004f10e8ee5906cb3875da0021e99dbbcb4f86511ed1214872869a8"
+    },
+    {
+      "claim_id": "CLM-EVAL-0012",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2100.0,
+      "incident": {
+        "date": "2026-11-08",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0012/claim.json",
+      "evidence_store_sha256": "0b9e880035e456f5c21725e63bf86b8773ea23b7a9c211438d0160e7bfeae82c"
+    },
+    {
+      "claim_id": "CLM-EVAL-0013",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 6900.0,
+      "incident": {
+        "date": "2026-08-09",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0013/claim.json",
+      "evidence_store_sha256": "cbce41240ac1e0ed726f5e748597f9697102febbcd27cfbee8e1b36e15fd3f87"
+    },
+    {
+      "claim_id": "CLM-EVAL-0014",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 14900.0,
+      "incident": {
+        "date": "2026-10-07",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0014/claim.json",
+      "evidence_store_sha256": "438a4a5d1655fc15256d1713b2ba93a7608be76592fc992183580296042b0746"
+    },
+    {
+      "claim_id": "CLM-EVAL-0015",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2950.0,
+      "incident": {
+        "date": "2026-11-19",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0015/claim.json",
+      "evidence_store_sha256": "e3ade26493512c5697b24c5ba7b391dc9ee9a93013fd3ba53b7ed7c6ead0785e"
+    },
+    {
+      "claim_id": "CLM-EVAL-0016",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 6960.0,
+      "incident": {
+        "date": "2026-09-07",
+        "type": "collision",
+        "description": "Rear impact during slow traffic."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0016/claim.json",
+      "evidence_store_sha256": "19a416e6208afe1adbd4837aac7848606bacef4e168568da34f87415973fe7a7"
+    },
+    {
+      "claim_id": "CLM-EVAL-0017",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4850.0,
+      "incident": {
+        "date": "2026-08-10",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0017/claim.json",
+      "evidence_store_sha256": "85cf2b135800646609cc8cb128147559dc4d5d9cd7565739bab34557c7b4d5c5"
+    },
+    {
+      "claim_id": "CLM-EVAL-0018",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 7950.0,
+      "incident": {
+        "date": "2026-11-07",
+        "type": "collision",
+        "description": "Rear impact during slow traffic."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0018/claim.json",
+      "evidence_store_sha256": "3d3a41e784067c17e0d504638ebd626ad989afd325dc005e2d97c25e8c9efd1d"
+    },
+    {
+      "claim_id": "CLM-EVAL-0019",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 1500.0,
+      "incident": {
+        "date": "2026-08-09",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0019/claim.json",
+      "evidence_store_sha256": "384f15d816da31cb2a49c6c6f3e2da76a238f108ef9f288facc76a1a4ab8f071"
+    },
+    {
+      "claim_id": "CLM-EVAL-0020",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 6100.0,
+      "incident": {
+        "date": "2026-11-03",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0020/claim.json",
+      "evidence_store_sha256": "5bd29b13a729888917da08fdafbc613c015082307599806ac370cddfc74d735b"
+    },
+    {
+      "claim_id": "CLM-EVAL-0021",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2500.0,
+      "incident": {
+        "date": "2026-08-31",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0021/claim.json",
+      "evidence_store_sha256": "3f0369150f6778485bc7de92dc36ec05c5c73fe7b935a86ba1dd1e37d1272fc8"
+    },
+    {
+      "claim_id": "CLM-EVAL-0022",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 3100.0,
+      "incident": {
+        "date": "2026-11-02",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0022/claim.json",
+      "evidence_store_sha256": "c004b27eb8ecdedd47dfb22be85681e05e7701c24ccbcfe8639a364cc26ca978"
+    },
+    {
+      "claim_id": "CLM-EVAL-0023",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 14550.0,
+      "incident": {
+        "date": "2026-10-30",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0023/claim.json",
+      "evidence_store_sha256": "10a5949bc591949be4b530a47c4ebb9a6235d4a5d81748bf4dde06c69b53655b"
+    },
+    {
+      "claim_id": "CLM-EVAL-0024",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4050.0,
+      "incident": {
+        "date": "2026-10-17",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0024/claim.json",
+      "evidence_store_sha256": "735a65930d061beb101c383f6f140bb4ff52461694d585ba50d0e816558c7d39"
+    },
+    {
+      "claim_id": "CLM-EVAL-0025",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 14910.0,
+      "incident": {
+        "date": "2026-10-11",
+        "type": "collision",
+        "description": "Rear impact during slow traffic."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0025/claim.json",
+      "evidence_store_sha256": "16c550704a9a4e02761a4a870c82776ca522daa249082570982ecd10ee7c37cb"
+    },
+    {
+      "claim_id": "CLM-EVAL-0026",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2300.0,
+      "incident": {
+        "date": "2026-07-31",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0026/claim.json",
+      "evidence_store_sha256": "1cd35a7b7c1e5782a6174151892f53d9b7310e2d84d8d1cd98263f3db4e60780"
+    },
+    {
+      "claim_id": "CLM-EVAL-0027",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4300.0,
+      "incident": {
+        "date": "2026-11-19",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0027/claim.json",
+      "evidence_store_sha256": "301d6e5adc5324200144aa492342be503aa04e64d0c1918ebd5f2fa48f6b7a2e"
+    },
+    {
+      "claim_id": "CLM-EVAL-0028",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4560.0,
+      "incident": {
+        "date": "2026-07-16",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0028/claim.json",
+      "evidence_store_sha256": "2baa69a14f8022d6352d237645086eac8605631355e88809fc6f4895021a471b"
+    },
+    {
+      "claim_id": "CLM-EVAL-0029",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 5050.0,
+      "incident": {
+        "date": "2026-07-19",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0029/claim.json",
+      "evidence_store_sha256": "a8173eaf17425128701313afacf5c4891dd5b460f81fd46882c6015c8e953875"
+    },
+    {
+      "claim_id": "CLM-EVAL-0030",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 7550.0,
+      "incident": {
+        "date": "2026-08-24",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0030/claim.json",
+      "evidence_store_sha256": "117308f278bb16d6253f4e06ca195cf58375f8eb14823d5640fd82d7db196a93"
+    },
+    {
+      "claim_id": "CLM-EVAL-0031",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2700.0,
+      "incident": {
+        "date": "2026-10-13",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0031/claim.json",
+      "evidence_store_sha256": "24a402f4747cf88129ee849e768723b6ee7afa865d97a2e3eede3618d484529d"
+    },
+    {
+      "claim_id": "CLM-EVAL-0032",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 7450.0,
+      "incident": {
+        "date": "2026-09-29",
+        "type": "collision",
+        "description": "Collision with a stationary vehicle."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0032/claim.json",
+      "evidence_store_sha256": "9caaab84ada88c8a3498fe6b8035e1c03d3129cee396b62521e1f206a1f99b3b"
+    },
+    {
+      "claim_id": "CLM-EVAL-0033",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2250.0,
+      "incident": {
+        "date": "2026-07-14",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0033/claim.json",
+      "evidence_store_sha256": "650a5c303fef8677ddf27fd9dbcf132bc551dd5f02f6d10c479745cec822da8c"
+    },
+    {
+      "claim_id": "CLM-EVAL-0034",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4650.0,
+      "incident": {
+        "date": "2026-09-25",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0034/claim.json",
+      "evidence_store_sha256": "7686d968bd318750e75a7b70f02ed4d242feebc78abee9d950e9553eb8086e2b"
+    },
+    {
+      "claim_id": "CLM-EVAL-0035",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 15870.0,
+      "incident": {
+        "date": "2026-11-15",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0035/claim.json",
+      "evidence_store_sha256": "9b4b91e86117b6361a360aea6fa7f3720b9ca4ebb045091a1a817f665f0a6492"
+    },
+    {
+      "claim_id": "CLM-EVAL-0036",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 7150.0,
+      "incident": {
+        "date": "2026-10-27",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0036/claim.json",
+      "evidence_store_sha256": "e104575909f5139c3bd541efb99ae3885c813701d40b36a21ea51075cf5611ef"
+    },
+    {
+      "claim_id": "CLM-EVAL-0037",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 1650.0,
+      "incident": {
+        "date": "2026-07-26",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0037/claim.json",
+      "evidence_store_sha256": "9d50413c798716970c704606125b4c623c9a205cba74b3fcb0fb72dbdbfbfd28"
+    },
+    {
+      "claim_id": "CLM-EVAL-0038",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 16830.0,
+      "incident": {
+        "date": "2026-08-12",
+        "type": "collision",
+        "description": "Collision with a stationary vehicle."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0038/claim.json",
+      "evidence_store_sha256": "0207a30a13148a8e86a4cc0cf8a718c1a36c047d737bc741b601d4c0d3df870a"
+    },
+    {
+      "claim_id": "CLM-EVAL-0039",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 1500.0,
+      "incident": {
+        "date": "2026-07-16",
+        "type": "collision",
+        "description": "Collision with a stationary vehicle."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0039/claim.json",
+      "evidence_store_sha256": "4f30329bb69bc05e278ae27dc501ba9bf4be656883dc3f6facd92af4fd25b6ef"
+    },
+    {
+      "claim_id": "CLM-EVAL-0040",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 7700.0,
+      "incident": {
+        "date": "2026-10-25",
+        "type": "collision",
+        "description": "Collision with a stationary vehicle."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0040/claim.json",
+      "evidence_store_sha256": "e56dce9ca3c11e46d704b599c3ab7451429e11b12954329d762100eed79860a7"
+    },
+    {
+      "claim_id": "CLM-EVAL-0041",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2250.0,
+      "incident": {
+        "date": "2026-09-14",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0041/claim.json",
+      "evidence_store_sha256": "39bafd78a5db6fb9731eb407b7bccb8b1ac446f1389edc31d7593a1a2cffb893"
+    },
+    {
+      "claim_id": "CLM-EVAL-0042",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 15960.0,
+      "incident": {
+        "date": "2026-07-15",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0042/claim.json",
+      "evidence_store_sha256": "b15b3138263f8a567e73a9d4f2c0dbb0b9df98ae57576224aba5db8b06350f66"
+    },
+    {
+      "claim_id": "CLM-EVAL-0043",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2500.0,
+      "incident": {
+        "date": "2026-08-10",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0043/claim.json",
+      "evidence_store_sha256": "7af9f8e45e98c5107c9c09c6a4cd0350adb4cae92c48eb78074af54b68665948"
+    },
+    {
+      "claim_id": "CLM-EVAL-0044",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4500.0,
+      "incident": {
+        "date": "2026-07-18",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json",
+      "evidence_store_sha256": "90364dcfc926e4da3798b1a3263930fba9c3fbd6e41c389a81ae5cf006a18cf6"
+    },
+    {
+      "claim_id": "CLM-EVAL-0045",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2000.0,
+      "incident": {
+        "date": "2026-11-23",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0045/claim.json",
+      "evidence_store_sha256": "a45f6ddf67b257c68d0c8ea93b7c3d042e0899504d984131783fb1d92a2b07fd"
+    },
+    {
+      "claim_id": "CLM-EVAL-0046",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 5500.0,
+      "incident": {
+        "date": "2026-10-16",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0046/claim.json",
+      "evidence_store_sha256": "b0aa019ac66b0fc4fd48ba596d3c1998f16c92c728fc687411097c0217ea8cf1"
+    },
+    {
+      "claim_id": "CLM-EVAL-0047",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 6550.0,
+      "incident": {
+        "date": "2026-09-19",
+        "type": "collision",
+        "description": "Rear impact during slow traffic."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0047/claim.json",
+      "evidence_store_sha256": "a7277c50d401699f69d3991eaedeba4f581bfc9175c1462207cc480269516436"
+    },
+    {
+      "claim_id": "CLM-EVAL-0048",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2400.0,
+      "incident": {
+        "date": "2026-09-15",
+        "type": "collision",
+        "description": "Rear impact during slow traffic."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0048/claim.json",
+      "evidence_store_sha256": "23c3e39dd3d33eb960a2dab69f9c093fa4fdde7f958311aacc4300a68c3fb19f"
+    },
+    {
+      "claim_id": "CLM-EVAL-0049",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4200.0,
+      "incident": {
+        "date": "2026-11-22",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0049/claim.json",
+      "evidence_store_sha256": "c1bd50c35f2c85f792fe5932d2dda3eee5fa35738354ac2eccf5c7f3df1cdda4"
+    },
+    {
+      "claim_id": "CLM-EVAL-0050",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 10580.0,
+      "incident": {
+        "date": "2026-08-03",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0050/claim.json",
+      "evidence_store_sha256": "2d03e59ef42aa4315555ff7d9d1483c168a69bde98ed78eb62edb978148cd3ea"
+    },
+    {
+      "claim_id": "CLM-EVAL-0051",
+      "policy_id": "POL-SYN-AUTO-002",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 5350.0,
+      "incident": {
+        "date": "2026-08-10",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0051/claim.json",
+      "evidence_store_sha256": "b53c1bee566e721c3a9b57d389561bae737dd565590e37bfed92374d20f0fbf3"
+    },
+    {
+      "claim_id": "CLM-EVAL-0052",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 5300.0,
+      "incident": {
+        "date": "2026-11-13",
+        "type": "collision",
+        "description": "Side impact during a parking maneuver."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0052/claim.json",
+      "evidence_store_sha256": "9194bb0595d9b0b11465ef1f2bf30d2783b2076855a5ecf7bf3af7c56e071f74"
+    },
+    {
+      "claim_id": "CLM-EVAL-0053",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 2850.0,
+      "incident": {
+        "date": "2026-08-04",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0053/claim.json",
+      "evidence_store_sha256": "48280cafe4a12a760803ccacc863d154c95702dd78db8f7ed722530ebd10b5e8"
+    },
+    {
+      "claim_id": "CLM-EVAL-0054",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4150.0,
+      "incident": {
+        "date": "2026-08-09",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0054/claim.json",
+      "evidence_store_sha256": "d9b6970501f4a8d1ec1dc18130ff9c0fa05691f5358bb00dd688afbe679fd002"
+    },
+    {
+      "claim_id": "CLM-EVAL-0055",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 7950.0,
+      "incident": {
+        "date": "2026-08-22",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0055/claim.json",
+      "evidence_store_sha256": "206ff3112ea8181013b2c0fb8324e9db2d28e9934fbe98a70228b2f59a8c8eca"
+    },
+    {
+      "claim_id": "CLM-EVAL-0056",
+      "policy_id": "POL-SYN-AUTO-004",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 5000.0,
+      "incident": {
+        "date": "2026-07-14",
+        "type": "mechanical_failure",
+        "description": "Engine failure without a collision."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0056/claim.json",
+      "evidence_store_sha256": "d8c5c6ed6c1ad1736fd47c37e8f141475e0aa8eb4dc22d90fb2d8d3056e41d6a"
+    },
+    {
+      "claim_id": "CLM-EVAL-0057",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 10670.0,
+      "incident": {
+        "date": "2026-09-24",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0057/claim.json",
+      "evidence_store_sha256": "517394e0785f7a55d13a2bd49cf53fcb06df5d269dbb118a35d61109ad4cb831"
+    },
+    {
+      "claim_id": "CLM-EVAL-0058",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 1600.0,
+      "incident": {
+        "date": "2026-10-22",
+        "type": "collision",
+        "description": "Collision with a stationary vehicle."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0058/claim.json",
+      "evidence_store_sha256": "943d8c71d1234f439de3820cb6329e163c16f42d791f8ddfa6ec5f0a4bb6dea8"
+    },
+    {
+      "claim_id": "CLM-EVAL-0059",
+      "policy_id": "POL-SYN-AUTO-001",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 6200.0,
+      "incident": {
+        "date": "2026-08-08",
+        "type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0059/claim.json",
+      "evidence_store_sha256": "37521f586d61dd2c93fa000d7a01803a071b2e0b1f0690277f4247acfcb1e2dc"
+    },
+    {
+      "claim_id": "CLM-EVAL-0060",
+      "policy_id": "POL-SYN-AUTO-003",
+      "domain": "auto",
+      "reported_by": "policyholder",
+      "estimated_amount_eur": 4000.0,
+      "incident": {
+        "date": "2026-08-07",
+        "type": "collision",
+        "description": "Front collision at an intersection."
+      },
+      "is_synthetic": true,
+      "source_ref": "data/evaluation/CLM-EVAL-0060/claim.json",
+      "evidence_store_sha256": "67109bec7211531f97f70f4354afdd05200f6497200de28bccecf2056aae7aca"
+    }
+  ],
+  "estimates": [
+    {
+      "claim_id": "CLM-EVAL-0001",
+      "document_id": "doc-path-d8c65bf18b82528ab5d9e50843a4162c39a787f6020980e824772e0d5e55c135",
+      "estimate_id": "CLM-EVAL-0001-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0001/estimate.pdf",
+      "file_hash": "adbf601a48dcea21a9dfa56958750a2c59009410d6f143a41cac5bc70898a677",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-09-22",
+      "amount_eur": 2350.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0003",
+      "document_id": "doc-path-64b5dc0849793fa45fad2637f8a145a6f31c29404ee7716a0860483f18dd480c",
+      "estimate_id": "CLM-EVAL-0003-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0003/estimate.pdf",
+      "file_hash": "1821583c4350a791522df758c2ebc4d75dd1d26be6df4e48d195c049fae6e6ab",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-30",
+      "amount_eur": 7300.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0004",
+      "document_id": "doc-path-548c07b756e76443f9606883765616c2e1cfd8ec9e7fd02a0d7f889b5f33ac95",
+      "estimate_id": "CLM-EVAL-0004-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0004/estimate.pdf",
+      "file_hash": "38831f843b4709ce93c36c23d16966f19e07950d648e89701bf244169065ce01",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-14",
+      "amount_eur": 4150.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0005",
+      "document_id": "doc-path-3fd8059102b12b18ca4ca999415dd9856f47bef7fa2ef183e0db0990869c46bc",
+      "estimate_id": "CLM-EVAL-0005-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0005/estimate.pdf",
+      "file_hash": "76a51064bef6103823515465794f6bfa9ee113d39d16b1985958041eabd276f6",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-24",
+      "amount_eur": 4600.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0007",
+      "document_id": "doc-path-02ae9cdb179ff36a27fb758ff92eab0ca844fe29be439c2515a8b8a42eeb790d",
+      "estimate_id": "CLM-EVAL-0007-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0007/estimate.pdf",
+      "file_hash": "e469bd2a9b3035368b6dd6692c9809e9760ad5c9b212ae451b096204c3d77565",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-17",
+      "amount_eur": 5500.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0008",
+      "document_id": "doc-path-6b5fb793abe5d4e5a34896531da557abf8afd9aec3bf527ab4f271a131a61659",
+      "estimate_id": "CLM-EVAL-0008-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0008/estimate.pdf",
+      "file_hash": "71a07a79dc59976bb61d2e8b57adbe676df6e3905b997b872ea38a785a8bd97e",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-14",
+      "amount_eur": 5500.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0009",
+      "document_id": "doc-path-faa81ba62e2fb43f0a31bcd806b767bd6854f77130ad319438348a29b07d6df0",
+      "estimate_id": "CLM-EVAL-0009-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0009/estimate.pdf",
+      "file_hash": "56f6f0a7a51d1ec9aa30ee7ec8837e3a05c024398182005da4744ab3bbe70bb9",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-01",
+      "amount_eur": 3300.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0010",
+      "document_id": "doc-path-5f51a6429be2c8732dd8736fd419e9b660558ae09423622b01ef4fba722980ec",
+      "estimate_id": "CLM-EVAL-0010-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0010/estimate.pdf",
+      "file_hash": "d7b9f0287557a04f695228bed6783adb8be501e33111452bcf2ba929f92281db",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-09-08",
+      "amount_eur": 4850.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0011",
+      "document_id": "doc-path-c10eac5315efa48eb0a15ddba037676eda8eacb838929df7f1f238f6f552c532",
+      "estimate_id": "CLM-EVAL-0011-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0011/estimate.pdf",
+      "file_hash": "a0df150ffc27f517621619384b116e5b12aa93f99de78651c7bced3901e2c99d",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-23",
+      "amount_eur": 6100.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0012",
+      "document_id": "doc-path-0afad2064ec1e7047c97995db82e9a81323e78af5a0b59dd3e1131b0d46e7da2",
+      "estimate_id": "CLM-EVAL-0012-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0012/estimate.pdf",
+      "file_hash": "aa0f9d710e217414332bf21858364fb7543a56387849a5c4072b0aaf68f67692",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-01",
+      "amount_eur": 2100.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0013",
+      "document_id": "doc-path-34018b2eb18e678d8a0df03d8316d397bde6ef095e35ff174d7bf0943391ffe2",
+      "estimate_id": "CLM-EVAL-0013-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0013/estimate.pdf",
+      "file_hash": "13cf3a3ea4996635e8551b14a6defd318a0d75bf619b54001a95deb299a67605",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-07",
+      "amount_eur": 6900.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0014",
+      "document_id": "doc-path-b50589ea0a34f671bffb0414bcbe12864001c737d79f589123de315f3d5234e3",
+      "estimate_id": "CLM-EVAL-0014-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0014/estimate.pdf",
+      "file_hash": "fb45de8b43a98165bebee728207827bda5c77fe9ad182ecb78420066c574bcef",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-11",
+      "amount_eur": 7450.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0015",
+      "document_id": "doc-path-ed6d51360f527730fa1bec92f9bd89600b7e4548457a08deb912d28f899761c9",
+      "estimate_id": "CLM-EVAL-0015-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0015/estimate.pdf",
+      "file_hash": "51dfbf806872a14e4dd9de02f48ba8bea33cd4eccca1175b6bf2fe0a8832b464",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-18",
+      "amount_eur": 2950.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0016",
+      "document_id": "doc-path-8cae048595f7a9138ea4b066583389a76ded565b00ba242392ae3e016a28417e",
+      "estimate_id": "CLM-EVAL-0016-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0016/estimate.pdf",
+      "file_hash": "bcaac1a85c827a7a559998db1bf41bd7b0174151f46aa64ca6fe784576423d5a",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-09-14",
+      "amount_eur": 2900.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0017",
+      "document_id": "doc-path-b711bae34aafd9a4245e56c60a1a7be71c4be78d917d09e311442888c1d3c8ac",
+      "estimate_id": "CLM-EVAL-0017-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0017/estimate.pdf",
+      "file_hash": "4edaebb03e8fa4073b8bfc73e75c80dd271f426ad6a7643e7415b044ca1755f9",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-14",
+      "amount_eur": 4850.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0019",
+      "document_id": "doc-path-a6b94ada3973cc692edd1f9fdc0c798f8c2839849bfc68a895c32932de8930f0",
+      "estimate_id": "CLM-EVAL-0019-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0019/estimate.pdf",
+      "file_hash": "66e0f4ab7403c178d5adfaac06f0ea75e08a69c47943256ab44c4cdc99521d78",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-12",
+      "amount_eur": 1500.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0020",
+      "document_id": "doc-path-9a183a5cc1ca2632ae68b0dfa15c4a7390143405d84bb2dd0a70e5186340a1d6",
+      "estimate_id": "CLM-EVAL-0020-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0020/estimate.pdf",
+      "file_hash": "d67bdcc0364a39e2dc8d0fd0eb7f1f8ece5d7663bb7437ad057bd8adb175d4ea",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-04",
+      "amount_eur": 6100.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0022",
+      "document_id": "doc-path-ef5ef39a7a92085efb123e60cfc1c0809ff98aa344f58565502e5a3596e98e76",
+      "estimate_id": "CLM-EVAL-0022-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0022/estimate.pdf",
+      "file_hash": "04d1dc9d3195fb7baf112ec486226d5de8740d8e75206230d60611a505b5d18a",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-09",
+      "amount_eur": 3100.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0023",
+      "document_id": "doc-path-b44f7781e6869df16ca86b9315538a8fff82e256db5d5198bc28a866cb74fcb6",
+      "estimate_id": "CLM-EVAL-0023-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0023/estimate.pdf",
+      "file_hash": "41498252019e44ea8866573cbf2fb3830af2c8d53931c22d4f8da703163f93e5",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-26",
+      "amount_eur": 4850.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0024",
+      "document_id": "doc-path-fb03f4c43b79ec309c9ff854cea09b2042388696d0c88d855ec306b337bc4c59",
+      "estimate_id": "CLM-EVAL-0024-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0024/estimate.pdf",
+      "file_hash": "e19c052f54a902a48b9d4a91c5cdf296b3fa5a6ab315b7ec0ea5eb64f66f7db4",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-19",
+      "amount_eur": 4050.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0025",
+      "document_id": "doc-path-ded8ec4f0dcca45e2cca82c8eb41f1b7425bdd43799acc63f6f3cb26a97eaef6",
+      "estimate_id": "CLM-EVAL-0025-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0025/estimate.pdf",
+      "file_hash": "2431f133b99f18a30f299ba03f479624d1f2dec06e980a81a6ae6b7aff74fd21",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-17",
+      "amount_eur": 7100.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0027",
+      "document_id": "doc-path-f36e7385d0b125e2c295e88d90d5ec80a8a7db07a9e70867d2ee7f77f1241096",
+      "estimate_id": "CLM-EVAL-0027-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0027/estimate.pdf",
+      "file_hash": "c45c443debe14121e6d68e36bb9d3dd4b19a43c884c888250536373b6fde2597",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-21",
+      "amount_eur": 4300.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0028",
+      "document_id": "doc-path-e6a5d2fcd652d0fe758667f14cf19e2679dd146413dfc3b1daddcfecabf32eaf",
+      "estimate_id": "CLM-EVAL-0028-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0028/estimate.pdf",
+      "file_hash": "83fae6f6be3664a8091e262c54c0c2b88a05d95808c703738438dfc086f6f349",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-18",
+      "amount_eur": 1900.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0029",
+      "document_id": "doc-path-a4bd354ef7a48c143bfc85d4fcc814070d2f5f46b45321253d21b94a8f1e469f",
+      "estimate_id": "CLM-EVAL-0029-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0029/estimate.pdf",
+      "file_hash": "d21604453746954dee64ab734b419a0ac7414f2a0daadcb007c75de21cb14616",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-24",
+      "amount_eur": 5050.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0030",
+      "document_id": "doc-path-6b17b2608c7cc394bb44a203de03f7ccbefc10648338efb28b0f77692105d524",
+      "estimate_id": "CLM-EVAL-0030-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0030/estimate.pdf",
+      "file_hash": "fe85f35aa69133037ff2f9ea859b2d58b07adcb9a7f88a50827cf4905bd783df",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-29",
+      "amount_eur": 7550.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0031",
+      "document_id": "doc-path-c6c1f37e8d478dbea06d479b17d45178b5dbe4b056b216c216b1a8c93ff59f24",
+      "estimate_id": "CLM-EVAL-0031-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0031/estimate.pdf",
+      "file_hash": "72e3f2ab42bef75a587cdab04b634034769afcef2399edc3b083f8d5fdb0162d",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-15",
+      "amount_eur": 2700.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0032",
+      "document_id": "doc-path-c6c427ba5c1641ad90e086fbc98bbfb86e50c54ba3d827232cc27efa3b722afd",
+      "estimate_id": "CLM-EVAL-0032-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0032/estimate.pdf",
+      "file_hash": "e197ecb66fdb0316b4a2e211840610b17f01a50c6028f848257a1114194c1c02",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-03",
+      "amount_eur": 7450.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0033",
+      "document_id": "doc-path-5d07aacb70947041fa826db7d550f7dc495a73b328fcaaa77b1c1e67871d170c",
+      "estimate_id": "CLM-EVAL-0033-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0033/estimate.pdf",
+      "file_hash": "f673918d2d8d48237d510efb906c2ae8f11ded95a5f8e55b56d3a310b9294967",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-04",
+      "amount_eur": 2250.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0035",
+      "document_id": "doc-path-e270993715dcd3041216e3ebb83b5f90e59aa963e2345b44e5485127bcfefeb1",
+      "estimate_id": "CLM-EVAL-0035-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0035/estimate.pdf",
+      "file_hash": "56e8ce75ae0a4e1e87e38a8291f6f2cc82fab224d841d4589cfd573f581a9699",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-19",
+      "amount_eur": 6900.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0036",
+      "document_id": "doc-path-9d1640b59a9f4dbc374464fc88d9e6c736be56bd629f9fe6ff9ecf054abe51ad",
+      "estimate_id": "CLM-EVAL-0036-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0036/estimate.pdf",
+      "file_hash": "e430a498806c00020ae757d2133a8ee5e1ebdf66df2f81a4e2a8ecd0ae342529",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-29",
+      "amount_eur": 7150.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0037",
+      "document_id": "doc-path-a3b775dc63bed1b13675c77ccd8232dc789f5cd901b88961cea61c09d8d1be3b",
+      "estimate_id": "CLM-EVAL-0037-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0037/estimate.pdf",
+      "file_hash": "6b7aebe0cfeaffce42dac457c2081a9ac3dc81f798f7a2389eed081607cca65c",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-20",
+      "amount_eur": 1650.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0038",
+      "document_id": "doc-path-291d21386fbeea590be17aa6078a1fe95e6fac704109ae1f40123158a1ffa335",
+      "estimate_id": "CLM-EVAL-0038-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0038/estimate.pdf",
+      "file_hash": "3caa34203ccf8c9fa85f73af6c6420b7c06c5b7b242726bb1275767e429c613a",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-16",
+      "amount_eur": 7650.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0039",
+      "document_id": "doc-path-7900ad49b8222e257d2049700356809aaefc9b33aaa20b1801b3f998c5131f8d",
+      "estimate_id": "CLM-EVAL-0039-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0039/estimate.pdf",
+      "file_hash": "0a86bc7fc2be38187e874e9dd0f4337dc6d228723b5c0e04b049418ce3703864",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-13",
+      "amount_eur": 1500.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0040",
+      "document_id": "doc-path-eee2c0e0323d6d3fb4d0e7bb6d1f1ebaa2484cca7b58ee4fa75efd5661a8321c",
+      "estimate_id": "CLM-EVAL-0040-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0040/estimate.pdf",
+      "file_hash": "d8fc090e317e676fc38001ee04a7854a09c1ce768e3136221922e29251cae24f",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-28",
+      "amount_eur": 7700.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0041",
+      "document_id": "doc-path-8d892b88f5616b28b7a2746a0cb294fc231097ef72cefaf37d9477e86928f312",
+      "estimate_id": "CLM-EVAL-0041-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0041/estimate.pdf",
+      "file_hash": "a9e47b21a0e361ec118c48d192a0b2eb2cd2e28970f292275584185e12c08824",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-09-16",
+      "amount_eur": 2250.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0042",
+      "document_id": "doc-path-3c67608513a483aedd8bb03be0a1b98ecca98d67191d1b697241f0cce880c8f7",
+      "estimate_id": "CLM-EVAL-0042-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0042/estimate.pdf",
+      "file_hash": "efdaa28941ead19fcdf4fbc7140c3874163f914a6b730c9ac1db5a0fb0200ee9",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-16",
+      "amount_eur": 7600.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0043",
+      "document_id": "doc-path-56ed940d4dae397477df2923c4ada20e73aa2a41214c96286082600e75b8275d",
+      "estimate_id": "CLM-EVAL-0043-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0043/estimate.pdf",
+      "file_hash": "4c678f0b9b6663556f87f5defb5a6fb07c65dd75d848d884b617ddddb469eea9",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-11",
+      "amount_eur": 2500.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0044",
+      "document_id": "doc-path-3f5191b910eaed26f87c1d736c6ead46a621941b558b848f3b8c5fc7f20c56bc",
+      "estimate_id": "CLM-EVAL-0044-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0044/estimate.pdf",
+      "file_hash": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-23",
+      "amount_eur": 4500.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0046",
+      "document_id": "doc-path-70b00e79621df6d9cfca1d224b4aa3af1a002164a455a88e6015a2898b2c96d4",
+      "estimate_id": "CLM-EVAL-0046-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0046/estimate.pdf",
+      "file_hash": "c2d5c70f6a3b24de70679d6a3622e306de4039387fbfc99112c5235a0f4c8ca6",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-08",
+      "amount_eur": 5500.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0047",
+      "document_id": "doc-path-79925e4a0807a0d558663e583fc30072f662e50c46ec8c9291b23d5e91192509",
+      "estimate_id": "CLM-EVAL-0047-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0047/estimate.pdf",
+      "file_hash": "f4dee49e873f5f8d62122463dec02b5458023327a651d978b2f4b90b2c1167c4",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-09-21",
+      "amount_eur": 6550.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0048",
+      "document_id": "doc-path-e2ebe57c01c04a34b990f520064e0086cd254ee244f725bcb160dbd6e7e0d6da",
+      "estimate_id": "CLM-EVAL-0048-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0048/estimate.pdf",
+      "file_hash": "f11ed0bbaa760fea9d48c4534b15e7e4136dd73c150e8738856a68f334d8e616",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-09-10",
+      "amount_eur": 2400.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0049",
+      "document_id": "doc-path-f563fe9c2e11a1655648047bc8ff7c37e432ac78134456a5941fc73d053e8e6e",
+      "estimate_id": "CLM-EVAL-0049-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0049/estimate.pdf",
+      "file_hash": "8ef0efdd213fe52a4a09f38e9508d308d8d9fe961f6c2f4d003ba4970a5da0ea",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-23",
+      "amount_eur": 4200.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0050",
+      "document_id": "doc-path-7d9a8edcad4f756782d47ad13af7c916c54d10b649bf11f941baaad7ea183304",
+      "estimate_id": "CLM-EVAL-0050-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0050/estimate.pdf",
+      "file_hash": "1bde302f89d23a8e54bfc416c3d1fbb74823b10ce05592618afa680794316f24",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-06",
+      "amount_eur": 4600.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0051",
+      "document_id": "doc-path-e14f31f7768ca5f69021bff77a9a294fa42460b816f2cad7583979704c141646",
+      "estimate_id": "CLM-EVAL-0051-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0051/estimate.pdf",
+      "file_hash": "5609560638719567df851fffd30f71457920097848f865c2dbcc670a8e3bc59f",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-14",
+      "amount_eur": 5350.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0052",
+      "document_id": "doc-path-b009cf7ae1adb621348a3f97d6564ddebfdf731ba5f8437d738e5e6b7d74b703",
+      "estimate_id": "CLM-EVAL-0052-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0052/estimate.pdf",
+      "file_hash": "0a0c574523f4e34f2fba87d447614442ea3117daec465ba3f6dd49620de0f581",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-11-14",
+      "amount_eur": 5300.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0053",
+      "document_id": "doc-path-dbed52998f821b01a08c0f012c521631d9f235f86e69066b15b980bf259e6b96",
+      "estimate_id": "CLM-EVAL-0053-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0053/estimate.pdf",
+      "file_hash": "4021ee6f5cde919e44e9d855bb01e6fc95809e1f9aaec708cedcc9e1d23ad9ec",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-07",
+      "amount_eur": 2850.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0054",
+      "document_id": "doc-path-92043aeade0299252522dba0a59599949c80cb5637421e2e95ce9caff5b634a3",
+      "estimate_id": "CLM-EVAL-0054-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0054/estimate.pdf",
+      "file_hash": "a9801846dd8c3f622fb6b8a9adc45de398a0eb33fcb8c8539b51d8eebb9fc7b9",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-12",
+      "amount_eur": 4150.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0055",
+      "document_id": "doc-path-4ed9b09cc962b9512b96207936b9546d5298f94577f7f64e6a243cfd94881381",
+      "estimate_id": "CLM-EVAL-0055-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0055/estimate.pdf",
+      "file_hash": "19abeceed52b6cce0a52e2a6935e20a04d5619079d0889e39a1593758f6b2b12",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-28",
+      "amount_eur": 7950.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0056",
+      "document_id": "doc-path-051e4900bb95cecd32d78d97709facc42752f94f89d74762ece05624a5c8c63d",
+      "estimate_id": "CLM-EVAL-0056-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0056/estimate.pdf",
+      "file_hash": "8fe7871e4b3fa2412d1bf6eb2d773793275ea2f78b64268c31e5c914a8371099",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-07-15",
+      "amount_eur": 5000.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0057",
+      "document_id": "doc-path-e557265b1ab7c95af359aa4d07ab18ef9b923f7a67452868986763399afb512b",
+      "estimate_id": "CLM-EVAL-0057-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0057/estimate.pdf",
+      "file_hash": "39b9ff9f339ff68cbaf8cd3ea098b0fd2d865ccc92ccc1b653bbbb96aa9bc7c8",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-01",
+      "amount_eur": 4850.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0058",
+      "document_id": "doc-path-398aa5abc88068cfa7a78e6d676292e5435a4b514336dec3c93442c493b7d5bd",
+      "estimate_id": "CLM-EVAL-0058-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0058/estimate.pdf",
+      "file_hash": "b345d010fbcfd2a72f283f67ebe545f7b29aa69a5da364558cd715a7a0b3ab5e",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-10-27",
+      "amount_eur": 1600.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0059",
+      "document_id": "doc-path-90e4d86b606ad6eceb02b4f88202fa542d55eacafe9842bdbc1b7cc15a3a3ea9",
+      "estimate_id": "CLM-EVAL-0059-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0059/estimate.pdf",
+      "file_hash": "800aa2b984ea622b5cca14d02991d471d365047d07ce2d55740dce45c2744b2c",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-13",
+      "amount_eur": 6200.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    },
+    {
+      "claim_id": "CLM-EVAL-0060",
+      "document_id": "doc-path-8487d7548d18850d5d1ce1b2078674ab4972165298b6f4fda49897ed8fb0fa42",
+      "estimate_id": "CLM-EVAL-0060-EST-001",
+      "source_path": "data/evaluation/CLM-EVAL-0060/estimate.pdf",
+      "file_hash": "47533d1a6dc867e93177ec174f0bdd281735daef8d7873f229db7f9b04ecadac",
+      "file_format": "pdf",
+      "document_type": "repair_estimate",
+      "date": "2026-08-11",
+      "amount_eur": 2000.0,
+      "is_synthetic": true,
+      "is_mock": false,
+      "evidence_ids": [
+        "ev-pdf-estimate-amount",
+        "ev-pdf-estimate-date"
+      ]
+    }
+  ]
+}
