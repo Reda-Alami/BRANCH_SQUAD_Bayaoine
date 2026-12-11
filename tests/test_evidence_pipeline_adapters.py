@@ -387,3 +387,162 @@ def test_missing_currency_blocks_repair_aliases(workspace):
     )
 
     assert store["consistency"]["status"] == "ambiguous"
+
+
+def save_dynamic_claim(claim, source):
+
+    claim["claim_origin"] = "user_created"
+
+    (ROOT / source).write_text(
+        json.dumps(claim, indent=2),
+        encoding="utf-8"
+    )
+
+
+def test_dynamic_cross_claim_attachment(workspace):
+
+    claim, source = create_claim(workspace)
+
+    with TemporaryDirectory(
+        prefix="other-claim-",
+        dir=ROOT / "data"
+    ) as directory:
+
+        external = Path(directory) / "external.pdf"
+
+        external.write_bytes(
+            (workspace / "report.pdf").read_bytes()
+        )
+
+        claim["attachments"].append(
+            "../" + external.parent.name + "/external.pdf"
+        )
+
+        save_dynamic_claim(claim, source)
+
+        store, documents = process_claim(claim, source)
+
+        assert len(documents) == 3
+
+        assert "invalid_attachment_path" in (
+            store["consistency"]["issues"]
+        )
+
+
+def test_dynamic_absolute_external_path(workspace):
+
+    claim, source = create_claim(workspace)
+
+    with TemporaryDirectory() as directory:
+
+        external = Path(directory) / "external.pdf"
+
+        external.write_bytes(
+            (workspace / "report.pdf").read_bytes()
+        )
+
+        claim["attachments"].append(
+            str(external.resolve())
+        )
+
+        save_dynamic_claim(claim, source)
+
+        store, documents = process_claim(claim, source)
+
+        assert len(documents) == 3
+
+        assert "invalid_attachment_path" in (
+            store["consistency"]["issues"]
+        )
+
+
+def test_dynamic_symlink_escape(workspace):
+
+    claim, source = create_claim(workspace)
+
+    with TemporaryDirectory() as directory:
+
+        external = Path(directory) / "external.pdf"
+
+        external.write_bytes(
+            (workspace / "report.pdf").read_bytes()
+        )
+
+        link = workspace / "linked.pdf"
+        link.symlink_to(external)
+
+        claim["attachments"].append("linked.pdf")
+
+        save_dynamic_claim(claim, source)
+
+        store, documents = process_claim(claim, source)
+
+        assert len(documents) == 3
+
+        assert "invalid_attachment_path" in (
+            store["consistency"]["issues"]
+        )
+
+
+def test_dynamic_duplicate_content(workspace):
+
+    claim, source = create_claim(workspace)
+
+    duplicate = workspace / "duplicate.pdf"
+
+    duplicate.write_bytes(
+        (workspace / "report.pdf").read_bytes()
+    )
+
+    claim["attachments"].append("duplicate.pdf")
+
+    save_dynamic_claim(claim, source)
+
+    store, documents = process_claim(claim, source)
+
+    assert len(documents) == 3
+
+    assert "duplicate_attachment_content" in (
+        store["consistency"]["issues"]
+    )
+
+
+def test_dynamic_unsupported_attachment(workspace):
+
+    claim, source = create_claim(workspace)
+
+    (workspace / "unsupported.txt").write_text(
+        "Unsupported attachment test",
+        encoding="utf-8"
+    )
+
+    claim["attachments"].append("unsupported.txt")
+
+    save_dynamic_claim(claim, source)
+
+    store, documents = process_claim(claim, source)
+
+    assert len(documents) == 3
+
+    assert "unsupported_dynamic_attachment" in (
+        store["consistency"]["issues"]
+    )
+
+
+def test_dynamic_missing_attachment(workspace):
+
+    claim, source = create_claim(workspace)
+
+    claim["attachments"].append("missing.pdf")
+
+    save_dynamic_claim(claim, source)
+
+    store, documents = process_claim(claim, source)
+
+    assert len(documents) == 3
+
+    assert "missing_attachment:missing.pdf" in (
+        store["consistency"]["issues"]
+    )
+
+    assert store["consistency"]["status"] == "ambiguous"
