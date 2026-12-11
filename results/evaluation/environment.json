@@ -1,0 +1,34 @@
+{
+  "reference_git_commit": "884bdcfe032fbed0f3edc506954c710b8e2301ee",
+  "git_working_tree_clean": false,
+  "python": "3.11.14",
+  "operating_system": "Darwin",
+  "os_version": "12.7.6",
+  "architecture": "x86_64",
+  "logical_cpu_count": 4,
+  "physical_cpu_count": 2,
+  "ram_gib": 8.0,
+  "dependencies": {
+    "torch": "2.2.2",
+    "torchvision": "0.17.2",
+    "ultralytics": "8.4.231",
+    "numpy": "1.26.4",
+    "opencv-python": "4.10.0.84",
+    "PyMuPDF": "1.26.1",
+    "pytesseract": "0.3.13",
+    "Pillow": "13.0.0",
+    "reportlab": "5.1.3",
+    "neo4j": "6.4.1",
+    "pydantic": "2.14.4",
+    "jsonschema": "4.26.0",
+    "pytest": "9.2.0",
+    "psutil": "7.2.2"
+  },
+  "sha256": {
+    "evaluation/datasets/manifest.json": "395e0dc5089cbe5d473ebac2e3a5edf501909163cad85401e8454f5f5c38261b",
+    "evaluation/datasets/visual/manifest.json": "e43e53b143c32f0d5437812b1b0a548b3018e8872f1bcf53365406fcf7896904",
+    "evaluation/ground_truth/expected_reviewed.json": "0967b22c0adc6178477daf86da46fab7adb096aed46f3c8eaabe7e464c4d4064",
+    "evaluation/ground_truth/visual_expected.json": "6a20e380260866625adb71bb382259cb99e2a8b762da97697a1ccd922d935e63",
+    "models/vision/yolo11s_seg_v1_best.pt": "4e728c654339d21c970004740658db33693557ffdd939bb130b2a2791311adaf"
+  }
+}

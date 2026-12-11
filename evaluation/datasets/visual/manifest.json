@@ -1,0 +1,147 @@
+{
+  "dataset_version": "1.0",
+  "evaluation_mode": "controlled_visual",
+  "seed": 42,
+  "claims": [
+    {
+      "claim_id": "CLM-EVAL-VIS-0001",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0001.json",
+      "sha256": "fc8c6b15f25d878ba037ca1c472ace6fcc43be002cccab748eedf9a8785a7c8b",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0002",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0002.json",
+      "sha256": "d8171b877807e497aba8ca590b7aad0b4eefd1e26c4c5bac72706f18946ec4a9",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0003",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0003.json",
+      "sha256": "57d712d8046c63d7f49ece9df10e38088cb159fa0f728a40ac6285ba1ebdd486",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0004",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0004.json",
+      "sha256": "76d4d12af186b1c96af650b5efb98f8fb97cbada689178afe8a4cce244dcb3e1",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0005",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0005.json",
+      "sha256": "7f61a766e871397ebd72bb79608a06b010ae627b6b8ae1d0e471485ce0fbfc83",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0006",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0006.json",
+      "sha256": "822e9c4250a220fbf02b457fc97b5e4881a04e98e904c4f127ec3dc463271824",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0007",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0007.json",
+      "sha256": "57696db57e0be298d90507d7d1a8ebc1823099eb1935382a7ca2325ab47030b3",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0008",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0008.json",
+      "sha256": "3e9618edb386301f673081033b85f277a4a4d67d7be749d3bbe17adee75b4a89",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0009",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0009.json",
+      "sha256": "c600346a6aac85c8ad41b777738a1da924a453ab23f6cbc8dfe9a153dbfac895",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0010",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0010.json",
+      "sha256": "52aed00868fd81b5a7f73151543bc8404eb6e92e5257519d34b6d177e075ef21",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0011",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0011.json",
+      "sha256": "58ef878ba0f5e732824986e12da8013f69a0957b8905bdcfa10620a5e8053bc6",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0012",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0012.json",
+      "sha256": "2d7d195f9d6c99e344687d5ea1a6e94937cadd91cea60d57c7a743e382ea144c",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0013",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0013.json",
+      "sha256": "4940f138c59c6ad8d2fa48b3530ca734527040d89bb966d52787bee755ac87ac",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0014",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0014.json",
+      "sha256": "5cee8900389455e3d100419ea3ce4095512386661dfe9ad3b9633f6a1a4e6832",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0015",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0015.json",
+      "sha256": "bd2c68f5b79c8a35ba01867872783044402b8cce61e98b8169e61639440a8e38",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0016",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0016.json",
+      "sha256": "c7186d99f2a80735a8a5eab2577b56ad8e3e324436195c5518043d015c3d378c",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0017",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0017.json",
+      "sha256": "1c59736b1480e9917127f846e2cd564783dcefae9c94faec416b0bac70296827",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0018",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0018.json",
+      "sha256": "1f5db9ed273a18b0532b4ed08587de7f8a5b3cae62204bdb3492b52078f88eac",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0019",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0019.json",
+      "sha256": "a853e7643660d313812d8bedccd6fcdd5d76afaf4a4c0c54fb679666b81fb99d",
+      "is_mock": true,
+      "is_synthetic": true
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0020",
+      "source_ref": "evaluation/datasets/visual/CLM-EVAL-VIS-0020.json",
+      "sha256": "3702df0a9b1c8a3d486f6e7bb575aa82037646cde236f6d6054cac4caf47d103",
+      "is_mock": true,
+      "is_synthetic": true
+    }
+  ]
+}

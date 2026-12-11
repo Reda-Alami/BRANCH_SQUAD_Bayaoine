@@ -1,0 +1,59 @@
+{
+  "experiment": "independent_evidence_pipeline",
+  "git_commit": "55af4653a072228f182f561a10aa7433edd58306",
+  "architecture": "x86_64",
+  "manifest_sha256": "395e0dc5089cbe5d473ebac2e3a5edf501909163cad85401e8454f5f5c38261b",
+  "is_synthetic": true,
+  "ground_truth_accessed": false,
+  "neo4j_accessed": false,
+  "total_claims": 60,
+  "successful_claims": 60,
+  "failed_claims": 0,
+  "success_rate": 1.0,
+  "total_evidences": 1794,
+  "evidence_distribution": {
+    "form": 480,
+    "pdf": 1314
+  },
+  "processed_documents": 173,
+  "document_status_distribution": {
+    "success": 170,
+    "needs_human_review": 3
+  },
+  "consistency_distribution": {
+    "consistent": 53,
+    "ambiguous": 7
+  },
+  "evidence_readiness": {
+    "R01_evidence_available": 53,
+    "R02_evidence_available": 53,
+    "R03_declaration_available": 60,
+    "R03_damage_nodes_available": 0,
+    "R04_document_candidates_available": 57
+  },
+  "issue_distribution": {
+    "missing_usable_repair_estimate": 7,
+    "missing_field:currency": 3,
+    "needs_human_review": 3
+  },
+  "initialization_ms": 17.802359001507284,
+  "latency": {
+    "samples": 60,
+    "unit": "milliseconds",
+    "mean": 29.497383216767048,
+    "median": 27.79281200037076,
+    "min": 18.00640700093936,
+    "max": 85.08326800074428,
+    "p95": 42.406772200138214,
+    "p99": 63.39282188040657
+  },
+  "first_successful_claim_latency_ms": 85.08326800074428,
+  "total_runtime_seconds": 1.9802578300004825,
+  "successful_claims_per_second": 30.29908484188919,
+  "memory": {
+    "initial_rss_mib": 90.328125,
+    "peak_sampled_rss_mib": 93.1171875,
+    "final_rss_mib": 93.06640625,
+    "sampling_interval_ms": 20
+  }
+}

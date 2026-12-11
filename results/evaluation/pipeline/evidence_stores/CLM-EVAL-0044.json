@@ -1,0 +1,1390 @@
+{
+  "evidence_store": {
+    "claim_id": "CLM-EVAL-0044",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/incident/date",
+        "claim": "Declared incident date: 2026-07-18",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_date": "2026-07-18",
+          "field": "incident_date",
+          "value": "2026-07-18",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/date"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/incident/type",
+        "claim": "Declared incident type: collision",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_type": "collision",
+          "field": "incident_type",
+          "value": "collision",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/type"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-amount",
+        "source_type": "form",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/estimated_amount_eur",
+        "claim": "Declared repair amount in EUR: 4500.0",
+        "confidence": 1.0,
+        "attributes": {
+          "amount_eur": 4500.0,
+          "field": "estimated_amount_eur",
+          "value": 4500.0,
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/estimated_amount_eur"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-policy-id",
+        "source_type": "form",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/policy_id",
+        "claim": "Declared insurance policy identifier: POL-SYN-AUTO-001",
+        "confidence": 1.0,
+        "attributes": {
+          "policy_id": "POL-SYN-AUTO-001",
+          "field": "policy_id",
+          "value": "POL-SYN-AUTO-001",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/policy_id"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-description",
+        "source_type": "form",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/incident/description",
+        "claim": "Declared incident description: Lateral impact while parking.",
+        "confidence": 1.0,
+        "attributes": {
+          "incident_description": "Lateral impact while parking.",
+          "field": "incident_description",
+          "value": "Lateral impact while parking.",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/incident/description"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-reported-by",
+        "source_type": "form",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/reported_by",
+        "claim": "Declared reporting party: policyholder",
+        "confidence": 1.0,
+        "attributes": {
+          "reported_by": "policyholder",
+          "field": "reported_by",
+          "value": "policyholder",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/reported_by"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-domain",
+        "source_type": "form",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/domain",
+        "claim": "Declared insurance domain: auto",
+        "confidence": 1.0,
+        "attributes": {
+          "domain": "auto",
+          "field": "domain",
+          "value": "auto",
+          "validation_status": "valid",
+          "verification_status": "self_reported",
+          "confidence_kind": "extraction_certainty",
+          "is_synthetic": true,
+          "source_pointers": [
+            "/domain"
+          ],
+          "form_review_required": false
+        }
+      },
+      {
+        "evidence_id": "ev-form-declared-damage",
+        "source_type": "form",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/declared_damage_types",
+        "claim": "Declared damage categories: tear",
+        "confidence": 1.0,
+        "attributes": {
+          "declared_damage_types": [
+            "tear"
+          ],
+          "declaration_exhaustive": true,
+          "declaration_exhaustive_source_ref": "data/evaluation/CLM-EVAL-0044/claim.json#/declaration_exhaustive",
+          "is_synthetic": true,
+          "is_mock": false,
+          "verification_status": "self_reported",
+          "confidence_kind": "exact_structured_extraction"
+        }
+      },
+      {
+        "evidence_id": "ev-doc-793f3472aaa112999e68-document-type",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/report.pdf#page=1",
+        "claim": "The document states the document type as accident_report.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_report",
+          "field": "document_type",
+          "value": "accident_report",
+          "raw_value": null,
+          "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+          "document_id": "DOC-CLM-EVAL-0044-REPORT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-55dfae49028397b7e9cd-document-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/report.pdf#page=1",
+        "claim": "The document states the document identifier as DOC-CLM-EVAL-0044-REPORT.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_report",
+          "field": "document_id",
+          "value": "DOC-CLM-EVAL-0044-REPORT",
+          "document_id": "DOC-CLM-EVAL-0044-REPORT",
+          "raw_value": "DOC-CLM-EVAL-0044-REPORT",
+          "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-de3bc00f82ddb99d622b-claim-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/report.pdf#page=1",
+        "claim": "The document states the claim identifier as CLM-EVAL-0044.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_report",
+          "field": "claim_id",
+          "value": "CLM-EVAL-0044",
+          "claim_id": "CLM-EVAL-0044",
+          "raw_value": "CLM-EVAL-0044",
+          "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+          "document_id": "DOC-CLM-EVAL-0044-REPORT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-43878c089230e70fa66d-policy-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/report.pdf#page=1",
+        "claim": "The document states the policy identifier as POL-SYN-AUTO-001.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_report",
+          "field": "policy_id",
+          "value": "POL-SYN-AUTO-001",
+          "policy_id": "POL-SYN-AUTO-001",
+          "raw_value": "POL-SYN-AUTO-001",
+          "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+          "document_id": "DOC-CLM-EVAL-0044-REPORT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-0286cfdbf35d32e62c32-incident-date",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/report.pdf#page=1",
+        "claim": "The document states the incident date as 2026-07-18.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_report",
+          "field": "incident_date",
+          "value": "2026-07-18",
+          "incident_date": "2026-07-18",
+          "raw_value": "2026-07-18",
+          "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+          "document_id": "DOC-CLM-EVAL-0044-REPORT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true,
+          "fact_type": "incident_date",
+          "fact_value": "2026-07-18",
+          "same_claim_context_confirmed": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-dc454fe50c9d780ea8e6-incident-type",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/report.pdf#page=1",
+        "claim": "The document states the incident type as collision.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_report",
+          "field": "incident_type",
+          "value": "collision",
+          "incident_type": "collision",
+          "raw_value": "collision",
+          "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+          "document_id": "DOC-CLM-EVAL-0044-REPORT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-72e38fe1e11e4ce51dfa-description",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/report.pdf#page=1",
+        "claim": "The document states the incident description as Lateral impact while parking..",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_report",
+          "field": "description",
+          "value": "Lateral impact while parking.",
+          "description": "Lateral impact while parking.",
+          "raw_value": "Lateral impact while parking.",
+          "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+          "document_id": "DOC-CLM-EVAL-0044-REPORT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-fbf8e8f893ec89c7880f-document-type",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/statement.pdf#page=1",
+        "claim": "The document states the document type as accident_statement.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_statement",
+          "field": "document_type",
+          "value": "accident_statement",
+          "raw_value": null,
+          "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+          "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-a39ce1a6ba560b69185b-document-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/statement.pdf#page=1",
+        "claim": "The document states the document identifier as DOC-CLM-EVAL-0044-STATEMENT.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_statement",
+          "field": "document_id",
+          "value": "DOC-CLM-EVAL-0044-STATEMENT",
+          "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+          "raw_value": "DOC-CLM-EVAL-0044-STATEMENT",
+          "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-51a30a27dfafdbf26d6e-claim-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/statement.pdf#page=1",
+        "claim": "The document states the claim identifier as CLM-EVAL-0044.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_statement",
+          "field": "claim_id",
+          "value": "CLM-EVAL-0044",
+          "claim_id": "CLM-EVAL-0044",
+          "raw_value": "CLM-EVAL-0044",
+          "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+          "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-46076290b0fb8ba1bf48-policy-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/statement.pdf#page=1",
+        "claim": "The document states the policy identifier as POL-SYN-AUTO-001.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_statement",
+          "field": "policy_id",
+          "value": "POL-SYN-AUTO-001",
+          "policy_id": "POL-SYN-AUTO-001",
+          "raw_value": "POL-SYN-AUTO-001",
+          "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+          "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-f0bb39602bc20b69a2fe-incident-date",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/statement.pdf#page=1",
+        "claim": "The document states the incident date as 2026-07-18.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_statement",
+          "field": "incident_date",
+          "value": "2026-07-18",
+          "incident_date": "2026-07-18",
+          "raw_value": "2026-07-18",
+          "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+          "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true,
+          "fact_type": "incident_date",
+          "fact_value": "2026-07-18",
+          "same_claim_context_confirmed": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-bde0fdb10dd74f0549fc-incident-type",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/statement.pdf#page=1",
+        "claim": "The document states the incident type as collision.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_statement",
+          "field": "incident_type",
+          "value": "collision",
+          "incident_type": "collision",
+          "raw_value": "collision",
+          "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+          "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-b16786217eeccd52bade-description",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/statement.pdf#page=1",
+        "claim": "The document states the incident description as Lateral impact while parking..",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "accident_statement",
+          "field": "description",
+          "value": "Lateral impact while parking.",
+          "description": "Lateral impact while parking.",
+          "raw_value": "Lateral impact while parking.",
+          "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+          "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-d1d139cefe17ddb1a8fc-document-type",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the document type as repair_estimate.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "document_type",
+          "value": "repair_estimate",
+          "raw_value": null,
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-0a29fd81a974249ea104-document-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the document identifier as DOC-CLM-EVAL-0044-ESTIMATE.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "document_id",
+          "value": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "raw_value": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-9419623720d2df522681-claim-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the claim identifier as CLM-EVAL-0044.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "claim_id",
+          "value": "CLM-EVAL-0044",
+          "claim_id": "CLM-EVAL-0044",
+          "raw_value": "CLM-EVAL-0044",
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-36d18eff461515e854dc-policy-id",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the policy identifier as POL-SYN-AUTO-001.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "policy_id",
+          "value": "POL-SYN-AUTO-001",
+          "policy_id": "POL-SYN-AUTO-001",
+          "raw_value": "POL-SYN-AUTO-001",
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-1a97fe246476a902373b-issue-date",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the issue date as 2026-07-23.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "issue_date",
+          "value": "2026-07-23",
+          "issue_date": "2026-07-23",
+          "raw_value": "2026-07-23",
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-c1b8269e299c7978397e-total-amount",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the total repair amount in EUR as 4500.0.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "total_amount",
+          "value": 4500.0,
+          "amount_eur": 4500.0,
+          "raw_value": "4500.00 EUR",
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-doc-4946cb0e77fa6ae45adc-currency",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the currency as EUR.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "currency",
+          "value": "EUR",
+          "currency": "EUR",
+          "raw_value": "EUR",
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the total repair amount in EUR as 4500.0.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "total_amount",
+          "value": 4500.0,
+          "amount_eur": 4500.0,
+          "raw_value": "4500.00 EUR",
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true,
+          "original_evidence_id": "ev-doc-c1b8269e299c7978397e-total-amount",
+          "is_derived": true
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "data/evaluation/CLM-EVAL-0044/estimate.pdf#page=1",
+        "claim": "The document states the issue date as 2026-07-23.",
+        "confidence": 0.99,
+        "attributes": {
+          "document_type": "repair_estimate",
+          "field": "issue_date",
+          "value": "2026-07-23",
+          "issue_date": "2026-07-23",
+          "raw_value": "2026-07-23",
+          "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+          "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+          "page_number": 1,
+          "extraction_method": "digital_pdf",
+          "validation_status": "valid",
+          "document_review_required": false,
+          "confidence_kind": "heuristic",
+          "ownership_verified": true,
+          "attachment_link_verified": false,
+          "is_synthetic": true,
+          "estimate_date": "2026-07-23",
+          "original_evidence_id": "ev-doc-1a97fe246476a902373b-issue-date",
+          "is_derived": true
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.0,
+      "signals": []
+    },
+    "consistency": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  "document_results": [
+    {
+      "agent": "document_agent",
+      "claim_id": "CLM-EVAL-0044",
+      "filename": "report.pdf",
+      "status": "success",
+      "document_format": "digital",
+      "document_type": "accident_report",
+      "extraction_method": "digital_pdf",
+      "ocr_confidence": null,
+      "ownership_verified": true,
+      "fields": {
+        "document_type": "accident_report",
+        "document_id": "DOC-CLM-EVAL-0044-REPORT",
+        "claim_id": "CLM-EVAL-0044",
+        "policy_id": "POL-SYN-AUTO-001",
+        "incident_date": "2026-07-18",
+        "incident_type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "evidences": [
+        {
+          "evidence_id": "ev-doc-793f3472aaa112999e68-document-type",
+          "source_type": "pdf",
+          "source_ref": "report.pdf#page=1",
+          "claim": "The document states the document type as accident_report.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_report",
+            "field": "document_type",
+            "value": "accident_report",
+            "raw_value": null,
+            "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+            "document_id": "DOC-CLM-EVAL-0044-REPORT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-55dfae49028397b7e9cd-document-id",
+          "source_type": "pdf",
+          "source_ref": "report.pdf#page=1",
+          "claim": "The document states the document identifier as DOC-CLM-EVAL-0044-REPORT.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_report",
+            "field": "document_id",
+            "value": "DOC-CLM-EVAL-0044-REPORT",
+            "document_id": "DOC-CLM-EVAL-0044-REPORT",
+            "raw_value": "DOC-CLM-EVAL-0044-REPORT",
+            "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-de3bc00f82ddb99d622b-claim-id",
+          "source_type": "pdf",
+          "source_ref": "report.pdf#page=1",
+          "claim": "The document states the claim identifier as CLM-EVAL-0044.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_report",
+            "field": "claim_id",
+            "value": "CLM-EVAL-0044",
+            "claim_id": "CLM-EVAL-0044",
+            "raw_value": "CLM-EVAL-0044",
+            "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+            "document_id": "DOC-CLM-EVAL-0044-REPORT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-43878c089230e70fa66d-policy-id",
+          "source_type": "pdf",
+          "source_ref": "report.pdf#page=1",
+          "claim": "The document states the policy identifier as POL-SYN-AUTO-001.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_report",
+            "field": "policy_id",
+            "value": "POL-SYN-AUTO-001",
+            "policy_id": "POL-SYN-AUTO-001",
+            "raw_value": "POL-SYN-AUTO-001",
+            "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+            "document_id": "DOC-CLM-EVAL-0044-REPORT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-0286cfdbf35d32e62c32-incident-date",
+          "source_type": "pdf",
+          "source_ref": "report.pdf#page=1",
+          "claim": "The document states the incident date as 2026-07-18.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_report",
+            "field": "incident_date",
+            "value": "2026-07-18",
+            "incident_date": "2026-07-18",
+            "raw_value": "2026-07-18",
+            "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+            "document_id": "DOC-CLM-EVAL-0044-REPORT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-dc454fe50c9d780ea8e6-incident-type",
+          "source_type": "pdf",
+          "source_ref": "report.pdf#page=1",
+          "claim": "The document states the incident type as collision.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_report",
+            "field": "incident_type",
+            "value": "collision",
+            "incident_type": "collision",
+            "raw_value": "collision",
+            "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+            "document_id": "DOC-CLM-EVAL-0044-REPORT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-72e38fe1e11e4ce51dfa-description",
+          "source_type": "pdf",
+          "source_ref": "report.pdf#page=1",
+          "claim": "The document states the incident description as Lateral impact while parking..",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_report",
+            "field": "description",
+            "value": "Lateral impact while parking.",
+            "description": "Lateral impact while parking.",
+            "raw_value": "Lateral impact while parking.",
+            "document_sha256": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+            "document_id": "DOC-CLM-EVAL-0044-REPORT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        }
+      ],
+      "consistency": {
+        "status": "consistent",
+        "issues": []
+      },
+      "errors": [],
+      "processing_time_seconds": 0.004964,
+      "classification": {
+        "document_type": "accident_report",
+        "candidate_type": "accident_report",
+        "confidence": 0.75,
+        "classification_score": 15,
+        "score_margin": 10,
+        "scores": {
+          "repair_estimate": 0,
+          "accident_statement": 5,
+          "accident_report": 15,
+          "insurance_policy": 0
+        },
+        "matched_rules": [
+          {
+            "pattern": "\\baccident report\\b",
+            "weight": 10
+          },
+          {
+            "pattern": "\\bincident date\\b",
+            "weight": 2
+          },
+          {
+            "pattern": "\\bincident type\\b",
+            "weight": 2
+          },
+          {
+            "pattern": "\\bdescription\\b",
+            "weight": 1
+          }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000118
+      },
+      "validation": {
+        "missing_fields": [],
+        "invalid_fields": [],
+        "contradictions": []
+      }
+    },
+    {
+      "agent": "document_agent",
+      "claim_id": "CLM-EVAL-0044",
+      "filename": "statement.pdf",
+      "status": "success",
+      "document_format": "digital",
+      "document_type": "accident_statement",
+      "extraction_method": "digital_pdf",
+      "ocr_confidence": null,
+      "ownership_verified": true,
+      "fields": {
+        "document_type": "accident_statement",
+        "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+        "claim_id": "CLM-EVAL-0044",
+        "policy_id": "POL-SYN-AUTO-001",
+        "incident_date": "2026-07-18",
+        "incident_type": "collision",
+        "description": "Lateral impact while parking."
+      },
+      "evidences": [
+        {
+          "evidence_id": "ev-doc-fbf8e8f893ec89c7880f-document-type",
+          "source_type": "pdf",
+          "source_ref": "statement.pdf#page=1",
+          "claim": "The document states the document type as accident_statement.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_statement",
+            "field": "document_type",
+            "value": "accident_statement",
+            "raw_value": null,
+            "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+            "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-a39ce1a6ba560b69185b-document-id",
+          "source_type": "pdf",
+          "source_ref": "statement.pdf#page=1",
+          "claim": "The document states the document identifier as DOC-CLM-EVAL-0044-STATEMENT.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_statement",
+            "field": "document_id",
+            "value": "DOC-CLM-EVAL-0044-STATEMENT",
+            "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+            "raw_value": "DOC-CLM-EVAL-0044-STATEMENT",
+            "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-51a30a27dfafdbf26d6e-claim-id",
+          "source_type": "pdf",
+          "source_ref": "statement.pdf#page=1",
+          "claim": "The document states the claim identifier as CLM-EVAL-0044.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_statement",
+            "field": "claim_id",
+            "value": "CLM-EVAL-0044",
+            "claim_id": "CLM-EVAL-0044",
+            "raw_value": "CLM-EVAL-0044",
+            "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+            "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-46076290b0fb8ba1bf48-policy-id",
+          "source_type": "pdf",
+          "source_ref": "statement.pdf#page=1",
+          "claim": "The document states the policy identifier as POL-SYN-AUTO-001.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_statement",
+            "field": "policy_id",
+            "value": "POL-SYN-AUTO-001",
+            "policy_id": "POL-SYN-AUTO-001",
+            "raw_value": "POL-SYN-AUTO-001",
+            "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+            "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-f0bb39602bc20b69a2fe-incident-date",
+          "source_type": "pdf",
+          "source_ref": "statement.pdf#page=1",
+          "claim": "The document states the incident date as 2026-07-18.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_statement",
+            "field": "incident_date",
+            "value": "2026-07-18",
+            "incident_date": "2026-07-18",
+            "raw_value": "2026-07-18",
+            "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+            "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-bde0fdb10dd74f0549fc-incident-type",
+          "source_type": "pdf",
+          "source_ref": "statement.pdf#page=1",
+          "claim": "The document states the incident type as collision.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_statement",
+            "field": "incident_type",
+            "value": "collision",
+            "incident_type": "collision",
+            "raw_value": "collision",
+            "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+            "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-b16786217eeccd52bade-description",
+          "source_type": "pdf",
+          "source_ref": "statement.pdf#page=1",
+          "claim": "The document states the incident description as Lateral impact while parking..",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "accident_statement",
+            "field": "description",
+            "value": "Lateral impact while parking.",
+            "description": "Lateral impact while parking.",
+            "raw_value": "Lateral impact while parking.",
+            "document_sha256": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+            "document_id": "DOC-CLM-EVAL-0044-STATEMENT",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        }
+      ],
+      "consistency": {
+        "status": "consistent",
+        "issues": []
+      },
+      "errors": [],
+      "processing_time_seconds": 0.005319,
+      "classification": {
+        "document_type": "accident_statement",
+        "candidate_type": "accident_statement",
+        "confidence": 0.75,
+        "classification_score": 15,
+        "score_margin": 10,
+        "scores": {
+          "repair_estimate": 0,
+          "accident_statement": 15,
+          "accident_report": 5,
+          "insurance_policy": 0
+        },
+        "matched_rules": [
+          {
+            "pattern": "\\baccident statement\\b",
+            "weight": 10
+          },
+          {
+            "pattern": "\\bincident date\\b",
+            "weight": 2
+          },
+          {
+            "pattern": "\\bincident type\\b",
+            "weight": 2
+          },
+          {
+            "pattern": "\\bdescription\\b",
+            "weight": 1
+          }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.00012
+      },
+      "validation": {
+        "missing_fields": [],
+        "invalid_fields": [],
+        "contradictions": []
+      }
+    },
+    {
+      "agent": "document_agent",
+      "claim_id": "CLM-EVAL-0044",
+      "filename": "estimate.pdf",
+      "status": "success",
+      "document_format": "digital",
+      "document_type": "repair_estimate",
+      "extraction_method": "digital_pdf",
+      "ocr_confidence": null,
+      "ownership_verified": true,
+      "fields": {
+        "document_type": "repair_estimate",
+        "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+        "claim_id": "CLM-EVAL-0044",
+        "policy_id": "POL-SYN-AUTO-001",
+        "issue_date": "2026-07-23",
+        "total_amount": 4500.0,
+        "currency": "EUR",
+        "declared_amount": null
+      },
+      "evidences": [
+        {
+          "evidence_id": "ev-doc-d1d139cefe17ddb1a8fc-document-type",
+          "source_type": "pdf",
+          "source_ref": "estimate.pdf#page=1",
+          "claim": "The document states the document type as repair_estimate.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "field": "document_type",
+            "value": "repair_estimate",
+            "raw_value": null,
+            "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+            "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-0a29fd81a974249ea104-document-id",
+          "source_type": "pdf",
+          "source_ref": "estimate.pdf#page=1",
+          "claim": "The document states the document identifier as DOC-CLM-EVAL-0044-ESTIMATE.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "field": "document_id",
+            "value": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "raw_value": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-9419623720d2df522681-claim-id",
+          "source_type": "pdf",
+          "source_ref": "estimate.pdf#page=1",
+          "claim": "The document states the claim identifier as CLM-EVAL-0044.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "field": "claim_id",
+            "value": "CLM-EVAL-0044",
+            "claim_id": "CLM-EVAL-0044",
+            "raw_value": "CLM-EVAL-0044",
+            "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+            "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-36d18eff461515e854dc-policy-id",
+          "source_type": "pdf",
+          "source_ref": "estimate.pdf#page=1",
+          "claim": "The document states the policy identifier as POL-SYN-AUTO-001.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "field": "policy_id",
+            "value": "POL-SYN-AUTO-001",
+            "policy_id": "POL-SYN-AUTO-001",
+            "raw_value": "POL-SYN-AUTO-001",
+            "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+            "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-1a97fe246476a902373b-issue-date",
+          "source_type": "pdf",
+          "source_ref": "estimate.pdf#page=1",
+          "claim": "The document states the issue date as 2026-07-23.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "field": "issue_date",
+            "value": "2026-07-23",
+            "issue_date": "2026-07-23",
+            "raw_value": "2026-07-23",
+            "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+            "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-c1b8269e299c7978397e-total-amount",
+          "source_type": "pdf",
+          "source_ref": "estimate.pdf#page=1",
+          "claim": "The document states the total repair amount in EUR as 4500.0.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "field": "total_amount",
+            "value": 4500.0,
+            "amount_eur": 4500.0,
+            "raw_value": "4500.00 EUR",
+            "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+            "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        },
+        {
+          "evidence_id": "ev-doc-4946cb0e77fa6ae45adc-currency",
+          "source_type": "pdf",
+          "source_ref": "estimate.pdf#page=1",
+          "claim": "The document states the currency as EUR.",
+          "confidence": 0.99,
+          "attributes": {
+            "document_type": "repair_estimate",
+            "field": "currency",
+            "value": "EUR",
+            "currency": "EUR",
+            "raw_value": "EUR",
+            "document_sha256": "180fc5fb6136e7a0959838f1e8b3704410855c7b9b6b326918200d1286d4e5a9",
+            "document_id": "DOC-CLM-EVAL-0044-ESTIMATE",
+            "page_number": 1,
+            "extraction_method": "digital_pdf",
+            "validation_status": "valid",
+            "document_review_required": false,
+            "confidence_kind": "heuristic"
+          }
+        }
+      ],
+      "consistency": {
+        "status": "consistent",
+        "issues": []
+      },
+      "errors": [],
+      "processing_time_seconds": 0.004782,
+      "classification": {
+        "document_type": "repair_estimate",
+        "candidate_type": "repair_estimate",
+        "confidence": 1.0,
+        "classification_score": 11,
+        "score_margin": 11,
+        "scores": {
+          "repair_estimate": 11,
+          "accident_statement": 0,
+          "accident_report": 0,
+          "insurance_policy": 0
+        },
+        "matched_rules": [
+          {
+            "pattern": "\\brepair estimate\\b",
+            "weight": 5
+          },
+          {
+            "pattern": "\\btotal amount\\b",
+            "weight": 3
+          },
+          {
+            "pattern": "\\bissue date\\b",
+            "weight": 2
+          },
+          {
+            "pattern": "\\bcurrency\\b",
+            "weight": 1
+          }
+        ],
+        "status": "success",
+        "processing_time_seconds": 0.000108
+      },
+      "validation": {
+        "missing_fields": [],
+        "invalid_fields": [],
+        "contradictions": []
+      }
+    }
+  ],
+  "document_nodes": [
+    {
+      "document_id": "doc-path-22e679266c994cd1a8a2ea7d18204d98872836cf982b985e38740bcd0da0aec8",
+      "evidence_id": "ev-doc-0286cfdbf35d32e62c32-incident-date",
+      "document_type": "accident_report",
+      "source_path": "data/evaluation/CLM-EVAL-0044/report.pdf",
+      "file_hash": "c9d469da9885d18d3c85425d26a33a53e2d7cf4c86929aeffe7ea3f717ed5ad3",
+      "file_format": "pdf",
+      "is_synthetic": true,
+      "is_mock": false
+    },
+    {
+      "document_id": "doc-path-445b0806bf1556a2d0494170877d05b343fd6a9d7ef6cea61a410f0278c730cd",
+      "evidence_id": "ev-doc-f0bb39602bc20b69a2fe-incident-date",
+      "document_type": "accident_statement",
+      "source_path": "data/evaluation/CLM-EVAL-0044/statement.pdf",
+      "file_hash": "bcbaf295bada1585fa6074572a62b4ce8eb2246adfae11b63db8e90baea5b0ad",
+      "file_format": "pdf",
+      "is_synthetic": true,
+      "is_mock": false
+    }
+  ],
+  "damage_nodes": []
+}

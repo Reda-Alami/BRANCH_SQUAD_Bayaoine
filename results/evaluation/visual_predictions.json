@@ -1,0 +1,982 @@
+{
+  "experiment": "controlled_visual_rule",
+  "git_commit": "55af4653a072228f182f561a10aa7433edd58306",
+  "manifest_sha256": "e43e53b143c32f0d5437812b1b0a548b3018e8872f1bcf53365406fcf7896904",
+  "confidence_threshold": 0.75,
+  "total_scenarios": 20,
+  "total_predictions": 40,
+  "ground_truth_accessed": false,
+  "neo4j_accessed": false,
+  "predictions": [
+    {
+      "claim_id": "CLM-EVAL-VIS-0001",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.164505,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0001",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No sufficiently reliable and comparable visual evidence."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0001",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.115759,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0001",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0002",
+      "allow_mock": true,
+      "status": "triggered",
+      "latency_ms": 0.132269,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0002",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "triggered",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [
+          "broken_glass"
+        ],
+        "unexpected_damage_types": [
+          "broken_glass"
+        ],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-006"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/6"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Unexpected damage categories were detected: broken_glass. These categories are absent from the explicitly exhaustive damage declaration."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0002",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.140554,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0002",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0003",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.131056,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0003",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No sufficiently reliable and comparable visual evidence."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0003",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.180806,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0003",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0004",
+      "allow_mock": true,
+      "status": "not_triggered",
+      "latency_ms": 0.216202,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0004",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "not_triggered",
+        "declared_damage_types": [
+          "broken_glass"
+        ],
+        "detected_damage_types": [
+          "broken_glass"
+        ],
+        "unexpected_damage_types": [],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-006"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/6"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No unexpected damage category was found among the comparable visual detections."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0004",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.182746,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0004",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "broken_glass"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0005",
+      "allow_mock": true,
+      "status": "triggered",
+      "latency_ms": 0.839998,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0005",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "triggered",
+        "declared_damage_types": [
+          "broken_glass"
+        ],
+        "detected_damage_types": [
+          "dent"
+        ],
+        "unexpected_damage_types": [
+          "dent"
+        ],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-002"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/2"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Unexpected damage categories were detected: dent. These categories are absent from the explicitly exhaustive damage declaration."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0005",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 1.952317,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0005",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "broken_glass"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0006",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.152348,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0006",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No sufficiently reliable and comparable visual evidence."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0006",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.124376,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0006",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0007",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.164784,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0007",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No sufficiently reliable and comparable visual evidence."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0007",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.151743,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0007",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0008",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.15698,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0008",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No sufficiently reliable and comparable visual evidence."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0008",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.193976,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0008",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0009",
+      "allow_mock": true,
+      "status": "triggered",
+      "latency_ms": 0.145029,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0009",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "triggered",
+        "declared_damage_types": [
+          "paint_scratch"
+        ],
+        "detected_damage_types": [
+          "missing_part"
+        ],
+        "unexpected_damage_types": [
+          "missing_part"
+        ],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-001"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/1"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Unexpected damage categories were detected: missing_part. These categories are absent from the explicitly exhaustive damage declaration."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0009",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.172157,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0009",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "paint_scratch"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0010",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.138665,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0010",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No sufficiently reliable and comparable visual evidence."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0010",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.166101,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0010",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0011",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.099832,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0011",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Damage declaration is not exhaustive."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0011",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.129374,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0011",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0012",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.123329,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0012",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No sufficiently reliable and comparable visual evidence."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0012",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.147441,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0012",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0013",
+      "allow_mock": true,
+      "status": "not_triggered",
+      "latency_ms": 0.121048,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0013",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "not_triggered",
+        "declared_damage_types": [
+          "paint_scratch"
+        ],
+        "detected_damage_types": [
+          "paint_scratch"
+        ],
+        "unexpected_damage_types": [],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-005"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/5"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No unexpected damage category was found among the comparable visual detections."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0013",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.108654,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0013",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "paint_scratch"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0014",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.152289,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0014",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No sufficiently reliable and comparable visual evidence."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0014",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.206766,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0014",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0015",
+      "allow_mock": true,
+      "status": "not_triggered",
+      "latency_ms": 0.128742,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0015",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "not_triggered",
+        "declared_damage_types": [
+          "broken_light"
+        ],
+        "detected_damage_types": [
+          "broken_light"
+        ],
+        "unexpected_damage_types": [],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-000"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/0"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No unexpected damage category was found among the comparable visual detections."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0015",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.134496,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0015",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "broken_light"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0016",
+      "allow_mock": true,
+      "status": "unknown",
+      "latency_ms": 0.133299,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0016",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Damage declaration is not exhaustive."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0016",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.176695,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0016",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0017",
+      "allow_mock": true,
+      "status": "triggered",
+      "latency_ms": 0.21544,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0017",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "triggered",
+        "declared_damage_types": [
+          "broken_light"
+        ],
+        "detected_damage_types": [
+          "tear"
+        ],
+        "unexpected_damage_types": [
+          "tear"
+        ],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-003"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/3"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Unexpected damage categories were detected: tear. These categories are absent from the explicitly exhaustive damage declaration."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0017",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.271993,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0017",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "broken_light"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0018",
+      "allow_mock": true,
+      "status": "triggered",
+      "latency_ms": 0.276216,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0018",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "triggered",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [
+          "puncture"
+        ],
+        "unexpected_damage_types": [
+          "puncture"
+        ],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-004"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/4"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Unexpected damage categories were detected: puncture. These categories are absent from the explicitly exhaustive damage declaration."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0018",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.344857,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0018",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0019",
+      "allow_mock": true,
+      "status": "not_triggered",
+      "latency_ms": 0.164777,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0019",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "not_triggered",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [
+          "dent"
+        ],
+        "unexpected_damage_types": [],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-002"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/2"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No unexpected damage category was found among the comparable visual detections."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0019",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.115495,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0019",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "dent"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0020",
+      "allow_mock": true,
+      "status": "not_triggered",
+      "latency_ms": 0.164275,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0020",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "not_triggered",
+        "declared_damage_types": [
+          "puncture"
+        ],
+        "detected_damage_types": [
+          "puncture"
+        ],
+        "unexpected_damage_types": [],
+        "evidence_ids": [
+          "ev-form-declared-damage",
+          "ev-image-damage-004"
+        ],
+        "source_refs": [
+          "mock://claim-form/declared-damage",
+          "mock://vehicle-image/4"
+        ],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "No unexpected damage category was found among the comparable visual detections."
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-VIS-0020",
+      "allow_mock": false,
+      "status": "unknown",
+      "latency_ms": 0.192005,
+      "assessment": {
+        "claim_id": "CLM-EVAL-VIS-0020",
+        "rule_id": "R03",
+        "rule_name": "Visual inconsistency",
+        "status": "unknown",
+        "declared_damage_types": [
+          "puncture"
+        ],
+        "detected_damage_types": [],
+        "unexpected_damage_types": [],
+        "evidence_ids": [],
+        "source_refs": [],
+        "confidence_threshold": 0.75,
+        "is_mock": true,
+        "explanation": "Mock evidence is disabled."
+      }
+    }
+  ]
+}

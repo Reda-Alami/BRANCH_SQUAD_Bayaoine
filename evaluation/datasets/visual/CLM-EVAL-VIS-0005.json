@@ -1,0 +1,58 @@
+{
+  "claim_id": "CLM-EVAL-VIS-0005",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-declared-damage",
+      "source_type": "form",
+      "source_ref": "mock://claim-form/declared-damage",
+      "claim": "Declared damage: broken_glass",
+      "confidence": 1.0,
+      "attributes": {
+        "declared_damage_types": [
+          "broken_glass"
+        ],
+        "declaration_exhaustive": true,
+        "is_synthetic": true,
+        "is_mock": true
+      }
+    },
+    {
+      "evidence_id": "ev-image-damage-002",
+      "source_type": "image",
+      "source_ref": "mock://vehicle-image/2",
+      "claim": "Simulated detection of dent",
+      "confidence": 0.99,
+      "attributes": {
+        "class_id": 2,
+        "damage_type": "dent",
+        "bounding_box": [
+          80,
+          40,
+          160,
+          160
+        ],
+        "mask_area_ratio": 0.04,
+        "vehicle_part": null,
+        "model_version": "mock-only",
+        "same_vehicle_confirmed": true,
+        "same_incident_confirmed": true,
+        "comparison_scope_confirmed": true,
+        "image_coverage_adequate": true,
+        "is_mock": true,
+        "is_synthetic": true
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.0,
+    "signals": []
+  },
+  "consistency": {
+    "status": "ambiguous",
+    "issues": [
+      "Synthetic R03 test fixture",
+      "Fraud assessment pending"
+    ]
+  }
+}

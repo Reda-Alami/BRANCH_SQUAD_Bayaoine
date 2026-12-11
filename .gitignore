@@ -57,3 +57,6 @@ results/vision/local-inference/
 /data/claims/
 /results/integration/final/CLM-NEW-*.json
 /results/integration/final/CLM-NEW-*.tmp
+
+# Evaluation virtual environment
+.venv-evaluation/

@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-EVAL-0039",
+  "policy_id": "POL-SYN-AUTO-002",
+  "domain": "auto",
+  "incident": {
+    "date": "2026-07-16",
+    "type": "collision",
+    "description": "Collision with a stationary vehicle."
+  },
+  "estimated_amount_eur": 1500.0,
+  "declared_damage_types": [
+    "tear"
+  ],
+  "declaration_exhaustive": true,
+  "attachments": [
+    "report.pdf",
+    "statement.pdf",
+    "estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+}
