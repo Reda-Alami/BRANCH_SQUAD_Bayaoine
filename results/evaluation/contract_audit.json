@@ -1,0 +1,862 @@
+{
+  "summary": {
+    "experiment": "independent_contract_source_audit",
+    "total_claims": 60,
+    "fully_valid_claims": 60,
+    "total_checks": 300,
+    "passed_checks": 300,
+    "failed_checks": 0,
+    "checks": {
+      "coverage_candidate": 60,
+      "eligible_amount": 60,
+      "policy_deductible": 60,
+      "proposed_payment": 60,
+      "required_clauses": 60
+    },
+    "ground_truth_accessed": false,
+    "neo4j_accessed": false
+  },
+  "records": [
+    {
+      "claim_id": "CLM-EVAL-0001",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2350.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 1600.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0002",
+      "expected_candidate": "undetermined",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0003",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 7300.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 7000.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0004",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0005",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0006",
+      "expected_candidate": "undetermined",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0007",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 5500.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 5000.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0008",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 5500.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 5000.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0009",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 3300.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 2550.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0010",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0011",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 6100.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 5350.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0012",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2100.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 1800.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0013",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 6900.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 6600.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0014",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 7450.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 7150.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0015",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2950.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 2450.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0016",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2900.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 2150.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0017",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 4850.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 4350.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0018",
+      "expected_candidate": "undetermined",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0019",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 1500.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 1200.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0020",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 6100.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 5600.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0021",
+      "expected_candidate": "undetermined",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0022",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0023",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 4850.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 4100.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0024",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 4050.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 3300.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0025",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 7100.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 6600.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0026",
+      "expected_candidate": "undetermined",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0027",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 4300.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 4000.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0028",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 1900.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 1600.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0029",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 5050.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 4550.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0030",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 7550.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 7050.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0031",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0032",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 7450.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 6950.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0033",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2250.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 1500.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0034",
+      "expected_candidate": "undetermined",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0035",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 6900.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 6600.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0036",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0037",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 1650.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 900.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0038",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 7650.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 7350.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0039",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 1500.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 1000.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0040",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 7700.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 7200.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0041",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0042",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 7600.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 7100.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0043",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2500.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 1750.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0044",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 4500.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 4200.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0045",
+      "expected_candidate": "undetermined",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0046",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 5500.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 5200.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0047",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 6550.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 6250.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0048",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2400.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 1650.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0049",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 4200.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 3700.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0050",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 4600.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 4100.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0051",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 5350.0,
+      "expected_deductible_eur": 500.0,
+      "expected_payment_eur": 4850.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0052",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 5300.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 4550.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0053",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2850.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 2550.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0054",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0055",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0056",
+      "expected_candidate": "not_covered",
+      "expected_amount_eur": null,
+      "expected_deductible_eur": null,
+      "expected_payment_eur": null,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0057",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 4850.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 4550.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0058",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 1600.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 850.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0059",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 6200.0,
+      "expected_deductible_eur": 300.0,
+      "expected_payment_eur": 5900.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    },
+    {
+      "claim_id": "CLM-EVAL-0060",
+      "expected_candidate": "covered",
+      "expected_amount_eur": 2000.0,
+      "expected_deductible_eur": 750.0,
+      "expected_payment_eur": 1250.0,
+      "checks": {
+        "coverage_candidate": true,
+        "eligible_amount": true,
+        "policy_deductible": true,
+        "proposed_payment": true,
+        "required_clauses": true
+      }
+    }
+  ],
+  "failures": []
+}
