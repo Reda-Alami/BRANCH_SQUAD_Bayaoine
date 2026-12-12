@@ -1,0 +1,84 @@
+{
+    "experiment_name": "yolo11s_seg_v1",
+    "model": "yolo11s-seg.pt",
+    "task": "instance_segmentation",
+    "dataset": {
+        "name": "VehiDE",
+        "version": "v1",
+        "sha256": "cdd0a9796ff177c2e3739d0c7a97ba223a52e1320c53526ff0262443f37f8cf5",
+        "splits": {
+            "train": {
+                "images": 9354,
+                "labels": 9354,
+                "instances": 23407,
+                "errors": 0
+            },
+            "val": {
+                "images": 1656,
+                "labels": 1656,
+                "instances": 4312,
+                "errors": 0
+            },
+            "test": {
+                "images": 2216,
+                "labels": 2216,
+                "instances": 5619,
+                "errors": 0
+            }
+        }
+    },
+    "class_mapping": {
+        "0": "broken_light",
+        "1": "missing_part",
+        "2": "dent",
+        "3": "tear",
+        "4": "puncture",
+        "5": "paint_scratch",
+        "6": "broken_glass"
+    },
+    "environment": {
+        "python": "3.13.18",
+        "torch": "2.14.1+cpu",
+        "ultralytics": "8.4.231",
+        "numpy": "2.4.6"
+    },
+    "training_parameters": {
+        "data": "/content/vehide_yolo_v1/dataset.yaml",
+        "epochs": 30,
+        "imgsz": 640,
+        "batch": 8,
+        "optimizer": "AdamW",
+        "lr0": 0.001,
+        "lrf": 0.01,
+        "weight_decay": 0.0005,
+        "patience": 10,
+        "workers": 2,
+        "device": 0,
+        "amp": true,
+        "cache": false,
+        "pretrained": true,
+        "seed": 42,
+        "deterministic": true,
+        "save": true,
+        "save_period": -1,
+        "plots": true,
+        "val": true,
+        "project": "/content/vericlaim_runs",
+        "name": "yolo11s_seg_v1",
+        "exist_ok": true,
+        "hsv_h": 0.015,
+        "hsv_s": 0.4,
+        "hsv_v": 0.3,
+        "degrees": 5.0,
+        "translate": 0.1,
+        "scale": 0.3,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.5,
+        "mosaic": 0.5,
+        "mixup": 0.0,
+        "copy_paste": 0.0,
+        "close_mosaic": 5
+    }
+}

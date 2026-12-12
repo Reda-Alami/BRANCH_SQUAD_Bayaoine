@@ -1,0 +1,8 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.231",
+  "numpy": "2.4.6",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+}

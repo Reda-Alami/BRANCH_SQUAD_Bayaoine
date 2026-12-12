@@ -1,0 +1,6 @@
+{
+  "completed_at": "2026-12-10T16:39:32.704913+00:00",
+  "completed_epochs": 30,
+  "dataset_sha256": "cdd0a9796ff177c2e3739d0c7a97ba223a52e1320c53526ff0262443f37f8cf5",
+  "best_model": "/content/drive/MyDrive/VeriClaim/models/vision/yolo11s_seg_v1_best.pt"
+}

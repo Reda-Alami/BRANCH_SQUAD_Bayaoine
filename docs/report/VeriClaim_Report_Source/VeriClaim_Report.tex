@@ -1,0 +1,288 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=19mm,top=20mm,bottom=21mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,graphicx,booktabs,tabularx,array,xcolor,amsmath,xurl,hyperref,fancyhdr,enumitem,tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{navy}{HTML}{102B46}\definecolor{teal}{HTML}{007F73}\definecolor{gray}{HTML}{526474}\definecolor{light}{HTML}{EDF5F5}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={VeriClaim Scientific and Technical Report},pdfauthor={Reda El Alami Idrissi and Othmane Baddir}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{gray}{HACKSHIELD 2026 / SQUAD BAYAOINE}}\rhead{\small\textcolor{gray}{VERICLAIM}}\lfoot{\small\textcolor{gray}{Component-validated report | 11 Dec 2026}}\rfoot{\small\thepage}\setlength{\headheight}{14pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\renewcommand{\arraystretch}{1.17}\setlist[itemize]{nosep,leftmargin=*}
+\newcommand{\sect}[2]{\clearpage\section{#1}\textcolor{gray}{\small #2}\par\medskip}
+\newcommand{\fig}[3]{\begin{center}\includegraphics[width=.96\linewidth,height=#2,keepaspectratio]{figures/#1}\par\small\textcolor{gray}{#3}\end{center}}
+\newcommand{\src}[1]{\par{\footnotesize\textcolor{gray}{Source: #1}}}
+\newcommand{\code}[1]{\nolinkurl{#1}}
+\newcommand{\callout}[1]{\par\noindent\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small #1}}\par}
+\newcommand{\repo}{\url{https://github.com/Reda-Alami/BRANCH_SQUAD_Bayaoine}}
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\textcolor{teal}{\large\bfseries HACKSHIELD 2026 \hfill SQUAD BAYAOINE}\par
+\vspace{18mm}\textcolor{navy}{\fontsize{42}{46}\selectfont\bfseries VeriClaim}\par
+\vspace{4mm}{\Large Knowledge Graph-Enhanced Explainable AI\par for Automobile Insurance Claims}\par
+\vspace{8mm}\textcolor{teal}{\rule{\linewidth}{2pt}}\par
+{\large Scientific and technical report}\par
+\vspace{13mm}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\textbf{Authors} & Reda El Alami Idrissi \newline Othmane Baddir\\
+\textbf{Institution} & Université Euromed de Fès (UEMF)\\
+\textbf{Project} & HackShield 2026 --- Automobile insurance decision support\\
+\textbf{Date} & 11 December 2026\\
+\textbf{Repository} & \repo\\
+\textbf{Submission branch} & \code{BRANCH_SQUAD_Bayaoine}\\
+\textbf{Evidence snapshot} & \code{b227098} (Reda's evaluation branch)\\
+\end{tabularx}
+\vspace{12mm}
+\callout{\textbf{Release status.} Component results and preserved YOLO training/test artifacts are documented. The joint isolated-Neo4j evaluation on 60 claims, annotation approval, final integration commit and submission validation are outstanding. This report must not be represented as a completed global benchmark.}
+\vfill
+\begin{tabularx}{\linewidth}{@{}XXX@{}}\textcolor{teal}{\LARGE\bfseries 96.52\%}&\textcolor{teal}{\LARGE\bfseries 60/60}&\textcolor{teal}{\LARGE\bfseries 300/300}\\
+Field extraction accuracy & Offline claims processed & Contract source checks passed\\\end{tabularx}
+\end{titlepage}
+\section*{Abstract}
+VeriClaim is a multimodal automobile insurance decision-support prototype designed to transform structured declarations, documents and vehicle images into traceable evidence. A deterministic Python workflow combines form validation, adaptive PDF/OCR processing, rule-based information extraction, YOLO11s instance segmentation, a Neo4j knowledge graph and explicit contractual and fraud rules. An evidence-only arbiter separates coverage recommendations from routing and payment approval; unresolved or contradictory evidence can be referred to a human reviewer. On a synthetic document development corpus, the classifier identified 90/90 document types and the extractor recovered 666/690 annotated field values (96.52\%). On the held-out VehiDE partition, the archived detector achieved bounding-box mAP50 of 43.67\% and mask mAP50 of 39.30\%. An offline 60-claim synthetic experiment processed all claims without technical failure and produced 1,794 evidence items; 300/300 independent contractual source checks passed. These results establish component-level feasibility, not real-world fraud accuracy or a completed end-to-end decision evaluation. The report describes safeguards, experimental limitations, and the protocol for the remaining joint benchmark.
+
+\textbf{Keywords:} multimodal AI; insurance claim triage; knowledge graph; explainability; instance segmentation; OCR; evidence provenance; selective decision-making.
+\tableofcontents
+\sect{Problem statement and contributions}{A transparent decision-support system, not an autonomous insurer.}
+Insurance claim review requires the reconciliation of declarations, repair estimates, accident records, policy terms and photographs. Missing evidence, ambiguous language and inconsistent dates or amounts can make a superficially plausible claim unreliable. The system must distinguish a coverage exclusion from a suspicious inconsistency and must not convert uncertainty into an allegation of fraud.
+
+VeriClaim addresses three research questions: (i) can heterogeneous inputs be represented in a common validated evidence structure; (ii) can contractual and graph-based reasoning produce verifiable recommendations with conservative abstention; and (iii) what are the measured accuracy, latency and failure modes of each component?
+
+\subsection*{Contributions}
+\begin{itemize}
+\item A modular pipeline for form, native PDF, scanned document and real image evidence, with provenance and validation at the integration boundary.
+\item A claim-scoped graph model and deterministic inconsistency rules, with explicit unknown states and contractual explanations.
+\item A repeatable experimental protocol separating document development benchmarks, annotated vision testing, controlled rule scenarios and a new synthetic claim dataset.
+\item Safety-oriented decision routing, integrity checks and an auditable payment proposal separate from approval.
+\end{itemize}
+\subsection*{Scope and responsibilities}
+\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}X@{}}\toprule
+\textbf{Member} & \textbf{Workstream}\\\midrule
+Reda El Alami Idrissi & Form, Document and Vision Agents; evidence adapters and pipeline; independent benchmarks, metrics and visualization.\\
+Othmane Baddir & Knowledge graph, fraud rules, decision engine, orchestration, FastAPI and React integration; isolated graph benchmark execution.\\
+Joint & Annotation review, integration validation, final documentation, scientific report and demonstration.\\\bottomrule\end{tabularx}
+\subsection*{Evidence hierarchy}
+The report distinguishes original measured artifacts, controlled unit tests, historical integration baselines and unexecuted evaluation plans. No aggregate ``system accuracy'' is calculated by combining heterogeneous experiments. The older reconstructed prototype report is superseded by the measured results in this document.
+\sect{System architecture}{Evidence-mediated coordination and separation of responsibilities.}
+\begin{center}
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[node distance=6mm and 7mm,box/.style={draw=navy!60,fill=light,rounded corners=2pt,align=center,font=\small,minimum height=9mm,text width=43mm},arr/.style={-{Stealth[length=2mm]},draw=gray,thick}]
+\node[box] (input) {Claim intake\\JSON, PDF, images};
+\node[box,below left=of input] (form) {Form Agent\\Normalize and validate};
+\node[box,below=of input] (doc) {Document Agent\\PDF / OCR / NLP};
+\node[box,below right=of input] (vis) {Vision Agent\\YOLO11s-seg};
+\node[box,below=10mm of doc,text width=73mm] (ev) {EvidencePipeline + adapters\\Validated EvidenceStore / provenance};
+\node[box,below left=of ev] (kg) {Neo4j graph\\R01--R04 risk signals};
+\node[box,below right=of ev] (contract) {Contract Reasoner\\Applicable clauses + proposal};
+\node[box,below=27mm of ev,text width=73mm] (audit) {Enriched store + Consistency Auditor};
+\node[box,below=of audit,text width=73mm] (arb) {Blind Arbiter\\Decision, routing, citations};
+\node[box,below=of arb,text width=73mm] (ui) {FastAPI / React\\Review and audit interface};
+\draw[arr](input)--(form);\draw[arr](input)--(doc);\draw[arr](input)--(vis);\draw[arr](form)--(ev);\draw[arr](doc)--(ev);\draw[arr](vis)--(ev);\draw[arr](ev)--(kg);\draw[arr](ev)--(contract);\draw[arr](kg)--(audit);\draw[arr](contract)--(audit);\draw[arr](audit)--(arb);\draw[arr](arb)--(ui);
+\end{tikzpicture}}\par\small\textcolor{gray}{Figure 1. Logical architecture; final persistence and dynamic graph integration require joint validation.}
+\end{center}
+The specialists process their designated source modalities. Adapters translate outputs into standardized evidence and reject unsupported or unverified facts. The EvidenceStore holds a claim identifier, source references, evidence identifiers, confidence and typed attributes. Self-reported values remain distinct from verified facts. Model confidence, extraction certainty and policy conclusions have different meanings.
+
+The graph builder prepares business entities and evidence links; rule findings and contractual reasoning enrich the store. The auditor checks inconsistencies and evidence availability. The arbiter uses the validated store rather than raw attachments or arbitrary direct database queries. UI and persistence expose the recommendation and its evidence trail; they are not substitutes for validation.
+\sect{Knowledge graph, contractual reasoning and safety}{Deterministic rules make the inference path inspectable.}
+The property graph links claims to incidents, policies, documents, repair estimates, damage observations and evidence. Policy clauses, rule signals and decision records provide the explanation context. Graph queries must remain scoped to the active claim; document identities and hashes help distinguish sources and avoid duplicate ingestion. The intended centralized Graph Builder owns document and repair-estimate creation; the existing provisional offline seed plan must be reconciled with that implementation before database execution.
+
+\begin{tabularx}{\linewidth}{@{}l p{.19\linewidth} X r@{}}\toprule
+\textbf{Rule} & \textbf{Signal} & \textbf{Trigger condition} & \textbf{Weight}\\\midrule
+R01 & Temporal & Repair estimate date precedes the reported incident. & 0.30\\
+R02 & Financial & Absolute gap at least EUR 500 and relative gap at least 30\% of estimate. & 0.25\\
+R03 & Visual & Unexpected damage vs exhaustive declaration; reliable class, confidence at least 0.75 and four context confirmations. & 0.25\\
+R04 & Documentary & Comparable independent document facts conflict; confidence at least 0.75. & 0.20\\\bottomrule\end{tabularx}
+
+Each rule returns \code{triggered}, \code{not_triggered} or \code{unknown}. Missing or incomparable evidence does not imply a negative finding. The configured risk threshold is 0.50 and the R01/R02 correlation discount is 20\%. The weighted score is an interpretable heuristic, not a calibrated fraud probability.
+\subsection*{Contract and arbitration}
+Synthetic policy clauses C-01 (collision), C-02 (mechanical exclusion), C-03 (evidence), C-04 (contradiction) and C-05 (deductible) support coverage reasoning. If the policy and incident are eligible and a usable estimate exists, the candidate payment is
+\[ P_{\mathrm{proposed}}=\max(0,A_{\mathrm{eligible}}-D_{\mathrm{policy}}). \]
+A material contradiction routes the case to fraud review and blocks automatic payment. Automatic covered decisions require a consistent audit and no unknown rules. A contractual exclusion can be automatic when the audit is consistent, subject to the implemented decision rules. Other unresolved cases require human review. No final fraud accusation is generated by a rule score.
+\subsection*{Integrity controls}
+Claim-scoped paths, size limits, unsupported extension rejection, duplicate SHA-256 detection, hash checks before and after extraction, identity validation, and schema checks protect evidence ingestion. R03 resets untrusted context flags: an image cannot alone establish incident identity, vehicle identity, declaration scope or completeness. Citation existence is necessary but not sufficient for semantic support.
+\src{Evaluation protocol v1.0 [1]; architecture and implementation handover [2].}
+\sect{Experimental datasets and methodology}{Separate experiments, separate denominators.}
+\begin{tabularx}{\linewidth}{@{}p{.28\linewidth}p{.25\linewidth}X@{}}\toprule
+\textbf{Dataset} & \textbf{Size} & \textbf{Purpose}\\\midrule
+Form development & 5 distinct claims; 1,000 executions & Functional validation, repeated latency measurements\\
+Document development & 90 PDFs (45 native, 45 scanned) & Format, OCR, classification, field extraction, anomalies\\
+VehiDE v1 & 13,226 images; 33,338 instances & YOLO instance segmentation; train/val/test separation\\
+Official cases & 4 synthetic claims & Historical integration regression\\
+New synthetic corpus & 60 claims; 173 PDFs; 233 source files & Offline pipeline and contract checks; planned joint graph run\\
+Controlled R03 & 20 stores; 40 predictions & Mock-enabled and mock-disabled rule behavior\\
+Controlled arbitration & 10 scenarios & Acceptance, blocking, review tests\\\bottomrule\end{tabularx}
+\subsection*{New synthetic claim corpus}
+\begin{tabularx}{\linewidth}{@{}XrXr@{}}\toprule
+Consistent collision &10&Excluded mechanical failure&10\\
+Incomplete evidence&10&Temporal contradiction&10\\
+Financial contradiction&10&Reserved visual&4\\
+Document contradiction&4&Multiple contradictions&2\\\bottomrule\end{tabularx}
+Generation is deterministic with seed 42; source hashes are recorded in the dataset manifest. The new corpus contains no real photographs; therefore R03 cannot establish comparable visual evidence. Ground truth is stored separately and must be jointly reviewed and frozen before the official benchmark. Prior controlled visual predictions were generated before approval and are preliminary.
+\subsection*{Metric definitions}
+Accuracy is the proportion of correct labeled outcomes. Field accuracy is computed over annotated fields; exact document match requires all evaluated fields to agree. OCR character/word error rates divide edit distance by the respective reference length (micro-averaged here). For binary anomaly detection, precision $=TP/(TP+FP)$, recall $=TP/(TP+FN)$ and $F_1=2PR/(P+R)$. Unknown rule predictions are reported separately from negative findings. Detection mAP averages class-specific precision-recall areas at specified intersection-over-union thresholds; mask and box scores are distinct. P95/P99 are empirical latency percentiles, not service guarantees.
+\src{Protocol [1]; evaluation README [3]; original component artifacts [4--7].}
+\sect{Form Agent evaluation}{Deterministic input normalization and controlled abstention.}
+The Form Agent normalizes nested or flat declarations, validates identities, dates, amounts and attachment metadata, and builds typed evidence with JSON pointers. Conflicting fields are surfaced rather than silently resolved. The historical robustness suite passed 25/25 cases in seven categories, and integration passed 5/5 cases, producing 33 evidence items. These are development scenarios rather than a population estimate.
+\fig{01_form_robustness.pdf}{58mm}{Figure 2. All robustness scenarios passed, across seven input categories.}
+\begin{tabularx}{\linewidth}{@{}XrXr@{}}\toprule
+\textbf{Metric} & \textbf{Value} & \textbf{Metric} & \textbf{Value}\\\midrule
+Executions &1,000&Technical errors&0\\
+Success &800&Human review&200\\
+Evidence items &6,600&Throughput (claims/s)&4,200.70\\
+Mean latency (ms)&0.2340&P95 / P99 (ms)&0.3196 / 0.3364\\
+Median latency (ms)&0.2143&Maximum sampled RSS (MiB)&25.64\\\bottomrule\end{tabularx}
+\fig{03_form_latency.pdf}{59mm}{Figure 3. Latency statistics on ARM64, Python 3.11.14, eight logical CPU cores.}
+The benchmark used five distinct claims repeated 200 times each after ten warm-up iterations; the 20\% review rate is not a technical failure or a real-world prevalence estimate. All observed latencies were below 1 ms. The memory measurement is a sampled maximum, not an exact peak.
+\src{Form benchmark and robustness files [4].}
+\sect{Document Agent: OCR and classification}{Adaptive native-text extraction avoids unnecessary OCR.}
+The Document Agent identifies whether a PDF contains digital text, extracts directly where possible, and invokes Tesseract for scanned documents. The development corpus contains paired synthetic native and scanned documents. OCR uses English, 300 DPI rendering and PSM 6 with a confidence threshold of 0.6. Classification uses rule-based NLP; extraction uses patterns and regular expressions rather than a learned language model.
+\fig{02_ocr_error_rates.pdf}{53mm}{Figure 4. Micro CER/WER by scan quality; 15 scans in each quality group.}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+\textbf{OCR quality} & \textbf{n} & \textbf{CER} & \textbf{WER} & \textbf{Mean time (s)}\\\midrule
+High &15&0.00\%&0.00\%&1.630\\
+Medium&15&14.63\%&19.46\%&1.179\\
+Low&15&15.49\%&30.39\%&1.011\\
+Overall&45&10.10\%&16.62\%&1.273\\\bottomrule\end{tabularx}
+\fig{03_document_classification.pdf}{65mm}{Figure 5. Confusion matrix: 40 estimates, 20 statements, 20 reports and 10 policies.}
+Format detection and classification each achieved 90/90 correct predictions. All 45 scans produced OCR output; mean OCR confidence was 93.28\%, not measured text accuracy. Classification scores are limited to these synthetic templates; macro precision, recall and F1 are each 1.0 on this corpus.
+\src{PDF, OCR and classification metrics [5].}
+\sect{Document Agent: information extraction}{The remaining extraction errors are concentrated in degraded scans.}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
+\textbf{Metric} & \textbf{Baseline} & \textbf{Optimized} & \textbf{Change}\\\midrule
+Correct fields &665/690&666/690&+1\\
+Field accuracy &96.38\%&96.52\%&+0.14 pp\\
+Exact documents &78/90&79/90&+1\\
+Exact document rate &86.67\%&87.78\%&+1.11 pp\\
+Low-quality fields &90/115&91/115&+1\\\bottomrule\end{tabularx}
+\fig{05_extraction_by_quality.pdf}{58mm}{Figure 6. Field accuracy vs exact document match across input quality.}
+Digital documents achieved 345/345 fields and 45/45 exact documents. Scanned documents achieved 321/345 fields (93.04\%) and 34/45 exact documents (75.56\%). All 24 incorrect fields occurred in the low-quality scan group, where only 4/15 documents were fully exact. The optimization recovered one incident-type value; this modest improvement was measured on the same development corpus, not a fresh holdout.
+\fig{06_field_extraction_accuracy.pdf}{80mm}{Figure 7. Field-level performance and denominators. IDs and product names remain vulnerable to OCR errors.}
+\src{Baseline and optimized information extraction metrics [5].}
+\sect{Document Agent: anomaly handling and cost}{Review is a safety outcome, not an execution error.}
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}\toprule
+\textbf{Task}&TP&FP&FN&\textbf{Precision}&\textbf{Recall}&\textbf{F1}\\\midrule
+Missing fields&10&2&0&83.33\%&100\%&90.91\%\\
+Contradictions&10&0&0&100\%&100\%&100\%\\\bottomrule\end{tabularx}
+\fig{09_document_processing_outcomes.pdf}{65mm}{Figure 8. Document processing outcomes: 62 success and 28 human review.}
+All 20 expected anomalous documents were referred for review. The benchmark recorded zero undetected erroneous documents, zero schema errors and zero unsafe document associations; 81/81 evidence-producing documents passed schema validation, generating 584 evidence items. Integration and robustness tests passed 8/8 and 11/11 respectively. Eight normal documents also required review, illustrating the cost of conservative behavior; these are not automatically fraud false positives.
+\fig{08_document_processing_latency.pdf}{65mm}{Figure 9. Mean document latency on a logarithmic scale; excludes Neo4j.}
+Mean digital processing time was 13.806 ms versus 1,219.522 ms for scanned documents (88.3 times slower). Overall mean was 616.664 ms, median 477.67 ms, total evaluation 55.881 s. The extra cost of scanning motivates adaptive OCR. This is a timing comparison of observed groups, not a controlled hardware comparison.
+\src{Document end-to-end metrics and test outputs [5].}
+\sect{Vision Agent: dataset and training}{Instance segmentation of seven automobile damage classes.}
+The VehiDE v1 pipeline clipped small polygon overflows (maximum ratio 0.01), quarantined invalid geometry and removed exact and near duplicates using SHA-256 and perceptual hashes (Hamming threshold 5). Group-aware partitioning reduced detected cross-split leakage to zero under the implemented checks; undetected leakage is still possible. The final archive contains 13,226 of 13,945 source images and 33,338 of 36,081 annotated instances.
+\fig{vision_classes.pdf}{63mm}{Figure 10. Final annotated class distribution; paint scratches are the dominant category.}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
+\textbf{Partition}&\textbf{Images}&\textbf{Instances}&\textbf{Image share}\\\midrule
+Train&9,354&23,407&70.72\%\\
+Validation&1,656&4,312&12.52\%\\
+Test&2,216&5,619&16.75\%\\\bottomrule\end{tabularx}
+\subsection*{Model and hyperparameters}
+\begin{tabularx}{\linewidth}{@{}X X@{}}\toprule
+\textbf{Parameter}&\textbf{Configuration}\\\midrule
+Model / initialization & YOLO11s-seg, pretrained weights\\
+Epochs / image size / batch & 30 / 640 / 8\\
+Optimizer / initial LR / weight decay & AdamW / 0.001 / 0.0005\\
+Patience / seed / precision & 10 / 42 / AMP enabled\\
+Augmentations & HSV, rotation 5 degrees, translation 0.1, scaling 0.3, horizontal flip 0.5, mosaic 0.5\\
+Training runtime & Tesla T4, PyTorch 2.14.1+cu130, Ultralytics 8.4.231\\
+Elapsed training time & 8,931.06 s (148.85 min), 30 completed epochs\\\bottomrule\end{tabularx}
+The training configuration's pre-runtime environment entry lists a CPU PyTorch build, whereas the exported runtime environment records CUDA and a Tesla T4. The latter is used for the training runtime description; the original files are preserved for audit.
+\src{Original vision archive: configuration, runtime, results CSV and dataset metadata [6].}
+\sect{Vision Agent: measured model performance}{Original archived test metrics, not simulated R03 outputs.}
+\fig{results.png}{82mm}{Figure 11. Original Ultralytics training and validation curves (30 epochs).}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+\textbf{Held-out test metric}&\textbf{Bounding box}&\textbf{Instance mask}\\\midrule
+Precision &52.66\%&52.61\%\\
+Recall &42.77\%&38.60\%\\
+mAP50 &43.67\%&39.30\%\\
+mAP50--95 &27.05\%&20.98\%\\\bottomrule\end{tabularx}
+\begin{center}\includegraphics[width=.48\linewidth,height=58mm,keepaspectratio]{figures/test_BoxPR_curve.png}\hfill\includegraphics[width=.48\linewidth,height=58mm,keepaspectratio]{figures/test_MaskPR_curve.png}\par\small\textcolor{gray}{Figure 12. Original test precision-recall curves for boxes (left) and masks (right).}\end{center}
+The archived test metrics are authoritative for this exported model version; they differ slightly from previously reported mask metrics, which are not substituted here. The scores indicate substantial missed detections and localization/segmentation errors. An absence of predicted damage is not proof of absence. The R03 threshold of 0.75 is a business reliability gate, not the detector's optimal F1 threshold. The trained model is a specialist, not an autonomous fraud classifier.
+\src{VeriClaim\_Vision\_v1.zip, results/test\_metrics.json and original plots [6].}
+\sect{Offline claim pipeline and contract audit}{60 synthetic claims, no Neo4j and no real image inference in this run.}
+\begin{tabularx}{\linewidth}{@{}XrXr@{}}\toprule
+\textbf{Metric}&\textbf{Result}&\textbf{Metric}&\textbf{Result}\\\midrule
+Successful claims&60/60&Technical failures&0\\
+Evidence items&1,794&Form / PDF&480 / 1,314\\
+Document success&170/173&Review documents&3\\
+Consistent / ambiguous&53 / 7&Throughput (claims/s)&30.30\\
+Mean / median (ms)&29.50 / 27.79&P95 / P99 (ms)&42.41 / 63.39\\
+Initial RSS (MiB)&90.33&Sampled max RSS (MiB)&93.12\\\bottomrule\end{tabularx}
+\fig{pipeline_readiness.pdf}{61mm}{Figure 13. Evidence availability in the 60-claim corpus, not assessed rule coverage.}
+Seven claims lack a usable repair estimate; missing currency and document review each occur in three claims and may overlap. R03 has declarations for all 60 but no damage nodes. R04 has 57 candidate document sets; comparability must still be evaluated. The pipeline ran on x86\_64 and used digital PDFs only; 1.980 s total includes setup and result output. Per-claim timing is not complete graph/decision latency.
+\subsection*{Independent contractual source audit}
+\begin{tabularx}{\linewidth}{@{}XrXr@{}}\toprule
+Coverage candidate&\textbf{Count}&Source audit check&\textbf{Passed}\\\midrule
+Covered&43&Coverage candidate&60/60\\
+Not covered&10&Eligible amount&60/60\\
+Undetermined&7&Policy deductible&60/60\\
+Formula cases&43/43&Proposed payment&60/60\\
+Mean latency&0.098 ms&Required clauses&60/60\\\bottomrule\end{tabularx}
+All 300 checks passed against source policies and documents. The 43 candidate payments obeyed the deduction formula; none of these results constitutes a final payment authorization. No reference decision labels were used for the offline component run.
+\src{Pipeline summary and contract benchmark/audit [7].}
+\sect{Controlled R03 and global integration status}{Rule behavior, historical baseline and unexecuted joint evaluation.}
+\fig{r03_preliminary.pdf}{55mm}{Figure 14. Preliminary predictions on 20 controlled scenarios in each mock mode.}
+Mock-enabled predictions comprised five triggers, five non-triggers and ten unknowns; all 20 were unknown when mock evidence was rejected. These are simulated evidence fixtures, not YOLO detections. No ground truth was loaded and approval was pending when predictions were generated; the counts cannot establish paired accuracy or F1. Ten controlled arbiter tests cover five automatic acceptances, four payment blocks and one uncertainty referral; these use precomputed inputs.
+\subsection*{Historical official four-case regression}
+\begin{tabularx}{\linewidth}{@{}XrX@{}}\toprule
+\textbf{Metric}&\textbf{Matched}&\textbf{Interpretation}\\\midrule
+Coverage&3/4&One coverage mismatch\\
+Routing&2/4&Two routing mismatches\\
+Fraud risk&2/4&Two risk mismatches\\
+Required clauses&4/4&All expected clauses present\\\bottomrule\end{tabularx}
+The shared legacy estimate fixture is reused across claims, with no verified ownership. Cases 003 and 004 therefore include conflicting amounts or dates and may trigger additional review. These results expose fixture and integration limitations; they are not the 60-claim benchmark. A correct mechanical exclusion does not imply correct routing.
+\subsection*{Joint benchmark release gate}
+\callout{\textbf{Pending:} approved and frozen annotations, graph builder/seed compatibility, isolated Neo4j execution, complete 60 prediction files and evaluation metrics. No global accuracy, fraud F1, false-positive rate, citation-support rate, final payment rate or full end-to-end latency is claimed.}
+The evaluator will report coverage, routing, risk, per-rule three-class confusion matrices, unknown rate, required clauses, citation integrity and unsafe-payment checks after receiving all predictions. Undefined metrics remain null. Semantic support of explanations requires review beyond identifier existence.
+\src{Controlled predictions, historical integration metrics and evaluation README [3,7,8].}
+\sect{Case analysis, limitations and operational considerations}{Report errors and uncertainty alongside successful results.}
+\textbf{Illustrative candidate, CLM-EVAL-0001.} In the offline contract artifact, the estimate is EUR 2,350 and the policy deductible EUR 750; the candidate payment is EUR 1,600 with clauses C-01 and C-05. The source estimate date precedes the declared incident by nine days, an expected temporal inconsistency. This illustrates why a correct candidate payment must not be interpreted as approval. The actual integrated R01 and arbiter outputs remain pending.
+
+\textbf{Missing/contradictory documents.} The document development benchmark detected 10 missing-field positives with two false positives and no false negatives. All ten annotated document contradictions were found. Poor scans concentrate extraction errors and increase review; the exact match metric is much lower than field accuracy for these inputs. The correct response is targeted evidence repair or manual review, not a silent guess.
+
+\textbf{Visual uncertainty.} Archived held-out recall is modest. A local single-photo demonstration produced two low-confidence missing-part predictions with unconfirmed context (historical handover); no annotated reference establishes their correctness. That demonstration is not a CPU throughput benchmark. The real-image model and simulated R03 decisions must remain separate.
+\subsection*{Validity and cost}
+\begin{itemize}
+\item Synthetic forms and documents use limited templates; development tuning and testing share a corpus. The new corpus measures specification conformance, not external fraud prevalence or calibration.
+\item Detection class imbalance, scan degradation and incomplete supporting evidence restrict generalization. Document ownership and the semantics of cited evidence require independent checks.
+\item Local rule-based execution does not require a per-request paid LLM API. Hardware, storage, electricity, database operation, training and human review have costs. No measured monetary cost per full claim is available. A future estimate should combine measured compute time, resource rates and review time without treating local operation as free.
+\item Hardware and execution scopes differ across experiments. ARM64 form latency, x86\_64 offline pipeline latency, GPU training and OCR timings cannot be added to infer full service latency.
+\end{itemize}
+\subsection*{Future work}
+Validate the complete isolated graph workflow, test on independent and diverse real-world documents with appropriate permissions, calibrate vision thresholds on unseen data, improve low-quality OCR and identity extraction, evaluate reviewer workload, and measure latency, cost and semantic explanation support under realistic concurrency. Preserve privacy and retain human oversight.
+\sect{Reproducibility and submission checklist}{Exact artifacts and outstanding integration requirements.}
+\textbf{Environment.} The evaluation environment record reports macOS 12.7.6, x86\_64, Python 3.11.14, four logical cores and 8 GiB RAM. Dependencies include PyTorch 2.2.2, Ultralytics 8.4.231, PyMuPDF 1.26.1, Neo4j driver 6.4.1 and pytest 9.2.0. The environment record was captured from a non-clean working tree; the reference commit is not a complete immutable runtime snapshot. The latest reported test suite passed 111/111 tests on the evaluation branch, with five deprecation warnings; rerun after the final merge. This is not evidence of 111 independent real claim decisions.
+\subsection*{Reproduction workflow}
+\begin{itemize}
+\item Inspect the repository README and pinned requirements for the selected platform. Keep model weights and credentials outside version control; verify the model checksum against the environment record.
+\item Reproduce component plots using \code{evaluation/visualization/plot_form_agent.py}, \code{plot_document_agent.py} and \code{plot_remaining.py}. Raw outputs are under \code{results/}. The report additionally includes preserved original YOLO plots from the uploaded archive.
+\item On Reda's branch, run the documented pytest command in the configured environment. The evaluation seed, runner and evaluator default to dry-run. Do not execute graph initialization on a shared database.
+\item Jointly approve the annotation files, freeze the actual approved hashes, reconcile seed and Graph Builder responsibilities, and run the benchmark on a dedicated isolated instance. Return the full \code{results/evaluation/end_to_end/} output before evaluating.
+\end{itemize}
+\begin{tabularx}{\linewidth}{@{}Xl@{}}\toprule
+\textbf{Submission item}&\textbf{Status at report cutoff}\\\midrule
+Evidence contract, component tests and raw results&Available\\
+Model checkpoint, training/test evidence&Available separately\\
+Scientific plots, report and source&Available\\
+Latest integrated prototype and final README&Joint verification pending\\
+60-claim integrated metrics and annotation freeze&Pending\\
+Final merge into \code{BRANCH_SQUAD_Bayaoine}&Pending\\
+5--8 minute demo, privacy/secret scan&Pending verification\\\bottomrule\end{tabularx}
+\subsection*{Conclusion}
+VeriClaim demonstrates a feasible multimodal evidence pipeline and transparent contractual and inconsistency reasoning. Strong synthetic document performance and a complete offline source audit support the design, while vision limitations and incomplete joint integration require conservative interpretation. The prototype prioritizes traceability and review over unsupported automation. The final claim-level evaluation is the remaining validation step before a fully substantiated submission.
+\sect{References and artifact traceability}{Primary project evidence, preserved experiment records and documentation.}
+\small
+\begin{enumerate}[leftmargin=*,itemsep=6pt]
+\item Squad Bayaoine. \textit{VeriClaim Independent Evaluation Protocol}, version 1.0, pending team approval. Repository snapshot \code{b227098}: \code{evaluation/protocol/EVALUATION_PROTOCOL.md}.
+\item Squad Bayaoine. \textit{SQUAD\_ARCHITECTURE.md} (initial design) and \textit{VeriClaim\_RECAP\_REPRISE\_2026-12-11.md} (historical implementation handover); team-provided documents. Initial design is not proof of current implementation.
+\item Squad Bayaoine. \textit{VeriClaim --- Experimental Evaluation}. \code{evaluation/README.md}. Repository snapshot \code{b227098}.
+\item Form Agent original artifacts: \code{results/form/form_benchmark_metrics.json}, \code{form_robustness_results.json}, \code{form_agent_integration_results.json}, and \code{evidence_builder_results.json}. Team-provided terminal outputs and generated vector plots.
+\item Document Agent original artifacts: \code{results/document/pdf_extraction_metrics.json}, \code{ocr_metrics.json}, \code{classification_metrics.json}, \code{baseline/information_extraction_metrics.json}, \code{information_extraction_metrics.json}, \code{end_to_end_metrics.json}, and test summaries. Team-provided terminal outputs and vector figures.
+\item Vision Agent original experiment archive: \code{VeriClaim_Vision_v1.zip}, including \code{experiment_config.json}, \code{runtime_environment.json}, \code{training_completed.json}, \code{dataset_metadata.json}, \code{results/results.csv}, \code{results/test_metrics.json} and original plots. Dataset source: VehiDE; verify dataset redistribution terms before sharing images or checkpoints externally.
+\item Repository snapshot \code{b227098}: \code{results/evaluation/pipeline/summary.json}, \code{contract_benchmark.json}, \code{contract_audit.json}, \code{visual_predictions.json}, \code{environment.json} and \code{results/vision/eda/} metadata/CSV.
+\item Historical official outputs: \code{results/integration/final/metrics.json} and \code{CLM-SYN-*.json}. Development baseline, not the planned 60-claim benchmark.
+\item HackShield organizer materials: \code{SUBMISSION.md} and \code{RESULTS_EXPECTATIONS.md}, repository snapshot \code{b227098}.
+\item Technical documentation: Ultralytics YOLO (\url{https://docs.ultralytics.com/}); Tesseract OCR (\url{https://tesseract-ocr.github.io/}); Neo4j Cypher (\url{https://neo4j.com/docs/cypher-manual/}); PyMuPDF (\url{https://pymupdf.readthedocs.io/}).
+\end{enumerate}
+\normalsize
+\textbf{Repository:} \repo. Report source and figures are provided separately from the application. Preserve both historical and final results without overwriting prior runs.
+\end{document}
